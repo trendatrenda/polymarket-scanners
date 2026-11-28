@@ -3995,3 +3995,21 @@
 
 2026-11-28 21:02:18 HTTP 422 for https://gamma-api.polymarket.com/markets?active=true&closed=false&limit=100&offset=2100&order=startDate&ascending=false&end_date_min=2026-12-01T21%3A02%3A04%2B00%3A00&end_date_max=2026-12-28T21%3A02%3A04%2B00%3A00: {"type":"validation error","error":"offset too large, use /markets/keyset for deeper pagination"}
 
+2026-11-28 22:01:52 HTTP 404 for https://clob.polymarket.com/book?token_id=55899349874258828166843016875195795755074910026265951765069128609554870505976: {"error":"No orderbook exists for the requested token id"}
+
+2026-11-28 22:01:52 HTTP 404 for https://clob.polymarket.com/book?token_id=8350368767145817241873122046355374412447304105323591904601772741052495085444: {"error":"No orderbook exists for the requested token id"}
+
+2026-11-28 22:01:53 HTTP 404 for https://clob.polymarket.com/book?token_id=110328642746618682027835423394434011220962488808624121032888049155185554379310: {"error":"No orderbook exists for the requested token id"}
+
+2026-11-28 22:01:54 HTTP 404 for https://clob.polymarket.com/book?token_id=11576981260843396681122837302862227057936491114448828453366166935118003895980: {"error":"No orderbook exists for the requested token id"}
+
+2026-11-28 22:01:55 HTTP 404 for https://clob.polymarket.com/book?token_id=28466638181113076267196217644922449416774851008906661372506271357993215224908: {"error":"No orderbook exists for the requested token id"}
+
+2026-11-28 22:01:55 HTTP 404 for https://clob.polymarket.com/book?token_id=95021169087573297475237504212261909863887674395593977380079443026273101424126: {"error":"No orderbook exists for the requested token id"}
+
+2026-11-28 22:02:02 HTTP 404 for https://clob.polymarket.com/book?token_id=85285465440536912573460709049070048986001030672740458820798519691202268957337: {"error":"No orderbook exists for the requested token id"}
+
+2026-11-28 22:02:03 HTTP 404 for https://clob.polymarket.com/book?token_id=60196446994407284411220151074305776552106529350683670683153063310267159873974: {"error":"No orderbook exists for the requested token id"}
+
+2026-11-28 22:02:40 HTTP 422 for https://gamma-api.polymarket.com/markets?active=true&closed=false&limit=100&offset=2100&order=startDate&ascending=false&end_date_min=2026-12-01T22%3A02%3A24%2B00%3A00&end_date_max=2026-12-28T22%3A02%3A24%2B00%3A00: {"type":"validation error","error":"offset too large, use /markets/keyset for deeper pagination"}
+
