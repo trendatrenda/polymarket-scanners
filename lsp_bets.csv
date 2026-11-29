@@ -117,3 +117,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-28T23:02:43Z,7425131,1473861,crypto,"Will the price of Ethereum be above $1,700 on December 5?",2026-12-05T17:00:00Z,12,,0.34,0.66,0.6822,0.0022,29.3179,open,,,,v2
 2026-11-28T23:02:44Z,7425174,1473865,crypto,Will the price of Solana be above $70 on December 5?,2026-12-05T17:00:00Z,0,,0.495,0.505,0.5271,0.0025,37.9426,open,,,,v2
 2026-11-28T23:02:44Z,7425131,1473861,crypto,"Will the price of Ethereum be above $1,700 on December 5?",2026-12-05T17:00:00Z,12,,0.34,0.66,0.6822,0.0022,29.3179,open,,,,v3
+2026-11-29T00:03:05Z,7425153,1473863,crypto,"Will the price of Bitcoin be above $60,000 on December 5?",2026-12-05T17:00:00Z,40,,0.445,0.555,0.5889,0.0024,33.9596,open,,,,v2
