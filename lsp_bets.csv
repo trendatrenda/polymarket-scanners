@@ -65,8 +65,8 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-23T10:02:42Z,7194798,1430709,other,Will 195+ ships transit the Panama Canal week of November 23?,2026-11-30T04:59:00Z,85,0.51,0.57,0.43,0.4525,0.0025,44.2013,open,,,,v2
 2026-11-23T10:02:42Z,7194804,1430711,other,Will 185+ ships transit the Bab el-Mandeb Strait week of November 23?,2026-11-30T04:59:00Z,576,0.49,0.48,0.52,0.5361,0.0025,37.3075,open,,,,v2
 2026-11-23T10:02:42Z,7194806,1430712,other,Will 22+ ships transit the Strait of Hormuz week of November 23?,2026-11-30T04:59:00Z,411,0.43,0.425,0.575,0.5924,0.0024,33.7599,open,,,,v2
-2026-11-23T10:02:42Z,7231272,1437545,other,Will there be 1 earthquake of 6.5 or above magnitude worldwide?,2026-11-29T23:59:00Z,1703,0.37,0.355,0.645,0.6815,0.0022,29.3471,open,,,,v2
-2026-11-23T10:02:42Z,7231272,1437545,other,Will there be 1 earthquake of 6.5 or above magnitude worldwide?,2026-11-29T23:59:00Z,1703,0.37,0.355,0.645,0.6815,0.0022,29.3471,open,,,,v3
+2026-11-23T10:02:42Z,7231272,1437545,other,Will there be 1 earthquake of 6.5 or above magnitude worldwide?,2026-11-29T23:59:00Z,1703,0.37,0.355,0.645,0.6815,0.0022,29.3471,won,29.3471,9.3471,2026-11-30T02:02:18Z,v2
+2026-11-23T10:02:42Z,7231272,1437545,other,Will there be 1 earthquake of 6.5 or above magnitude worldwide?,2026-11-29T23:59:00Z,1703,0.37,0.355,0.645,0.6815,0.0022,29.3471,won,29.3471,9.3471,2026-11-30T02:02:18Z,v3
 2026-11-23T11:03:27Z,6436198,1285403,other,Will Microsoft (MSFT) close above $495 end of November?,2026-11-30T21:00:00Z,15,0.85,0.6,0.4,0.4423,0.0123,45.2228,open,,,,v2
 2026-11-23T11:03:27Z,6436306,1285415,other,Will Google (GOOGL) close above $270 end of November?,2026-11-30T21:00:00Z,120,0.6,0.535,0.465,0.5113,0.0125,39.1196,open,,,,v2
 2026-11-23T11:03:38Z,7194783,1430708,other,Will 1550+ ships transit the Malacca Strait week of November 23?,2026-11-30T04:59:00Z,232,0.88,0.505,0.495,0.5125,0.0025,39.0245,open,,,,v2
@@ -126,3 +126,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-29T17:03:43Z,7350592,1266253,world,"Next Israeli government formed by December 6, 2026?",2026-12-07T04:59:00Z,34154,0.48,0.46,0.54,0.5525,0.0025,36.2007,open,,,,v3
 2026-11-29T17:03:43Z,7389646,1467592,other,Will 16+ ships transit the Strait of Hormuz week of November 30?,2026-12-07T04:59:00Z,558,0.53,0.475,0.525,0.5525,0.0025,36.2007,open,,,,v3
 2026-11-29T17:03:43Z,7389653,1467593,other,Will 185+ ships transit the Bab el-Mandeb Strait week of November 30?,2026-12-07T04:59:00Z,130,0.48,0.545,0.455,0.4625,0.0025,43.2447,open,,,,v3
+2026-11-30T02:02:42Z,7402461,1469934,other,Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?,2026-12-06T23:59:00Z,2068,0.32,0.305,0.695,0.722,0.002,27.7002,open,,,,v2
