@@ -25,7 +25,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-22T17:03:14Z,5684938,1188098,politics,Spain General Election: PP + Vox get 50%+ of Vote?,2026-11-30T04:59:00Z,42315,0.43,0.42,0.58,0.6021,0.0121,33.2173,open,,,,v2
 2026-11-22T17:03:14Z,6027264,1231977,politics,Will PSOE win 120 or more seats in the 2026 Spanish general election?,2026-11-30T04:59:00Z,8773,0.36,0.365,0.635,0.6712,0.0112,29.7965,open,,,,v2
 2026-11-22T17:03:14Z,6027279,1231987,politics,Will Vox win fewer than 56 seats in the 2026 Spanish general election?,2026-11-30T04:59:00Z,9577,0.388,0.3655,0.6345,0.6808,0.0111,29.3783,open,,,,v2
-2026-11-22T17:03:15Z,6027287,1231988,politics,Will Broad Front (FA) win 9-11 seats in the 2026 Spanish general election?,2026-11-30T04:59:00Z,4097,0.38,0.375,0.625,0.6515,0.0115,30.6974,open,,,,v2
+2026-11-22T17:03:15Z,6027287,1231988,politics,Will Broad Front (FA) win 9-11 seats in the 2026 Spanish general election?,2026-11-30T04:59:00Z,4097,0.38,0.375,0.625,0.6515,0.0115,30.6974,won,30.6974,10.6974,2026-11-30T08:03:01Z,v2
 2026-11-22T17:03:15Z,6027293,1231989,politics,Will ERC win 8-9 seats in the 2026 Spanish general election?,2026-11-30T04:59:00Z,5216,0.374,0.359,0.641,0.6722,0.0112,29.7529,open,,,,v2
 2026-11-22T17:03:15Z,6027315,1231992,politics,Will EH Bildu win exactly 7 seats in the 2026 Spanish general election?,2026-11-30T04:59:00Z,3788,0.36,0.37,0.63,0.6616,0.0114,30.2289,open,,,,v2
 2026-11-22T17:03:15Z,6027318,1231993,politics,Will PNV win fewer than 4 seats in the 2026 Spanish general election?,2026-11-30T04:59:00Z,3338,0.546,0.5215,0.4785,0.5225,0.0125,38.2779,open,,,,v2
