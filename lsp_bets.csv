@@ -40,7 +40,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-22T17:03:18Z,6030131,1232412,politics,Will PSOE win the most seats in Jaén in the 2026 Spanish general election?,2026-11-30T04:59:00Z,6508,0.4,0.375,0.625,0.6417,0.0117,31.1694,open,,,,v2
 2026-11-22T17:03:18Z,6030212,1232430,politics,Will PSOE win the most seats in Huelva in the 2026 Spanish general election?,2026-11-30T04:59:00Z,7530,0.37,0.39,0.61,0.6417,0.0117,31.1694,open,,,,v2
 2026-11-22T17:03:19Z,6030972,1232495,politics,Will PP win the most seats in Seville in the 2026 Spanish general election?,2026-11-30T04:59:00Z,6675,0.5,0.475,0.525,0.5624,0.0124,35.5635,open,,,,v2
-2026-11-22T17:03:19Z,6067014,1237577,politics,Will Vox win the Ceuta seat in the 2026 Spanish general election?,2026-11-30T04:59:00Z,7128,0.32,0.315,0.685,0.7007,0.0107,28.5431,open,,,,v2
+2026-11-22T17:03:19Z,6067014,1237577,politics,Will Vox win the Ceuta seat in the 2026 Spanish general election?,2026-11-30T04:59:00Z,7128,0.32,0.315,0.685,0.7007,0.0107,28.5431,won,28.5431,8.5431,2026-11-30T06:02:23Z,v2
 2026-11-22T17:03:20Z,6655632,1310069,politics,Will PSOE win the second-most seats in Guadalajara in the 2026 Spanish general election?,2026-11-30T04:59:00Z,4756,0.62,0.59,0.41,0.4535,0.0123,44.1009,open,,,,v2
 2026-11-22T17:03:20Z,6655656,1310070,politics,Will Vox win the second-most seats in Toledo in the 2026 Spanish general election?,2026-11-30T04:59:00Z,7117,0.45,0.37,0.63,0.6648,0.0113,30.0848,open,,,,v2
 2026-11-22T18:02:45Z,6027363,1231998,politics,Will PSOE receive 30% or more of the vote in the 2026 Spanish general election?,2026-11-30T04:59:00Z,8556,0.34,0.33,0.67,0.6909,0.0109,28.9486,open,,,,v2
@@ -59,7 +59,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-23T09:03:27Z,6831496,1337182,world,US x Iran Effective Ceasefire by November 30?,2026-11-30T20:29:00Z,419256,0.59,0.59,0.41,0.42,0.0,47.619,open,,,,v2
 2026-11-23T10:02:32Z,6436157,1285399,other,Will Apple (AAPL) close above $350 end of November?,2026-11-30T21:00:00Z,75,0.72,0.445,0.555,0.6021,0.0121,33.2173,open,,,,v2
 2026-11-23T10:02:32Z,6436256,1285410,other,Will Amazon (AMZN) close above $230 end of November?,2026-11-30T21:00:00Z,840,0.89,0.515,0.485,0.1885,0.0074,106.1051,open,,,,v2
-2026-11-23T10:02:40Z,7121666,1410672,crypto,Will OpenRouter process less than 230T tokens the week of November 23?,2026-11-30T04:59:00Z,2946,0.52,0.551,0.449,0.4915,0.0125,40.6936,open,,,,v2
+2026-11-23T10:02:40Z,7121666,1410672,crypto,Will OpenRouter process less than 230T tokens the week of November 23?,2026-11-30T04:59:00Z,2946,0.52,0.551,0.449,0.4915,0.0125,40.6936,won,40.6936,20.6936,2026-11-30T06:02:25Z,v2
 2026-11-23T10:02:41Z,7194779,1430707,other,Will 6+ ships transit the Strait of Hormuz on any day week of November 23?,2026-11-30T04:59:00Z,183,0.49,0.5,0.5,0.5225,0.0025,38.2778,open,,,,v2
 2026-11-23T10:02:42Z,7194794,1430710,other,Will 310+ ships transit the Suez Canal week of November 23?,2026-11-30T04:59:00Z,359,0.44,0.375,0.625,0.6523,0.0023,30.6619,open,,,,v2
 2026-11-23T10:02:42Z,7194798,1430709,other,Will 195+ ships transit the Panama Canal week of November 23?,2026-11-30T04:59:00Z,85,0.51,0.57,0.43,0.4525,0.0025,44.2013,open,,,,v2
@@ -127,3 +127,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-29T17:03:43Z,7389646,1467592,other,Will 16+ ships transit the Strait of Hormuz week of November 30?,2026-12-07T04:59:00Z,558,0.53,0.475,0.525,0.5525,0.0025,36.2007,open,,,,v3
 2026-11-29T17:03:43Z,7389653,1467593,other,Will 185+ ships transit the Bab el-Mandeb Strait week of November 30?,2026-12-07T04:59:00Z,130,0.48,0.545,0.455,0.4625,0.0025,43.2447,open,,,,v3
 2026-11-30T02:02:42Z,7402461,1469934,other,Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?,2026-12-06T23:59:00Z,2068,0.32,0.305,0.695,0.722,0.002,27.7002,open,,,,v2
+2026-11-30T06:02:51Z,7389672,1467596,other,Will 1550+ ships transit the Malacca Strait week of November 30?,2026-12-07T04:59:00Z,31,0.42,0.46,0.54,0.5525,0.0025,36.2007,open,,,,v2
+2026-11-30T06:02:52Z,7389684,1467598,other,Will 36+ ships transit the Bab el-Mandeb Strait on any day week of November 30?,2026-12-07T04:59:00Z,302,0.45,0.4,0.6,0.6423,0.0023,31.1379,open,,,,v2
