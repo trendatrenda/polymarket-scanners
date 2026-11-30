@@ -133,3 +133,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-30T07:02:42Z,7389666,1467595,other,Will 195+ ships transit the Panama Canal week of November 30?,2026-12-07T04:59:00Z,164,0.59,0.4,0.6,0.5337,0.0025,37.4749,open,,,,v2
 2026-11-30T07:02:42Z,7468892,1482303,crypto,"Will Bitcoin reach $64,000 November 30-December 6?",2026-12-07T05:00:00Z,1368,0.36,0.355,0.645,0.6523,0.0023,30.6619,open,,,,v2
 2026-11-30T07:02:43Z,7468931,1482306,crypto,"Will Ethereum reach $1,800 November 30-December 6?",2026-12-07T05:00:00Z,558,,0.375,0.625,0.6382,0.0023,31.339,open,,,,v2
+2026-11-30T09:03:12Z,7389677,1467597,other,Will 5+ ships transit the Strait of Hormuz on any day week of November 30?,2026-12-07T04:59:00Z,110,0.54,0.5,0.5,0.5221,0.0025,38.3065,open,,,,v2
