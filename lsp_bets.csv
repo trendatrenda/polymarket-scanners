@@ -34,15 +34,15 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-22T17:03:16Z,6027370,1231999,politics,Will Vox receive between 16% and 18% of the vote in the 2026 Spanish general election?,2026-11-30T04:59:00Z,8755,0.33,0.32,0.68,0.7105,0.0105,28.1492,open,,,,v2
 2026-11-22T17:03:17Z,6027430,1232024,politics,Spain General Election: PSOE gains seats?,2026-11-30T04:59:00Z,15457,0.31,0.32,0.68,0.6909,0.0109,28.9486,open,,,,v2
 2026-11-22T17:03:17Z,6029137,1232330,politics,Will PSOE win the most seats in Biscay in the 2026 Spanish general election?,2026-11-30T04:59:00Z,8492,0.41,0.385,0.615,0.6417,0.0117,31.1694,open,,,,v2
-2026-11-22T17:03:17Z,6029248,1232335,politics,Will PSOE win the most seats in Badajoz in the 2026 Spanish general election?,2026-11-30T04:59:00Z,6719,0.33,0.345,0.655,0.6909,0.0109,28.9486,open,,,,v2
+2026-11-22T17:03:17Z,6029248,1232335,politics,Will PSOE win the most seats in Badajoz in the 2026 Spanish general election?,2026-11-30T04:59:00Z,6719,0.33,0.345,0.655,0.6909,0.0109,28.9486,won,28.9486,8.9486,2026-11-30T07:02:17Z,v2
 2026-11-22T17:03:18Z,6029656,1232355,politics,Will PSOE win the most seats in Cáceres in the 2026 Spanish general election?,2026-11-30T04:59:00Z,19179,0.35,0.345,0.655,0.6794,0.0111,29.4372,open,,,,v2
-2026-11-22T17:03:18Z,6029997,1232401,politics,Will ERC win the most seats in Lleida in the 2026 Spanish general election?,2026-11-30T04:59:00Z,7906,0.31,0.335,0.665,0.6811,0.0111,29.3662,open,,,,v2
-2026-11-22T17:03:18Z,6030131,1232412,politics,Will PSOE win the most seats in Jaén in the 2026 Spanish general election?,2026-11-30T04:59:00Z,6508,0.4,0.375,0.625,0.6417,0.0117,31.1694,open,,,,v2
-2026-11-22T17:03:18Z,6030212,1232430,politics,Will PSOE win the most seats in Huelva in the 2026 Spanish general election?,2026-11-30T04:59:00Z,7530,0.37,0.39,0.61,0.6417,0.0117,31.1694,open,,,,v2
-2026-11-22T17:03:19Z,6030972,1232495,politics,Will PP win the most seats in Seville in the 2026 Spanish general election?,2026-11-30T04:59:00Z,6675,0.5,0.475,0.525,0.5624,0.0124,35.5635,open,,,,v2
+2026-11-22T17:03:18Z,6029997,1232401,politics,Will ERC win the most seats in Lleida in the 2026 Spanish general election?,2026-11-30T04:59:00Z,7906,0.31,0.335,0.665,0.6811,0.0111,29.3662,won,29.3662,9.3662,2026-11-30T07:02:17Z,v2
+2026-11-22T17:03:18Z,6030131,1232412,politics,Will PSOE win the most seats in Jaén in the 2026 Spanish general election?,2026-11-30T04:59:00Z,6508,0.4,0.375,0.625,0.6417,0.0117,31.1694,won,31.1694,11.1694,2026-11-30T07:02:17Z,v2
+2026-11-22T17:03:18Z,6030212,1232430,politics,Will PSOE win the most seats in Huelva in the 2026 Spanish general election?,2026-11-30T04:59:00Z,7530,0.37,0.39,0.61,0.6417,0.0117,31.1694,won,31.1694,11.1694,2026-11-30T07:02:18Z,v2
+2026-11-22T17:03:19Z,6030972,1232495,politics,Will PP win the most seats in Seville in the 2026 Spanish general election?,2026-11-30T04:59:00Z,6675,0.5,0.475,0.525,0.5624,0.0124,35.5635,lost,0.0,-20.0,2026-11-30T07:02:18Z,v2
 2026-11-22T17:03:19Z,6067014,1237577,politics,Will Vox win the Ceuta seat in the 2026 Spanish general election?,2026-11-30T04:59:00Z,7128,0.32,0.315,0.685,0.7007,0.0107,28.5431,won,28.5431,8.5431,2026-11-30T06:02:23Z,v2
-2026-11-22T17:03:20Z,6655632,1310069,politics,Will PSOE win the second-most seats in Guadalajara in the 2026 Spanish general election?,2026-11-30T04:59:00Z,4756,0.62,0.59,0.41,0.4535,0.0123,44.1009,open,,,,v2
-2026-11-22T17:03:20Z,6655656,1310070,politics,Will Vox win the second-most seats in Toledo in the 2026 Spanish general election?,2026-11-30T04:59:00Z,7117,0.45,0.37,0.63,0.6648,0.0113,30.0848,open,,,,v2
+2026-11-22T17:03:20Z,6655632,1310069,politics,Will PSOE win the second-most seats in Guadalajara in the 2026 Spanish general election?,2026-11-30T04:59:00Z,4756,0.62,0.59,0.41,0.4535,0.0123,44.1009,lost,0.0,-20.0,2026-11-30T07:02:18Z,v2
+2026-11-22T17:03:20Z,6655656,1310070,politics,Will Vox win the second-most seats in Toledo in the 2026 Spanish general election?,2026-11-30T04:59:00Z,7117,0.45,0.37,0.63,0.6648,0.0113,30.0848,won,30.0848,10.0848,2026-11-30T07:02:18Z,v2
 2026-11-22T18:02:45Z,6027363,1231998,politics,Will PSOE receive 30% or more of the vote in the 2026 Spanish general election?,2026-11-30T04:59:00Z,8556,0.34,0.33,0.67,0.6909,0.0109,28.9486,open,,,,v2
 2026-11-22T20:02:53Z,6329508,1269646,politics,Will Pabel Muñoz win the next Quito mayoral election?,2026-11-30T04:59:00Z,4075,0.5,0.52,0.48,0.5125,0.0125,39.0244,open,,,,v2
 2026-11-22T20:02:56Z,5622719,1178460,politics,Will voter turnout be 70% or higher in the 2026 Spanish general election?,2026-11-30T04:59:00Z,49591,0.44,0.43,0.57,0.5922,0.0122,33.7735,open,,,,v3
@@ -129,3 +129,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-30T02:02:42Z,7402461,1469934,other,Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?,2026-12-06T23:59:00Z,2068,0.32,0.305,0.695,0.722,0.002,27.7002,open,,,,v2
 2026-11-30T06:02:51Z,7389672,1467596,other,Will 1550+ ships transit the Malacca Strait week of November 30?,2026-12-07T04:59:00Z,31,0.42,0.46,0.54,0.5525,0.0025,36.2007,open,,,,v2
 2026-11-30T06:02:52Z,7389684,1467598,other,Will 36+ ships transit the Bab el-Mandeb Strait on any day week of November 30?,2026-12-07T04:59:00Z,302,0.45,0.4,0.6,0.6423,0.0023,31.1379,open,,,,v2
+2026-11-30T07:02:42Z,7389660,1467594,other,Will 320+ ships transit the Suez Canal week of November 30?,2026-12-07T04:59:00Z,238,0.42,0.35,0.65,0.6722,0.0022,29.7526,open,,,,v2
+2026-11-30T07:02:42Z,7389666,1467595,other,Will 195+ ships transit the Panama Canal week of November 30?,2026-12-07T04:59:00Z,164,0.59,0.4,0.6,0.5337,0.0025,37.4749,open,,,,v2
+2026-11-30T07:02:42Z,7468892,1482303,crypto,"Will Bitcoin reach $64,000 November 30-December 6?",2026-12-07T05:00:00Z,1368,0.36,0.355,0.645,0.6523,0.0023,30.6619,open,,,,v2
+2026-11-30T07:02:43Z,7468931,1482306,crypto,"Will Ethereum reach $1,800 November 30-December 6?",2026-12-07T05:00:00Z,558,,0.375,0.625,0.6382,0.0023,31.339,open,,,,v2
