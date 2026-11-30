@@ -54,7 +54,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-23T05:02:33Z,5154714,1108632,other,Will Alphabet’s market capitalization be between $3.00T and $3.50T at the end of November 2026?,2026-11-30T17:00:00Z,7213,0.619,0.5695,0.4305,0.4754,0.0124,42.067,open,,,,v2
 2026-11-23T06:03:02Z,7121662,1410670,other,Will UKMTO publish 8-11 notices between November 23-November 29?,2026-11-30T04:59:00Z,557,0.34,0.375,0.625,0.66,0.0,30.303,lost,0.0,-20.0,2026-11-30T11:02:53Z,v2
 2026-11-23T06:03:03Z,7128506,1412584,other,"Will ""Hexed"" score at least 65 on the Rotten Tomatoes Tomatometer?",2026-11-30T15:00:00Z,1133,0.41,0.335,0.665,0.6822,0.0022,29.3179,open,,,,v2
-2026-11-23T07:02:36Z,7120777,1288801,other,Will US gas hit $3.50 (Low) in November?,2026-11-30T15:00:00Z,1367,0.57,0.445,0.555,0.5723,0.0123,34.9455,open,,,,v2
+2026-11-23T07:02:36Z,7120777,1288801,other,Will US gas hit $3.50 (Low) in November?,2026-11-30T15:00:00Z,1367,0.57,0.445,0.555,0.5723,0.0123,34.9455,won,34.9455,14.9455,2026-11-30T17:03:14Z,v2
 2026-11-23T09:03:20Z,6436395,1285425,other,Will Tesla (TSLA) close above $360 end of November?,2026-11-30T21:00:00Z,664,0.83,0.56,0.44,0.4713,0.0124,42.4387,open,,,,v2
 2026-11-23T09:03:27Z,6831496,1337182,world,US x Iran Effective Ceasefire by November 30?,2026-11-30T20:29:00Z,419256,0.59,0.59,0.41,0.42,0.0,47.619,open,,,,v2
 2026-11-23T10:02:32Z,6436157,1285399,other,Will Apple (AAPL) close above $350 end of November?,2026-11-30T21:00:00Z,75,0.72,0.445,0.555,0.6021,0.0121,33.2173,open,,,,v2
@@ -82,7 +82,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-23T17:02:43Z,5166857,1111188,other,"Will the Ornn A100 Index be between $1.00 and $1.25 on November 30, 2026?",2026-12-01T04:59:00Z,11315,0.36,0.335,0.665,0.7007,0.0107,28.5431,open,,,,v2
 2026-11-23T17:02:45Z,5959788,1222025,other,Will Google have the best Image-to-Video AI at the end of November 2026?,2026-12-01T04:59:00Z,9332,0.54,0.571,0.429,0.4483,0.0123,44.6135,open,,,,v2
 2026-11-23T17:02:45Z,6171203,1250156,other,Will Microsoft Corporation (MSFT) hit (LOW) $480 in November?,2026-12-01T04:59:59.999Z,5145,0.38,0.445,0.555,0.5922,0.0122,33.7735,lost,0.0,-20.0,2026-11-25T15:33:36Z,v2
-2026-11-23T17:02:47Z,6403112,1280263,other,Will there be exactly 3 North Korea tests in November 2026?,2026-12-01T04:59:00Z,3358,0.42,0.405,0.595,0.6,0.0,33.3333,open,,,,v2
+2026-11-23T17:02:47Z,6403112,1280263,other,Will there be exactly 3 North Korea tests in November 2026?,2026-12-01T04:59:00Z,3358,0.42,0.405,0.595,0.6,0.0,33.3333,won,33.3333,13.3333,2026-11-30T17:03:17Z,v2
 2026-11-23T17:02:49Z,6436701,1285449,other,Will SpaceX (SPCX) close above $140 end of November?,2026-11-30T21:00:00Z,0,,0.405,0.595,0.6401,0.0117,31.2449,open,,,,v2
 2026-11-23T17:02:49Z,6440135,1285996,politics,Will Trump speak to Volodymyr Zelenskyy by November 30?,2026-12-01T04:59:00Z,115480,0.43,0.42,0.58,0.6,0.0,33.3333,open,,,,v2
 2026-11-23T17:02:51Z,6593772,1302815,world,Will USD be between 2.7M and 2.8M Iranian rials on November 30?,2026-12-01T04:59:00Z,3467,0.42,0.43,0.57,0.6132,0.0024,32.6134,open,,,,v2
@@ -135,3 +135,14 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-30T07:02:43Z,7468931,1482306,crypto,"Will Ethereum reach $1,800 November 30-December 6?",2026-12-07T05:00:00Z,558,,0.375,0.625,0.6382,0.0023,31.339,open,,,,v2
 2026-11-30T09:03:12Z,7389677,1467597,other,Will 5+ ships transit the Strait of Hormuz on any day week of November 30?,2026-12-07T04:59:00Z,110,0.54,0.5,0.5,0.5221,0.0025,38.3065,open,,,,v2
 2026-11-30T13:03:33Z,7468984,1482311,crypto,Will XRP reach $1.00 November 30-December 6?,2026-12-07T05:00:00Z,549,0.63,0.49,0.51,0.5525,0.0025,36.2007,open,,,,v2
+2026-11-30T17:03:36Z,7001926,1375696,other,Will Forgotten Island be nominated for Best Motion Picture – Animated at the 84th Golden Globes?,2026-12-08T04:59:00Z,0,,0.49,0.51,0.5525,0.0025,36.2007,open,,,,v2
+2026-11-30T17:03:36Z,7001943,1375703,other,Will Yura Borisov be nominated for Best Actor – Musical or Comedy at the 84th Golden Globes?,2026-12-08T04:59:00Z,0,,0.355,0.645,0.6921,0.0021,28.8959,open,,,,v2
+2026-11-30T17:03:37Z,7001956,1375704,other,Will Meryl Streep be nominated for Best Actress – Musical or Comedy at the 84th Golden Globes?,2026-12-08T04:59:00Z,0,,0.33,0.67,0.7121,0.0021,28.0876,open,,,,v2
+2026-11-30T17:03:37Z,7001968,1375705,other,Will I Play Rocky be nominated for Best Motion Picture – Musical or Comedy at the 84th Golden Globes?,2026-12-08T04:59:00Z,8,,0.535,0.465,0.5125,0.0025,39.0245,open,,,,v2
+2026-11-30T17:03:37Z,7001981,1375706,other,Will Sebastian Stan be nominated for Best Actor – Drama at the 84th Golden Globes?,2026-12-08T04:59:00Z,70,0.51,0.49,0.51,0.5559,0.0025,35.9804,open,,,,v2
+2026-11-30T17:03:38Z,7002019,1375709,other,Will Fjord be nominated for Best Motion Picture – Drama at the 84th Golden Globes?,2026-12-08T04:59:00Z,69,0.42,0.405,0.595,0.6322,0.0023,31.6331,open,,,,v2
+2026-11-30T17:03:38Z,7002042,1375711,other,Will Olivia Colman be nominated for Best Supporting Actress – Motion Picture at the 84th Golden Globes?,2026-12-08T04:59:00Z,130,0.53,0.485,0.515,0.5625,0.0025,35.5578,open,,,,v2
+2026-11-30T17:03:39Z,7002057,1375712,other,Will Project Hail Mary be nominated for Best Screenplay – Motion Picture at the 84th Golden Globes?,2026-12-08T04:59:00Z,0,,0.335,0.665,0.7121,0.0021,28.0876,open,,,,v2
+2026-11-30T17:03:39Z,7001926,1375696,other,Will Forgotten Island be nominated for Best Motion Picture – Animated at the 84th Golden Globes?,2026-12-08T04:59:00Z,0,,0.49,0.51,0.5525,0.0025,36.2007,open,,,,v3
+2026-11-30T17:03:39Z,7001943,1375703,other,Will Yura Borisov be nominated for Best Actor – Musical or Comedy at the 84th Golden Globes?,2026-12-08T04:59:00Z,0,,0.355,0.645,0.6921,0.0021,28.8959,open,,,,v3
+2026-11-30T17:03:39Z,7001956,1375704,other,Will Meryl Streep be nominated for Best Actress – Musical or Comedy at the 84th Golden Globes?,2026-12-08T04:59:00Z,0,,0.33,0.67,0.7121,0.0021,28.0876,open,,,,v3
