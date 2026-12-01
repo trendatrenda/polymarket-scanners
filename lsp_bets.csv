@@ -164,3 +164,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-01T11:02:37Z,7002101,1375716,other,Will Jon Hamm be nominated for Best Actor – Television Drama at the 84th Golden Globes?,2026-12-08T04:59:00Z,0,,0.465,0.535,0.5824,0.0024,34.3385,open,,,,v2
 2026-12-01T13:03:31Z,7411742,1471363,politics,"Will Donald Trump post 60-79 Truth Social posts from December 1 to December 8, 2026?",2026-12-08T17:00:00Z,9262,0.34,0.36,0.64,0.6523,0.0023,30.6619,open,,,,v2
 2026-12-01T13:03:32Z,7402946,1469999,other,"Will ""Last Christmas - Wham!"" be the Billboard Hot 100 #2 song for the week of December 12?",2026-12-08T23:59:00Z,3426,0.43,0.37,0.63,0.6523,0.0023,30.6619,open,,,,v2
+2026-12-01T14:03:28Z,6991594,1373011,world,Will China’s CPI increase by between 0.5% and 0.6% over the 12 month period ending in November 2026?,2026-12-09T01:30:00Z,7958,0.48,0.475,0.525,0.5325,0.0025,37.5593,open,,,,v2
+2026-12-01T14:03:28Z,6991594,1373011,world,Will China’s CPI increase by between 0.5% and 0.6% over the 12 month period ending in November 2026?,2026-12-09T01:30:00Z,7958,0.48,0.475,0.525,0.5325,0.0025,37.5593,open,,,,v3
