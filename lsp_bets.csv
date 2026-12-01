@@ -99,9 +99,9 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-23T17:02:58Z,5166839,1111185,other,"Will the Ornn H100 Index be between $2.75 and $3.00 on November 30, 2026?",2026-12-01T04:59:00Z,7910,0.3,0.325,0.675,0.6911,0.0109,28.9374,open,,,,v3
 2026-11-24T12:02:25Z,4391801,991270,economy,Will Brazil's Q3 2026 GDP growth rate (QoQ) be less than -0.3%?,2026-12-02T00:00:00Z,11587,0.337,0.3465,0.6535,0.6662,0.0022,30.0196,open,,,,v3
 2026-11-24T16:03:07Z,4391801,991270,economy,Will Brazil's Q3 2026 GDP growth rate (QoQ) be less than -0.3%?,2026-12-02T00:00:00Z,11587,0.337,0.361,0.639,0.6523,0.0023,30.6619,open,,,,v2
-2026-11-25T06:02:56Z,7330881,1455849,other,"Will ""The Mosquito Bowl"" be the top US Netflix movie this week?",2026-12-02T04:59:00Z,40,0.51,0.445,0.555,0.6024,0.0024,33.2005,open,,,,v3
-2026-11-25T11:03:10Z,7330945,1455856,other,"Will ""Guarding Stars"" be the #2 US Netflix movie this week?",2026-12-02T04:59:00Z,50,0.49,0.475,0.525,0.5425,0.0025,36.8674,open,,,,v3
-2026-11-25T15:33:51Z,7330907,1455853,other,"Will ""Guarding Stars"" be the top global Netflix movie this week?",2026-12-02T04:59:00Z,131,0.39,0.315,0.685,0.7121,0.0021,28.0876,open,,,,v2
+2026-11-25T06:02:56Z,7330881,1455849,other,"Will ""The Mosquito Bowl"" be the top US Netflix movie this week?",2026-12-02T04:59:00Z,40,0.51,0.445,0.555,0.6024,0.0024,33.2005,won,33.2005,13.2005,2026-12-01T22:03:39Z,v3
+2026-11-25T11:03:10Z,7330945,1455856,other,"Will ""Guarding Stars"" be the #2 US Netflix movie this week?",2026-12-02T04:59:00Z,50,0.49,0.475,0.525,0.5425,0.0025,36.8674,won,36.8674,16.8674,2026-12-01T22:03:39Z,v3
+2026-11-25T15:33:51Z,7330907,1455853,other,"Will ""Guarding Stars"" be the top global Netflix movie this week?",2026-12-02T04:59:00Z,131,0.39,0.315,0.685,0.7121,0.0021,28.0876,won,28.0876,8.0876,2026-12-01T22:03:39Z,v2
 2026-11-26T03:02:31Z,5730900,1194169,other,Will Kroger Q3 identical sales without fuel growth be between 0% and 0.5%?,2026-12-03T14:30:00Z,6170,0.39,0.395,0.605,0.6219,0.0119,32.1598,open,,,,v3
 2026-11-26T17:02:24Z,7254824,1442368,other,Will Jynxzi finish GTA VI by December 3?,2026-12-04T04:59:00Z,17758,0.33,0.335,0.665,0.6722,0.0022,29.7526,open,,,,v3
 2026-11-26T17:02:24Z,7340230,1457623,world,Will Andy Warhol's “Jackie” sell for between £250k and £375k at auction?,2026-12-04T04:59:00Z,1765,0.51,0.465,0.535,0.5625,0.0025,35.5578,open,,,,v3
@@ -168,3 +168,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-01T14:03:28Z,6991594,1373011,world,Will China’s CPI increase by between 0.5% and 0.6% over the 12 month period ending in November 2026?,2026-12-09T01:30:00Z,7958,0.48,0.475,0.525,0.5325,0.0025,37.5593,open,,,,v3
 2026-12-01T18:03:28Z,7340249,1457625,other,Will Henri Jayer's “Vosne-Romanée Cros-Parantoux 1990” sell for between $10k and $15k at auction?,2026-12-09T04:59:00Z,539,0.57,0.49,0.51,0.5125,0.0025,39.0245,open,,,,v2
 2026-12-01T18:03:28Z,7340249,1457625,other,Will Henri Jayer's “Vosne-Romanée Cros-Parantoux 1990” sell for between $10k and $15k at auction?,2026-12-09T04:59:00Z,539,0.57,0.49,0.51,0.5125,0.0025,39.0245,open,,,,v3
+2026-12-01T22:04:03Z,7505467,1490570,crypto,"Will the price of Ethereum be above $1,700 on December 8?",2026-12-08T17:00:00Z,0,,0.43,0.57,0.6024,0.0024,33.2005,open,,,,v2
+2026-12-01T22:04:04Z,7505527,1490573,crypto,"Will the price of Bitcoin be above $60,000 on December 8?",2026-12-08T17:00:00Z,29,0.56,0.525,0.475,0.5225,0.0025,38.2778,open,,,,v2
