@@ -62,17 +62,17 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-23T10:02:40Z,7121666,1410672,crypto,Will OpenRouter process less than 230T tokens the week of November 23?,2026-11-30T04:59:00Z,2946,0.52,0.551,0.449,0.4915,0.0125,40.6936,won,40.6936,20.6936,2026-11-30T06:02:25Z,v2
 2026-11-23T10:02:41Z,7194779,1430707,other,Will 6+ ships transit the Strait of Hormuz on any day week of November 23?,2026-11-30T04:59:00Z,183,0.49,0.5,0.5,0.5225,0.0025,38.2778,open,,,,v2
 2026-11-23T10:02:42Z,7194794,1430710,other,Will 310+ ships transit the Suez Canal week of November 23?,2026-11-30T04:59:00Z,359,0.44,0.375,0.625,0.6523,0.0023,30.6619,open,,,,v2
-2026-11-23T10:02:42Z,7194798,1430709,other,Will 195+ ships transit the Panama Canal week of November 23?,2026-11-30T04:59:00Z,85,0.51,0.57,0.43,0.4525,0.0025,44.2013,open,,,,v2
-2026-11-23T10:02:42Z,7194804,1430711,other,Will 185+ ships transit the Bab el-Mandeb Strait week of November 23?,2026-11-30T04:59:00Z,576,0.49,0.48,0.52,0.5361,0.0025,37.3075,open,,,,v2
+2026-11-23T10:02:42Z,7194798,1430709,other,Will 195+ ships transit the Panama Canal week of November 23?,2026-11-30T04:59:00Z,85,0.51,0.57,0.43,0.4525,0.0025,44.2013,won,44.2013,24.2013,2026-12-01T15:02:49Z,v2
+2026-11-23T10:02:42Z,7194804,1430711,other,Will 185+ ships transit the Bab el-Mandeb Strait week of November 23?,2026-11-30T04:59:00Z,576,0.49,0.48,0.52,0.5361,0.0025,37.3075,won,37.3075,17.3075,2026-12-01T15:02:50Z,v2
 2026-11-23T10:02:42Z,7194806,1430712,other,Will 22+ ships transit the Strait of Hormuz week of November 23?,2026-11-30T04:59:00Z,411,0.43,0.425,0.575,0.5924,0.0024,33.7599,open,,,,v2
 2026-11-23T10:02:42Z,7231272,1437545,other,Will there be 1 earthquake of 6.5 or above magnitude worldwide?,2026-11-29T23:59:00Z,1703,0.37,0.355,0.645,0.6815,0.0022,29.3471,won,29.3471,9.3471,2026-11-30T02:02:18Z,v2
 2026-11-23T10:02:42Z,7231272,1437545,other,Will there be 1 earthquake of 6.5 or above magnitude worldwide?,2026-11-29T23:59:00Z,1703,0.37,0.355,0.645,0.6815,0.0022,29.3471,won,29.3471,9.3471,2026-11-30T02:02:18Z,v3
 2026-11-23T11:03:27Z,6436198,1285403,other,Will Microsoft (MSFT) close above $495 end of November?,2026-11-30T21:00:00Z,15,0.85,0.6,0.4,0.4423,0.0123,45.2228,won,45.2228,25.2228,2026-11-30T22:02:56Z,v2
 2026-11-23T11:03:27Z,6436306,1285415,other,Will Google (GOOGL) close above $270 end of November?,2026-11-30T21:00:00Z,120,0.6,0.535,0.465,0.5113,0.0125,39.1196,lost,0.0,-20.0,2026-11-30T22:02:56Z,v2
-2026-11-23T11:03:38Z,7194783,1430708,other,Will 1550+ ships transit the Malacca Strait week of November 23?,2026-11-30T04:59:00Z,232,0.88,0.505,0.495,0.5125,0.0025,39.0245,open,,,,v2
+2026-11-23T11:03:38Z,7194783,1430708,other,Will 1550+ ships transit the Malacca Strait week of November 23?,2026-11-30T04:59:00Z,232,0.88,0.505,0.495,0.5125,0.0025,39.0245,won,39.0245,19.0245,2026-12-01T15:02:50Z,v2
 2026-11-23T12:02:42Z,6436347,1285419,other,Will Meta (META) close above $560 end of November?,2026-11-30T21:00:00Z,552,0.86,0.385,0.615,0.6105,0.012,32.759,lost,0.0,-20.0,2026-11-30T22:02:56Z,v2
 2026-11-23T12:02:43Z,6436501,1285432,other,Will Netflix (NFLX) close above $50 end of November?,2026-11-30T21:00:00Z,0,,0.581,0.419,0.207,0.008,96.6324,lost,0.0,-20.0,2026-11-30T22:02:57Z,v2
-2026-11-23T12:02:47Z,7194772,1430706,other,Will 32+ ships transit the Bab el-Mandeb Strait on any day week of November 23?,2026-11-30T04:59:00Z,468,0.52,0.575,0.425,0.4525,0.0025,44.2013,open,,,,v2
+2026-11-23T12:02:47Z,7194772,1430706,other,Will 32+ ships transit the Bab el-Mandeb Strait on any day week of November 23?,2026-11-30T04:59:00Z,468,0.52,0.575,0.425,0.4525,0.0025,44.2013,won,44.2013,24.2013,2026-12-01T15:02:50Z,v2
 2026-11-23T12:02:47Z,7215804,1434920,other,Will Okta (OKTA) Q3 cRPO growth be 13.5% to under 14.5%?,2026-12-01T00:00:00Z,385,0.32,0.375,0.625,0.6417,0.0117,31.1694,open,,,,v2
 2026-11-23T12:02:47Z,7215804,1434920,other,Will Okta (OKTA) Q3 cRPO growth be 13.5% to under 14.5%?,2026-12-01T00:00:00Z,385,0.32,0.375,0.625,0.6417,0.0117,31.1694,open,,,,v3
 2026-11-23T14:02:48Z,6436446,1285429,other,Will NVIDIA (NVDA) close above $160 end of November?,2026-11-30T21:00:00Z,17434,0.48,0.34,0.66,0.5025,0.0125,39.8014,won,39.8014,19.8014,2026-11-30T22:02:57Z,v2
