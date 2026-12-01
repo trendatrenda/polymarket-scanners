@@ -60,11 +60,11 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-23T10:02:32Z,6436157,1285399,other,Will Apple (AAPL) close above $350 end of November?,2026-11-30T21:00:00Z,75,0.72,0.445,0.555,0.6021,0.0121,33.2173,lost,0.0,-20.0,2026-11-30T22:02:54Z,v2
 2026-11-23T10:02:32Z,6436256,1285410,other,Will Amazon (AMZN) close above $230 end of November?,2026-11-30T21:00:00Z,840,0.89,0.515,0.485,0.1885,0.0074,106.1051,lost,0.0,-20.0,2026-11-30T22:02:54Z,v2
 2026-11-23T10:02:40Z,7121666,1410672,crypto,Will OpenRouter process less than 230T tokens the week of November 23?,2026-11-30T04:59:00Z,2946,0.52,0.551,0.449,0.4915,0.0125,40.6936,won,40.6936,20.6936,2026-11-30T06:02:25Z,v2
-2026-11-23T10:02:41Z,7194779,1430707,other,Will 6+ ships transit the Strait of Hormuz on any day week of November 23?,2026-11-30T04:59:00Z,183,0.49,0.5,0.5,0.5225,0.0025,38.2778,open,,,,v2
-2026-11-23T10:02:42Z,7194794,1430710,other,Will 310+ ships transit the Suez Canal week of November 23?,2026-11-30T04:59:00Z,359,0.44,0.375,0.625,0.6523,0.0023,30.6619,open,,,,v2
+2026-11-23T10:02:41Z,7194779,1430707,other,Will 6+ ships transit the Strait of Hormuz on any day week of November 23?,2026-11-30T04:59:00Z,183,0.49,0.5,0.5,0.5225,0.0025,38.2778,won,38.2778,18.2778,2026-12-01T17:03:22Z,v2
+2026-11-23T10:02:42Z,7194794,1430710,other,Will 310+ ships transit the Suez Canal week of November 23?,2026-11-30T04:59:00Z,359,0.44,0.375,0.625,0.6523,0.0023,30.6619,won,30.6619,10.6619,2026-12-01T17:03:23Z,v2
 2026-11-23T10:02:42Z,7194798,1430709,other,Will 195+ ships transit the Panama Canal week of November 23?,2026-11-30T04:59:00Z,85,0.51,0.57,0.43,0.4525,0.0025,44.2013,won,44.2013,24.2013,2026-12-01T15:02:49Z,v2
 2026-11-23T10:02:42Z,7194804,1430711,other,Will 185+ ships transit the Bab el-Mandeb Strait week of November 23?,2026-11-30T04:59:00Z,576,0.49,0.48,0.52,0.5361,0.0025,37.3075,won,37.3075,17.3075,2026-12-01T15:02:50Z,v2
-2026-11-23T10:02:42Z,7194806,1430712,other,Will 22+ ships transit the Strait of Hormuz week of November 23?,2026-11-30T04:59:00Z,411,0.43,0.425,0.575,0.5924,0.0024,33.7599,open,,,,v2
+2026-11-23T10:02:42Z,7194806,1430712,other,Will 22+ ships transit the Strait of Hormuz week of November 23?,2026-11-30T04:59:00Z,411,0.43,0.425,0.575,0.5924,0.0024,33.7599,won,33.7599,13.7599,2026-12-01T17:03:23Z,v2
 2026-11-23T10:02:42Z,7231272,1437545,other,Will there be 1 earthquake of 6.5 or above magnitude worldwide?,2026-11-29T23:59:00Z,1703,0.37,0.355,0.645,0.6815,0.0022,29.3471,won,29.3471,9.3471,2026-11-30T02:02:18Z,v2
 2026-11-23T10:02:42Z,7231272,1437545,other,Will there be 1 earthquake of 6.5 or above magnitude worldwide?,2026-11-29T23:59:00Z,1703,0.37,0.355,0.645,0.6815,0.0022,29.3471,won,29.3471,9.3471,2026-11-30T02:02:18Z,v3
 2026-11-23T11:03:27Z,6436198,1285403,other,Will Microsoft (MSFT) close above $495 end of November?,2026-11-30T21:00:00Z,15,0.85,0.6,0.4,0.4423,0.0123,45.2228,won,45.2228,25.2228,2026-11-30T22:02:56Z,v2
