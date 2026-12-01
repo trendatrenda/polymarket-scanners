@@ -73,8 +73,8 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-23T12:02:42Z,6436347,1285419,other,Will Meta (META) close above $560 end of November?,2026-11-30T21:00:00Z,552,0.86,0.385,0.615,0.6105,0.012,32.759,lost,0.0,-20.0,2026-11-30T22:02:56Z,v2
 2026-11-23T12:02:43Z,6436501,1285432,other,Will Netflix (NFLX) close above $50 end of November?,2026-11-30T21:00:00Z,0,,0.581,0.419,0.207,0.008,96.6324,lost,0.0,-20.0,2026-11-30T22:02:57Z,v2
 2026-11-23T12:02:47Z,7194772,1430706,other,Will 32+ ships transit the Bab el-Mandeb Strait on any day week of November 23?,2026-11-30T04:59:00Z,468,0.52,0.575,0.425,0.4525,0.0025,44.2013,won,44.2013,24.2013,2026-12-01T15:02:50Z,v2
-2026-11-23T12:02:47Z,7215804,1434920,other,Will Okta (OKTA) Q3 cRPO growth be 13.5% to under 14.5%?,2026-12-01T00:00:00Z,385,0.32,0.375,0.625,0.6417,0.0117,31.1694,open,,,,v2
-2026-11-23T12:02:47Z,7215804,1434920,other,Will Okta (OKTA) Q3 cRPO growth be 13.5% to under 14.5%?,2026-12-01T00:00:00Z,385,0.32,0.375,0.625,0.6417,0.0117,31.1694,open,,,,v3
+2026-11-23T12:02:47Z,7215804,1434920,other,Will Okta (OKTA) Q3 cRPO growth be 13.5% to under 14.5%?,2026-12-01T00:00:00Z,385,0.32,0.375,0.625,0.6417,0.0117,31.1694,won,31.1694,11.1694,2026-12-01T23:03:21Z,v2
+2026-11-23T12:02:47Z,7215804,1434920,other,Will Okta (OKTA) Q3 cRPO growth be 13.5% to under 14.5%?,2026-12-01T00:00:00Z,385,0.32,0.375,0.625,0.6417,0.0117,31.1694,won,31.1694,11.1694,2026-12-01T23:03:21Z,v3
 2026-11-23T14:02:48Z,6436446,1285429,other,Will NVIDIA (NVDA) close above $160 end of November?,2026-11-30T21:00:00Z,17434,0.48,0.34,0.66,0.5025,0.0125,39.8014,won,39.8014,19.8014,2026-11-30T22:02:57Z,v2
 2026-11-23T17:02:42Z,4664495,1040602,other,Will Alibaba have the best Chinese AI model at the end of November 2026?,2026-12-01T04:59:00Z,48439,0.33,0.305,0.695,0.7301,0.0101,27.3943,won,27.3943,7.3943,2026-11-30T20:03:03Z,v2
 2026-11-23T17:02:43Z,5166839,1111185,other,"Will the Ornn H100 Index be between $2.75 and $3.00 on November 30, 2026?",2026-12-01T04:59:00Z,7910,0.3,0.325,0.675,0.6911,0.0109,28.9374,open,,,,v2
@@ -170,3 +170,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-01T18:03:28Z,7340249,1457625,other,Will Henri Jayer's “Vosne-Romanée Cros-Parantoux 1990” sell for between $10k and $15k at auction?,2026-12-09T04:59:00Z,539,0.57,0.49,0.51,0.5125,0.0025,39.0245,open,,,,v3
 2026-12-01T22:04:03Z,7505467,1490570,crypto,"Will the price of Ethereum be above $1,700 on December 8?",2026-12-08T17:00:00Z,0,,0.43,0.57,0.6024,0.0024,33.2005,open,,,,v2
 2026-12-01T22:04:04Z,7505527,1490573,crypto,"Will the price of Bitcoin be above $60,000 on December 8?",2026-12-08T17:00:00Z,29,0.56,0.525,0.475,0.5225,0.0025,38.2778,open,,,,v2
+2026-12-01T23:03:47Z,7505639,1490578,crypto,Will the price of XRP be above $0.90 on December 8?,2026-12-08T17:00:00Z,0,,0.51,0.49,0.3723,0.0023,53.7156,open,,,,v2
