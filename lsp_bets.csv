@@ -85,7 +85,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-23T17:02:47Z,6403112,1280263,other,Will there be exactly 3 North Korea tests in November 2026?,2026-12-01T04:59:00Z,3358,0.42,0.405,0.595,0.6,0.0,33.3333,won,33.3333,13.3333,2026-11-30T17:03:17Z,v2
 2026-11-23T17:02:49Z,6436701,1285449,other,Will SpaceX (SPCX) close above $140 end of November?,2026-11-30T21:00:00Z,0,,0.405,0.595,0.6401,0.0117,31.2449,won,31.2449,11.2449,2026-11-30T22:02:58Z,v2
 2026-11-23T17:02:49Z,6440135,1285996,politics,Will Trump speak to Volodymyr Zelenskyy by November 30?,2026-12-01T04:59:00Z,115480,0.43,0.42,0.58,0.6,0.0,33.3333,open,,,,v2
-2026-11-23T17:02:51Z,6593772,1302815,world,Will USD be between 2.7M and 2.8M Iranian rials on November 30?,2026-12-01T04:59:00Z,3467,0.42,0.43,0.57,0.6132,0.0024,32.6134,open,,,,v2
+2026-11-23T17:02:51Z,6593772,1302815,world,Will USD be between 2.7M and 2.8M Iranian rials on November 30?,2026-12-01T04:59:00Z,3467,0.42,0.43,0.57,0.6132,0.0024,32.6134,won,32.6134,12.6134,2026-12-02T03:02:53Z,v2
 2026-11-23T17:02:51Z,6595332,1302903,other,Will Elon Musk’s net worth be between $800B and $900B on November 30?,2026-12-01T04:59:00Z,8874,0.43,0.415,0.585,0.6021,0.0121,33.2173,lost,0.0,-20.0,2026-12-01T08:02:58Z,v2
 2026-11-23T17:02:55Z,6645232,1250217,other,"Will Tesla, Inc. (TSLA) hit (HIGH) $405 in November?",2026-12-01T04:59:59.999Z,4032,0.51,0.57,0.43,0.4624,0.0124,43.2549,lost,0.0,-20.0,2026-11-30T15:02:36Z,v2
 2026-11-23T17:02:55Z,6685283,1250151,other,Will Apple (AAPL) hit (LOW) $336 in November?,2026-12-01T04:59:59.999Z,602,0.43,0.35,0.65,0.6909,0.0109,28.9486,won,28.9486,8.9486,2026-11-30T22:02:59Z,v2
@@ -171,3 +171,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-01T22:04:03Z,7505467,1490570,crypto,"Will the price of Ethereum be above $1,700 on December 8?",2026-12-08T17:00:00Z,0,,0.43,0.57,0.6024,0.0024,33.2005,open,,,,v2
 2026-12-01T22:04:04Z,7505527,1490573,crypto,"Will the price of Bitcoin be above $60,000 on December 8?",2026-12-08T17:00:00Z,29,0.56,0.525,0.475,0.5225,0.0025,38.2778,open,,,,v2
 2026-12-01T23:03:47Z,7505639,1490578,crypto,Will the price of XRP be above $0.90 on December 8?,2026-12-08T17:00:00Z,0,,0.51,0.49,0.3723,0.0023,53.7156,open,,,,v2
+2026-12-02T03:03:09Z,7519924,1492473,world,"Will Ukraine target Moscow on December 8, 2026?",2026-12-09T04:59:00Z,0,,0.57,0.43,0.48,0.0,41.6667,open,,,,v2
+2026-12-02T03:03:09Z,7519924,1492473,world,"Will Ukraine target Moscow on December 8, 2026?",2026-12-09T04:59:00Z,0,,0.57,0.43,0.48,0.0,41.6667,open,,,,v3
