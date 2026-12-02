@@ -185,3 +185,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-02T18:03:06Z,7537949,1496067,crypto,Will the price of Solana be above $75 on December 9?,2026-12-09T17:00:00Z,0,,0.315,0.685,0.7121,0.0021,28.0876,open,,,,v2
 2026-12-02T18:03:07Z,7538027,1496113,crypto,Will the price of XRP be between $0.90 and $1.00 on December 9?,2026-12-09T17:00:00Z,0,,0.46,0.54,0.5824,0.0024,34.3385,open,,,,v2
 2026-12-02T19:02:42Z,7319585,1064297,other,"Next Grok Model (4.8+) released by December 9, 2026?",2026-12-10T04:59:00Z,43,0.4,0.375,0.625,0.6614,0.0114,30.24,open,,,,v3
+2026-12-02T22:02:39Z,7340241,1457624,other,"Will J.M.W. Turner's “Rome, from Mount Aventine” sell for between £50m and £55m at auction?",2026-12-10T04:59:00Z,906,0.3,0.325,0.675,0.7021,0.0021,28.486,open,,,,v2
