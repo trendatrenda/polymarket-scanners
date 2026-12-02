@@ -173,3 +173,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-01T23:03:47Z,7505639,1490578,crypto,Will the price of XRP be above $0.90 on December 8?,2026-12-08T17:00:00Z,0,,0.51,0.49,0.3723,0.0023,53.7156,open,,,,v2
 2026-12-02T03:03:09Z,7519924,1492473,world,"Will Ukraine target Moscow on December 8, 2026?",2026-12-09T04:59:00Z,0,,0.57,0.43,0.48,0.0,41.6667,open,,,,v2
 2026-12-02T03:03:09Z,7519924,1492473,world,"Will Ukraine target Moscow on December 8, 2026?",2026-12-09T04:59:00Z,0,,0.57,0.43,0.48,0.0,41.6667,open,,,,v3
+2026-12-02T05:03:28Z,7521343,1492767,politics,"Will Donald Trump publicly insult someone on December 8, 2026?",2026-12-09T04:59:00Z,40,0.83,0.565,0.435,0.4825,0.0025,41.4511,open,,,,v2
