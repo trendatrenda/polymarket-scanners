@@ -76,8 +76,8 @@ time,ko,game,cid,team_a,q_a,ask_a,ask_b,mid_a,decision,a_won
 2026-11-25T17:02:22+00:00,1795635900,Real Madrid vs. Zalgiris Kaunas,0x7cb501cadd3fc6b5575c00640abd0027fdcb929688fe75af920eabe974bc0a41,Real Madrid,0.7006,0.72,0.29,0.715,no bet,1
 2026-11-25T17:02:22+00:00,1795635000,Kosner Baskonia vs. Anadolu Efes,0x732a6dafe06c43aacfec9ec111cefca31d11fb3fe9bc4b4a3052ff970927c919,Kosner Baskonia,0.4132,0.45,0.56,0.445,no bet,1
 2026-11-25T17:02:22+00:00,1795634100,Olympiacos B.C. vs. Hapoel Tel Aviv,0xbfd49bc4eeabcc17f07a451381642f502214194d0828035f2f7235b035911f18,Olympiacos B.C.,0.7275,0.68,0.33,0.675,no bet,1
-2026-12-03T15:02:12+00:00,1796319900,Fenerbahce vs. KK Crvena Zvezda,0xfa02624712e61db75581bc2f8abb3977d5bf75fb0d82170fd8fcce98eabb3e1f,Fenerbahce,0.7141,0.74,0.27,0.735,no bet,
-2026-12-03T15:02:12+00:00,1796319000,Anadolu Efes vs. Valencia,0x63da7b2d523ba263304447b6f0ef4a6ea180b89ae91f8f256bbd8397b0c03888,Anadolu Efes,0.5428,0.46,0.55,0.455,BET Anadolu Efes at 0.472 (our chance 0.543),
+2026-12-03T15:02:12+00:00,1796319900,Fenerbahce vs. KK Crvena Zvezda,0xfa02624712e61db75581bc2f8abb3977d5bf75fb0d82170fd8fcce98eabb3e1f,Fenerbahce,0.7141,0.74,0.27,0.735,no bet,1
+2026-12-03T15:02:12+00:00,1796319000,Anadolu Efes vs. Valencia,0x63da7b2d523ba263304447b6f0ef4a6ea180b89ae91f8f256bbd8397b0c03888,Anadolu Efes,0.5428,0.46,0.55,0.455,BET Anadolu Efes at 0.472 (our chance 0.543),0
 2026-12-03T16:02:06+00:00,1796324400,FC Bayern Munchen vs. Paris Basketball,0x89e9eec16f900a6b24f54d0287d8fcae2cb033d2aff7f7e70b76ff39d2096746,FC Bayern Munchen,0.5275,0.49,0.52,0.485,no bet,
 2026-12-03T16:02:06+00:00,1796323500,Hapoel Tel Aviv vs. Olimpia Milano,0xcaf250e5286ad3d7bb2f5a6bbe5b2935d4fdf32c87f0c6708fe6ba615b696a29,Hapoel Tel Aviv,0.6844,0.67,0.34,0.665,no bet,
 2026-12-03T17:02:14+00:00,1796328000,Virtus Bologna vs. Partizan,0x4df0a070b9404b4091429fed9b254c085002c5b5f59c086d35a324fcd479e142,Virtus Bologna,0.5916,0.56,0.45,0.555,no bet,
