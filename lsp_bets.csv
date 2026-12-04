@@ -191,3 +191,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-03T17:03:02Z,7024549,1382544,other,Will a dozen eggs cost between $2.30 and $2.40 in November?,2026-12-11T04:59:00Z,11325,0.44,0.42,0.58,0.6124,0.0024,32.6595,open,,,,v3
 2026-12-04T07:03:40Z,7001286,1375477,economy,Will November 2026 CPI MoM be -0.1%?,2026-12-11T04:59:00Z,7949,0.43,0.395,0.605,0.6224,0.0024,32.1359,open,,,,v2
 2026-12-04T11:02:34Z,7024549,1382544,other,Will a dozen eggs cost between $2.30 and $2.40 in November?,2026-12-11T04:59:00Z,11742,0.45,0.415,0.585,0.6024,0.0024,33.2005,open,,,,v2
+2026-12-04T17:03:43Z,7494364,1487972,politics,"Will Donald Trump post 60-79 Truth Social posts from December 4 to December 11, 2026?",2026-12-11T17:00:00Z,5212,0.33,0.3,0.7,0.722,0.002,27.7002,open,,,,v3
+2026-12-04T17:03:44Z,7433121,1475351,other,"Will Obama say ""Artificial"" during his Democracy Forum keynote?",2026-12-12T04:59:00Z,4162,0.37,0.36,0.64,0.6822,0.0022,29.3179,open,,,,v3
