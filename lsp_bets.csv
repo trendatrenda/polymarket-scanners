@@ -84,7 +84,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-23T17:02:45Z,6171203,1250156,other,Will Microsoft Corporation (MSFT) hit (LOW) $480 in November?,2026-12-01T04:59:59.999Z,5145,0.38,0.445,0.555,0.5922,0.0122,33.7735,lost,0.0,-20.0,2026-11-25T15:33:36Z,v2
 2026-11-23T17:02:47Z,6403112,1280263,other,Will there be exactly 3 North Korea tests in November 2026?,2026-12-01T04:59:00Z,3358,0.42,0.405,0.595,0.6,0.0,33.3333,won,33.3333,13.3333,2026-11-30T17:03:17Z,v2
 2026-11-23T17:02:49Z,6436701,1285449,other,Will SpaceX (SPCX) close above $140 end of November?,2026-11-30T21:00:00Z,0,,0.405,0.595,0.6401,0.0117,31.2449,won,31.2449,11.2449,2026-11-30T22:02:58Z,v2
-2026-11-23T17:02:49Z,6440135,1285996,politics,Will Trump speak to Volodymyr Zelenskyy by November 30?,2026-12-01T04:59:00Z,115480,0.43,0.42,0.58,0.6,0.0,33.3333,open,,,,v2
+2026-11-23T17:02:49Z,6440135,1285996,politics,Will Trump speak to Volodymyr Zelenskyy by November 30?,2026-12-01T04:59:00Z,115480,0.43,0.42,0.58,0.6,0.0,33.3333,won,33.3333,13.3333,2026-12-04T07:03:09Z,v2
 2026-11-23T17:02:51Z,6593772,1302815,world,Will USD be between 2.7M and 2.8M Iranian rials on November 30?,2026-12-01T04:59:00Z,3467,0.42,0.43,0.57,0.6132,0.0024,32.6134,won,32.6134,12.6134,2026-12-02T03:02:53Z,v2
 2026-11-23T17:02:51Z,6595332,1302903,other,Will Elon Musk’s net worth be between $800B and $900B on November 30?,2026-12-01T04:59:00Z,8874,0.43,0.415,0.585,0.6021,0.0121,33.2173,lost,0.0,-20.0,2026-12-01T08:02:58Z,v2
 2026-11-23T17:02:55Z,6645232,1250217,other,"Will Tesla, Inc. (TSLA) hit (HIGH) $405 in November?",2026-12-01T04:59:59.999Z,4032,0.51,0.57,0.43,0.4624,0.0124,43.2549,lost,0.0,-20.0,2026-11-30T15:02:36Z,v2
@@ -189,3 +189,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-03T02:03:18Z,6971954,1366218,economy,Will November 2026 Core CPI MoM be 0.2%?,2026-12-10T13:30:00Z,3523,0.41,0.39,0.61,0.6224,0.0024,32.1359,open,,,,v2
 2026-12-03T17:03:02Z,7001286,1375477,economy,Will November 2026 CPI MoM be -0.1%?,2026-12-11T04:59:00Z,6574,0.44,0.445,0.555,0.5678,0.0025,35.2267,open,,,,v3
 2026-12-03T17:03:02Z,7024549,1382544,other,Will a dozen eggs cost between $2.30 and $2.40 in November?,2026-12-11T04:59:00Z,11325,0.44,0.42,0.58,0.6124,0.0024,32.6595,open,,,,v3
+2026-12-04T07:03:40Z,7001286,1375477,economy,Will November 2026 CPI MoM be -0.1%?,2026-12-11T04:59:00Z,7949,0.43,0.395,0.605,0.6224,0.0024,32.1359,open,,,,v2
