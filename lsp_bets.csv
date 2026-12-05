@@ -114,10 +114,10 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-28T17:03:20Z,7367089,1463123,other,Google Year in Search 2026 released by December 5?,2026-12-06T04:59:00Z,1505,0.41,0.385,0.615,0.6423,0.0023,31.1379,open,,,,v2
 2026-11-28T17:03:20Z,7179793,1427073,other,Will TALK win Canada's Choice 2027?,2026-12-06T04:59:00Z,3878,0.43,0.5,0.5,0.5225,0.0025,38.2778,lost,0.0,-20.0,2026-12-05T09:02:35Z,v3
 2026-11-28T17:03:20Z,7367089,1463123,other,Google Year in Search 2026 released by December 5?,2026-12-06T04:59:00Z,1505,0.41,0.385,0.615,0.6423,0.0023,31.1379,open,,,,v3
-2026-11-28T23:02:43Z,7425131,1473861,crypto,"Will the price of Ethereum be above $1,700 on December 5?",2026-12-05T17:00:00Z,12,,0.34,0.66,0.6822,0.0022,29.3179,open,,,,v2
-2026-11-28T23:02:44Z,7425174,1473865,crypto,Will the price of Solana be above $70 on December 5?,2026-12-05T17:00:00Z,0,,0.495,0.505,0.5271,0.0025,37.9426,open,,,,v2
-2026-11-28T23:02:44Z,7425131,1473861,crypto,"Will the price of Ethereum be above $1,700 on December 5?",2026-12-05T17:00:00Z,12,,0.34,0.66,0.6822,0.0022,29.3179,open,,,,v3
-2026-11-29T00:03:05Z,7425153,1473863,crypto,"Will the price of Bitcoin be above $60,000 on December 5?",2026-12-05T17:00:00Z,40,,0.445,0.555,0.5889,0.0024,33.9596,open,,,,v2
+2026-11-28T23:02:43Z,7425131,1473861,crypto,"Will the price of Ethereum be above $1,700 on December 5?",2026-12-05T17:00:00Z,12,,0.34,0.66,0.6822,0.0022,29.3179,won,29.3179,9.3179,2026-12-05T18:02:28Z,v2
+2026-11-28T23:02:44Z,7425174,1473865,crypto,Will the price of Solana be above $70 on December 5?,2026-12-05T17:00:00Z,0,,0.495,0.505,0.5271,0.0025,37.9426,won,37.9426,17.9426,2026-12-05T18:02:29Z,v2
+2026-11-28T23:02:44Z,7425131,1473861,crypto,"Will the price of Ethereum be above $1,700 on December 5?",2026-12-05T17:00:00Z,12,,0.34,0.66,0.6822,0.0022,29.3179,won,29.3179,9.3179,2026-12-05T18:02:29Z,v3
+2026-11-29T00:03:05Z,7425153,1473863,crypto,"Will the price of Bitcoin be above $60,000 on December 5?",2026-12-05T17:00:00Z,40,,0.445,0.555,0.5889,0.0024,33.9596,won,33.9596,13.9596,2026-12-05T18:02:29Z,v2
 2026-11-29T12:03:31Z,7402470,1469935,other,Will there be 0 earthquakes of 6.5 or above magnitude worldwide?,2026-12-06T23:59:00Z,245,0.44,0.435,0.565,0.5824,0.0024,34.3385,open,,,,v2
 2026-11-29T12:03:31Z,7402470,1469935,other,Will there be 0 earthquakes of 6.5 or above magnitude worldwide?,2026-12-06T23:59:00Z,245,0.44,0.435,0.565,0.5824,0.0024,34.3385,open,,,,v3
 2026-11-29T17:03:42Z,7350592,1266253,world,"Next Israeli government formed by December 6, 2026?",2026-12-07T04:59:00Z,34154,0.48,0.46,0.54,0.5525,0.0025,36.2007,open,,,,v2
@@ -197,3 +197,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-05T10:37:47Z,7326925,1455196,other,"Will NVIDIA close below its pre-Jensen return closing low by December 11, 2026?",2026-12-12T04:59:00Z,17865,0.4,0.453,0.547,0.5922,0.0122,33.7735,open,,,,v3
 2026-12-05T12:02:57Z,7564759,1502340,politics,"Will Trump's approval rating be between 38.0 and 38.4 on December 11, 2026?",2026-12-12T04:59:00Z,20,0.25,0.405,0.595,0.6124,0.0024,32.6595,open,,,,v3
 2026-12-05T17:02:21Z,7515522,1491824,politics,Will GPS win 77-79 seats in the 2026 Sarawak state election?,2026-12-13T04:59:00Z,89,0.42,0.38,0.62,0.6423,0.0023,31.1379,open,,,,v3
+2026-12-05T18:02:55Z,7515522,1491824,politics,Will GPS win 77-79 seats in the 2026 Sarawak state election?,2026-12-13T04:59:00Z,89,0.42,0.365,0.635,0.6423,0.0023,31.1379,open,,,,v2
