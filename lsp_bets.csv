@@ -195,3 +195,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-04T17:03:44Z,7433121,1475351,other,"Will Obama say ""Artificial"" during his Democracy Forum keynote?",2026-12-12T04:59:00Z,4162,0.37,0.36,0.64,0.6822,0.0022,29.3179,open,,,,v3
 2026-12-05T10:37:47Z,7326925,1455196,other,"Will NVIDIA close below its pre-Jensen return closing low by December 11, 2026?",2026-12-12T04:59:00Z,17865,0.4,0.453,0.547,0.5922,0.0122,33.7735,open,,,,v2
 2026-12-05T10:37:47Z,7326925,1455196,other,"Will NVIDIA close below its pre-Jensen return closing low by December 11, 2026?",2026-12-12T04:59:00Z,17865,0.4,0.453,0.547,0.5922,0.0122,33.7735,open,,,,v3
+2026-12-05T12:02:57Z,7564759,1502340,politics,"Will Trump's approval rating be between 38.0 and 38.4 on December 11, 2026?",2026-12-12T04:59:00Z,20,0.25,0.405,0.595,0.6124,0.0024,32.6595,open,,,,v3
