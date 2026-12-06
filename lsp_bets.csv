@@ -204,3 +204,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-06T12:03:08Z,7578126,1506514,other,Will there be 0 earthquakes of 6.5 or above magnitude worldwide?,2026-12-13T23:59:00Z,186,0.47,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v3
 2026-12-06T18:02:42Z,7573544,1505385,other,Will 185+ ships transit the Bab el-Mandeb Strait week of December 7?,2026-12-14T04:59:00Z,73,0.58,0.575,0.425,0.4325,0.0025,46.248,open,,,,v3
 2026-12-06T19:03:42Z,7573551,1505386,other,Will 195+ ships transit the Panama Canal week of December 7?,2026-12-14T04:59:00Z,79,0.44,0.39,0.61,0.6551,0.0023,30.5304,open,,,,v3
+2026-12-06T23:03:38Z,7573567,1505389,other,Will 32+ ships transit the Bab el-Mandeb Strait on any day week of December 7?,2026-12-14T04:59:00Z,51,,0.54,0.46,0.5025,0.0025,39.801,open,,,,v3
