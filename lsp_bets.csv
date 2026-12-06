@@ -200,3 +200,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-05T18:02:55Z,7515522,1491824,politics,Will GPS win 77-79 seats in the 2026 Sarawak state election?,2026-12-13T04:59:00Z,89,0.42,0.365,0.635,0.6423,0.0023,31.1379,open,,,,v2
 2026-12-05T23:03:28Z,7611420,1512238,crypto,Will the price of Ethereum be above $900 on December 12?,2026-12-12T17:00:00Z,0,,0.52,0.48,0.0807,0.0007,247.721,open,,,,v2
 2026-12-05T23:03:29Z,7611449,1512240,crypto,"Will the price of Bitcoin be above $42,000 on December 12?",2026-12-12T17:00:00Z,92,,0.52,0.48,0.4913,0.0025,40.7102,open,,,,v2
+2026-12-06T12:03:08Z,7578126,1506514,other,Will there be 0 earthquakes of 6.5 or above magnitude worldwide?,2026-12-13T23:59:00Z,186,0.47,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v2
+2026-12-06T12:03:08Z,7578126,1506514,other,Will there be 0 earthquakes of 6.5 or above magnitude worldwide?,2026-12-13T23:59:00Z,186,0.47,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v3
