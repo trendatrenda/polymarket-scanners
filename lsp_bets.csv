@@ -219,3 +219,9 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-07T16:03:50Z,7650807,1520953,crypto,"Will Ethereum reach $1,600 December 7-13?",2026-12-14T05:00:00Z,995,0.41,0.435,0.565,0.5725,0.0025,34.9375,open,,,,v2
 2026-12-07T16:03:52Z,7514689,1491658,other,"Will ""George Michael: The Faith Tour"" score at least 88 on the Rotten Tomatoes Tomatometer?",2026-12-14T15:00:00Z,5,,0.495,0.505,0.5418,0.0025,36.9133,open,,,,v2
 2026-12-07T16:03:52Z,5673503,1185010,economy,Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?,2026-12-15T00:00:00Z,25208,0.61,0.6,0.4,0.4124,0.0024,48.4944,open,,,,v2
+2026-12-07T17:03:19Z,6684985,1314910,other,Will Vitality Win the PGL Major Singapore 2026?,2026-12-15T04:59:00Z,266002,0.33,0.335,0.665,0.6811,0.0111,29.3662,open,,,,v2
+2026-12-07T17:03:19Z,7399053,1071679,other,"Next Claude Opus (5.6+) released by December 14, 2026?",2026-12-15T04:59:00Z,20192,0.32,0.315,0.685,0.7105,0.0105,28.1492,open,,,,v2
+2026-12-07T17:03:19Z,7404091,1103837,other,"Next Claude Sonnet (5.6+) released by December 14, 2026?",2026-12-15T04:59:00Z,3023,0.34,0.37,0.63,0.6614,0.0114,30.24,open,,,,v2
+2026-12-07T17:03:20Z,7568520,1503682,other,Will commitments to the TownSquare public sale on Legion exceed $4M?,2026-12-15T04:59:00Z,439,0.6,0.545,0.455,0.4725,0.0025,42.3288,open,,,,v2
+2026-12-07T17:03:20Z,6684985,1314910,other,Will Vitality Win the PGL Major Singapore 2026?,2026-12-15T04:59:00Z,266002,0.33,0.335,0.665,0.6811,0.0111,29.3662,open,,,,v3
+2026-12-07T17:03:20Z,7404091,1103837,other,"Next Claude Sonnet (5.6+) released by December 14, 2026?",2026-12-15T04:59:00Z,3023,0.34,0.37,0.63,0.6614,0.0114,30.24,open,,,,v3
