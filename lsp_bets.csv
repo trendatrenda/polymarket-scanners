@@ -131,10 +131,10 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-30T06:02:52Z,7389684,1467598,other,Will 36+ ships transit the Bab el-Mandeb Strait on any day week of November 30?,2026-12-07T04:59:00Z,302,0.45,0.4,0.6,0.6423,0.0023,31.1379,open,,,,v2
 2026-11-30T07:02:42Z,7389660,1467594,other,Will 320+ ships transit the Suez Canal week of November 30?,2026-12-07T04:59:00Z,238,0.42,0.35,0.65,0.6722,0.0022,29.7526,open,,,,v2
 2026-11-30T07:02:42Z,7389666,1467595,other,Will 195+ ships transit the Panama Canal week of November 30?,2026-12-07T04:59:00Z,164,0.59,0.4,0.6,0.5337,0.0025,37.4749,open,,,,v2
-2026-11-30T07:02:42Z,7468892,1482303,crypto,"Will Bitcoin reach $64,000 November 30-December 6?",2026-12-07T05:00:00Z,1368,0.36,0.355,0.645,0.6523,0.0023,30.6619,open,,,,v2
-2026-11-30T07:02:43Z,7468931,1482306,crypto,"Will Ethereum reach $1,800 November 30-December 6?",2026-12-07T05:00:00Z,558,,0.375,0.625,0.6382,0.0023,31.339,open,,,,v2
+2026-11-30T07:02:42Z,7468892,1482303,crypto,"Will Bitcoin reach $64,000 November 30-December 6?",2026-12-07T05:00:00Z,1368,0.36,0.355,0.645,0.6523,0.0023,30.6619,won,30.6619,10.6619,2026-12-07T06:02:37Z,v2
+2026-11-30T07:02:43Z,7468931,1482306,crypto,"Will Ethereum reach $1,800 November 30-December 6?",2026-12-07T05:00:00Z,558,,0.375,0.625,0.6382,0.0023,31.339,won,31.339,11.339,2026-12-07T06:02:37Z,v2
 2026-11-30T09:03:12Z,7389677,1467597,other,Will 5+ ships transit the Strait of Hormuz on any day week of November 30?,2026-12-07T04:59:00Z,110,0.54,0.5,0.5,0.5221,0.0025,38.3065,open,,,,v2
-2026-11-30T13:03:33Z,7468984,1482311,crypto,Will XRP reach $1.00 November 30-December 6?,2026-12-07T05:00:00Z,549,0.63,0.49,0.51,0.5525,0.0025,36.2007,open,,,,v2
+2026-11-30T13:03:33Z,7468984,1482311,crypto,Will XRP reach $1.00 November 30-December 6?,2026-12-07T05:00:00Z,549,0.63,0.49,0.51,0.5525,0.0025,36.2007,won,36.2007,16.2007,2026-12-07T06:02:38Z,v2
 2026-11-30T17:03:36Z,7001926,1375696,other,Will Forgotten Island be nominated for Best Motion Picture – Animated at the 84th Golden Globes?,2026-12-08T04:59:00Z,0,,0.49,0.51,0.5525,0.0025,36.2007,open,,,,v2
 2026-11-30T17:03:36Z,7001943,1375703,other,Will Yura Borisov be nominated for Best Actor – Musical or Comedy at the 84th Golden Globes?,2026-12-08T04:59:00Z,0,,0.355,0.645,0.6921,0.0021,28.8959,open,,,,v2
 2026-11-30T17:03:37Z,7001956,1375704,other,Will Meryl Streep be nominated for Best Actress – Musical or Comedy at the 84th Golden Globes?,2026-12-08T04:59:00Z,0,,0.33,0.67,0.7121,0.0021,28.0876,open,,,,v2
@@ -207,3 +207,6 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-06T23:03:38Z,7573567,1505389,other,Will 32+ ships transit the Bab el-Mandeb Strait on any day week of December 7?,2026-12-14T04:59:00Z,51,,0.54,0.46,0.5025,0.0025,39.801,open,,,,v3
 2026-12-07T01:53:14Z,7638249,1517888,crypto,"Will the price of Ethereum be above $1,400 on December 13?",2026-12-13T17:00:00Z,129,,0.57,0.43,0.4325,0.0025,46.248,open,,,,v2
 2026-12-07T01:53:14Z,7638249,1517888,crypto,"Will the price of Ethereum be above $1,400 on December 13?",2026-12-13T17:00:00Z,129,,0.57,0.43,0.4325,0.0025,46.248,open,,,,v3
+2026-12-07T06:03:04Z,7578117,1506513,other,Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?,2026-12-13T23:59:00Z,1565,0.3,0.3,0.7,0.7121,0.0021,28.0876,open,,,,v2
+2026-12-07T06:03:05Z,7573538,1505384,other,Will 310+ ships transit the Suez Canal week of December 7?,2026-12-14T04:59:00Z,39,0.52,0.48,0.52,0.5607,0.0025,35.6696,open,,,,v2
+2026-12-07T06:03:05Z,7573546,1505385,other,Will 195+ ships transit the Bab el-Mandeb Strait week of December 7?,2026-12-14T04:59:00Z,59,0.3,0.305,0.695,0.7121,0.0021,28.0876,open,,,,v2
