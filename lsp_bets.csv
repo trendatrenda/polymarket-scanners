@@ -211,3 +211,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-07T06:03:05Z,7573538,1505384,other,Will 310+ ships transit the Suez Canal week of December 7?,2026-12-14T04:59:00Z,39,0.52,0.48,0.52,0.5607,0.0025,35.6696,open,,,,v2
 2026-12-07T06:03:05Z,7573546,1505385,other,Will 195+ ships transit the Bab el-Mandeb Strait week of December 7?,2026-12-14T04:59:00Z,59,0.3,0.305,0.695,0.7121,0.0021,28.0876,open,,,,v2
 2026-12-07T08:03:22Z,7573533,1505383,other,Will 14+ ships transit the Strait of Hormuz week of December 7?,2026-12-14T04:59:00Z,189,0.43,0.58,0.42,0.4325,0.0025,46.248,open,,,,v2
+2026-12-07T12:02:41Z,5673503,1185010,economy,Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?,2026-12-15T00:00:00Z,25077,0.6,0.59,0.41,0.4224,0.0024,47.3444,open,,,,v3
