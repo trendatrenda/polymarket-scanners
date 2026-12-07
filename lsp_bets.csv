@@ -162,7 +162,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-30T22:03:25Z,7002158,1375729,other,Will Sally Field be nominated for Best Actress – Limited Series at the 84th Golden Globes?,2026-12-08T04:59:00Z,0,,0.43,0.57,0.3322,0.0022,60.2027,open,,,,v2
 2026-12-01T06:03:15Z,5730920,1194170,other,Will AutoZone Q1 domestic same store sales growth be between 2.5% and 3.5%?,2026-12-08T14:30:00Z,4355,0.36,0.475,0.525,0.5425,0.0125,36.8694,open,,,,v2
 2026-12-01T11:02:37Z,7002101,1375716,other,Will Jon Hamm be nominated for Best Actor – Television Drama at the 84th Golden Globes?,2026-12-08T04:59:00Z,0,,0.465,0.535,0.5824,0.0024,34.3385,open,,,,v2
-2026-12-01T13:03:31Z,7411742,1471363,politics,"Will Donald Trump post 60-79 Truth Social posts from December 1 to December 8, 2026?",2026-12-08T17:00:00Z,9262,0.34,0.36,0.64,0.6523,0.0023,30.6619,open,,,,v2
+2026-12-01T13:03:31Z,7411742,1471363,politics,"Will Donald Trump post 60-79 Truth Social posts from December 1 to December 8, 2026?",2026-12-08T17:00:00Z,9262,0.34,0.36,0.64,0.6523,0.0023,30.6619,won,30.6619,10.6619,2026-12-07T01:52:44Z,v2
 2026-12-01T13:03:32Z,7402946,1469999,other,"Will ""Last Christmas - Wham!"" be the Billboard Hot 100 #2 song for the week of December 12?",2026-12-08T23:59:00Z,3426,0.43,0.37,0.63,0.6523,0.0023,30.6619,open,,,,v2
 2026-12-01T14:03:28Z,6991594,1373011,world,Will China’s CPI increase by between 0.5% and 0.6% over the 12 month period ending in November 2026?,2026-12-09T01:30:00Z,7958,0.48,0.475,0.525,0.5325,0.0025,37.5593,open,,,,v2
 2026-12-01T14:03:28Z,6991594,1373011,world,Will China’s CPI increase by between 0.5% and 0.6% over the 12 month period ending in November 2026?,2026-12-09T01:30:00Z,7958,0.48,0.475,0.525,0.5325,0.0025,37.5593,open,,,,v3
@@ -205,3 +205,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-06T18:02:42Z,7573544,1505385,other,Will 185+ ships transit the Bab el-Mandeb Strait week of December 7?,2026-12-14T04:59:00Z,73,0.58,0.575,0.425,0.4325,0.0025,46.248,open,,,,v3
 2026-12-06T19:03:42Z,7573551,1505386,other,Will 195+ ships transit the Panama Canal week of December 7?,2026-12-14T04:59:00Z,79,0.44,0.39,0.61,0.6551,0.0023,30.5304,open,,,,v3
 2026-12-06T23:03:38Z,7573567,1505389,other,Will 32+ ships transit the Bab el-Mandeb Strait on any day week of December 7?,2026-12-14T04:59:00Z,51,,0.54,0.46,0.5025,0.0025,39.801,open,,,,v3
+2026-12-07T01:53:14Z,7638249,1517888,crypto,"Will the price of Ethereum be above $1,400 on December 13?",2026-12-13T17:00:00Z,129,,0.57,0.43,0.4325,0.0025,46.248,open,,,,v2
+2026-12-07T01:53:14Z,7638249,1517888,crypto,"Will the price of Ethereum be above $1,400 on December 13?",2026-12-13T17:00:00Z,129,,0.57,0.43,0.4325,0.0025,46.248,open,,,,v3
