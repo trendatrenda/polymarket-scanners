@@ -111,14 +111,14 @@ def key_players(team, players, before_ko):
 
 
 # ---------------------------------------------------------------------------- 2. NEWS
-def month_cost():
+def month_cost(cost_file=COST):
     m = now().strftime("%Y-%m")
-    return sum(f(r["usd"]) for r in read(COST) if str(r.get("time", "")).startswith(m))
+    return sum(f(r["usd"]) for r in read(cost_file) if str(r.get("time", "")).startswith(m))
 
 
-def ask(key, prompt):
+def ask(key, prompt, sites=SITES, uses=2):
     body = {"model": MODEL, "max_tokens": 2500, "messages": [{"role": "user", "content": prompt}],
-            "tools": [{"type": "web_search_20250305", "name": "web_search", "max_uses": 2, "allowed_domains": SITES}]}
+            "tools": [{"type": "web_search_20250305", "name": "web_search", "max_uses": uses, "allowed_domains": sites}]}
     msgs, text, usd, waited = body["messages"], "", 0.0, False
     for _ in range(5):
         req = urllib.request.Request(API, data=json.dumps(body).encode(), method="POST", headers={
@@ -163,6 +163,29 @@ STATUS must be one of: OUT (ruled out / injured / suspended for this game), DOUB
 Write nothing else after the lines."""
 
 
+# #37c (added 6 Dec): the same 4 sites + LOCAL media of each club's country, up to 3 searches,
+# and the question turned around: "who is MISSING tonight?" instead of "check these 3 players".
+SITES_C = SITES + ["marca.com", "as.com", "mundodeportivo.com",            # Spain
+                   "sdna.gr", "gazzetta.gr",                                 # Greece
+                   "fanatik.com.tr", "basketfaul.com",                       # Turkey
+                   "sportklub.rs", "mozzartsport.com",                       # Serbia
+                   "basketnews.lt",                                          # Lithuania
+                   "sport5.co.il",                                           # Israel
+                   "gazzetta.it", "lequipe.fr", "kicker.de"]                 # Italy, France, Germany
+PROMPT_C = """Today is {today} (UTC). Your training knowledge is older than today: trust dated news you find.
+EuroLeague game: {team} vs {opp}, tip-off {tip} UTC.
+
+Find out WHO IS MISSING tonight for BOTH teams: injured, ill, suspended, or rested. Search the latest
+team news (last 3 days), including local-language sports media of each club's country.
+Then answer in exactly this form, nothing else after it:
+{team} key players -- one line each:  PLAYER NAME | STATUS | source link
+{mine_lines}
+{opp} key players -- one line each:  PLAYER NAME | STATUS | source link
+{theirs_lines}
+OTHER OUT: names of any other players ruled out (or "none")
+STATUS must be one of: OUT, DOUBTFUL, PLAYING (no problem reported, or confirmed fit), UNKNOWN."""
+
+
 def parse_status(text, names):
     out, src = {}, []
     for line in text.splitlines():
@@ -192,35 +215,62 @@ def settle(eb, paper):
     return eb
 
 
-def report(eb, paper):
+def accuracy(eb, players):
+    """After a game: compare what the check said with who actually played (official box score)."""
+    by_team = {}
+    for r in players:
+        by_team.setdefault(r["team"], []).append(r)
+    hit = miss = false_alarm = right_playing = 0
+    for b in eb:
+        if b["status"] not in ("won", "lost"):
+            continue
+        for team_col, st_col in (("el_team", "statuses"), ("el_opp", "opp_statuses")):
+            rows = [r for r in by_team.get(b[team_col], []) if abs(f(r["ko"]) - f(b["ko"])) < 86400]
+            if not rows or not b.get(st_col):
+                continue
+            played = {nice(r["player"]) for r in rows if f(r["min"]) > 0}
+            for part in b[st_col].split("; "):
+                if ": " not in part:
+                    continue
+                name, st = part.rsplit(": ", 1)
+                did = name in played
+                if st == "OUT":
+                    hit, false_alarm = hit + (not did), false_alarm + did
+                else:
+                    miss, right_playing = miss + (not did), right_playing + did
+    return hit, miss, false_alarm, right_playing
+
+
+def report(eb, paper, label="#37b", cost_file=COST, players=()):
     done = [b for b in eb if b["status"] in ("won", "lost")]
     took = [b for b in done if b["decision"] == "BET"]
     skip = [b for b in done if b["decision"] != "BET"]
     by = {(b["cid"], b["team"]): b for b in paper}
     pnl37 = sum(f(by[(b["cid"], b["team"])]["pnl"]) for b in done if (b["cid"], b["team"]) in by)
-    print(f"\n#37b INJURY CHECK   checked {len(eb)} of #37's bets   settled {len(done)}")
+    print(f"\n{label} INJURY CHECK   checked {len(eb)} of #37's bets   settled {len(done)}")
     if done:
         skip_pnl = sum(f(by[(b["cid"], b["team"])]["pnl"]) for b in skip if (b["cid"], b["team"]) in by)
-        print(f"  same games: #37 ${pnl37:+.2f}   #37b ${sum(f(b['pnl']) for b in took):+.2f}")
-        print(f"  bets #37b skipped: {len(skip)} -- {sum(b['status'] == 'won' for b in skip)} of them won; "
+        print(f"  same games: #37 ${pnl37:+.2f}   {label} ${sum(f(b['pnl']) for b in took):+.2f}")
+        print(f"  bets {label} skipped: {len(skip)} -- {sum(b['status'] == 'won' for b in skip)} of them won; "
               f"they made ${skip_pnl:+.2f} for #37 (negative = skipping them helped)")
-    print(f"  injury-check cost this month: ${month_cost():.2f} (cap ${MONTH_CAP:.0f})")
+    hit, miss, fa, ok = accuracy(eb, players)
+    if hit + miss + fa + ok:
+        print(f"  ACCURACY vs box scores: absences caught {hit}, absences MISSED {miss}, false alarms {fa}, "
+              f"correctly playing {ok}")
+    print(f"  injury-check cost this month: ${month_cost(cost_file):.2f} (cap ${MONTH_CAP:.0f})")
 
 
-def main():
-    boxes.RUN_SECONDS = 90                                 # top up new box scores (usually 0-4 games)
-    try:
-        boxes.main()
-    except Exception as e:
-        print(f"  box score top-up skipped: {type(e).__name__}")
-    paper, eb = read(PAPER), read(BETS)
-    eb = settle(eb, paper)
+VARIANTS = [  # label, bets file, cost file, sites, searches, prompt
+    ("#37b", BETS, COST, SITES, 2, "B"),
+    ("#37c", HERE / "ec_bets.csv", HERE / "ec_cost.csv", SITES_C, 3, "C"),
+]
+
+
+def run_variant(label, bets_file, cost_file, sites, uses, kind, paper, players, names, key):
+    eb = settle(read(bets_file), paper)
     done = {(b["cid"], b["team"]) for b in eb}
     todo = [b for b in paper if (b["cid"], b["team"]) not in done and b["status"] == "open"
             and int(f(b["ko"])) > time.time()]
-    players = read(PLAYERS)
-    names = sorted({r["team"] for r in players})
-    key = os.environ.get("ANTHROPIC_API_KEY", "").strip()   # 25 Nov fix: the secret ends with a line break
     for b in todo:
         home, away = [s.strip() for s in b["game"].split(" vs. ")] if " vs. " in b["game"] else (b["team"], "")
         opp_poly = away if same_team(b["team"], home) >= same_team(b["team"], away) else home
@@ -235,32 +285,51 @@ def main():
             row.update(decision="BET", note="no player data -- same as #37", check_usd=0)
         elif not key:
             row.update(decision="BET", note="no API key -- same as #37", check_usd=0)
-        elif month_cost() >= MONTH_CAP:
+        elif month_cost(cost_file) >= MONTH_CAP:
             row.update(decision="BET", note="monthly cap reached -- same as #37", check_usd=0)
         else:
             tip = datetime.fromtimestamp(int(f(b["ko"])), timezone.utc).strftime("%Y-%m-%d %H:%M")
-            text, usd, err = ask(key, PROMPT.format(today=now().strftime("%Y-%m-%d"), team=me, opp=opp or opp_poly,
-                                                    tip=tip, mine=", ".join(n for n, _ in mine),
-                                                    theirs=", ".join(n for n, _ in theirs) or "(no data)"))
-            with COST.open("a", newline="") as fh:
+            args = dict(today=now().strftime("%Y-%m-%d"), team=me, opp=opp or opp_poly, tip=tip)
+            if kind == "C":
+                prompt = PROMPT_C.format(**args, mine_lines="\n".join(n for n, _ in mine),
+                                         theirs_lines="\n".join(n for n, _ in theirs) or "(no data)")
+            else:
+                prompt = PROMPT.format(**args, mine=", ".join(n for n, _ in mine),
+                                       theirs=", ".join(n for n, _ in theirs) or "(no data)")
+            text, usd, err = ask(key, prompt, sites, uses)
+            with cost_file.open("a", newline="") as fh:
                 w = csv.writer(fh)
                 if fh.tell() == 0:
                     w.writerow(["time", "game", "usd"])
                 w.writerow([now().isoformat(timespec="seconds"), b["game"], round(usd, 5)])
             st, src = parse_status(text, [n for n, _ in mine])
             ost, osrc = parse_status(text, [n for n, _ in theirs])
+            other = next((l.split(":", 1)[1].strip() for l in text.splitlines() if l.upper().startswith("OTHER OUT")), "")
             out = [n for n, s in st.items() if s == "OUT"]
             row.update(statuses="; ".join(f"{n}: {s}" for n, s in st.items()),
                        opp_statuses="; ".join(f"{n}: {s}" for n, s in ost.items()),
-                       sources=" ".join(src + osrc)[:400], check_usd=round(usd, 4),
-                       decision="SKIP" if out else "BET",
+                       sources=(" ".join(src + osrc) + (f" | other out: {other}" if other else ""))[:400],
+                       check_usd=round(usd, 4), decision="SKIP" if out else "BET",
                        note=("key player OUT: " + ", ".join(out)) if out else
                        (f"check failed: {err[:80]} -- same as #37" if err else "no key player out"))
         eb.append(row)
-        print(f"  {b['game']}: #37 bets {b['team']} -> #37b {row['decision']} ({row['note']})   "
+        print(f"  {label} {b['game']}: #37 bets {b['team']} -> {row['decision']} ({row['note']})   "
               f"[{row.get('statuses') or row['key_players']}]")
-    write(BETS, B_FIELDS, settle(eb, paper))
-    report(eb, paper)
+    write(bets_file, B_FIELDS, settle(eb, paper))
+    report(eb, paper, label, cost_file, players)
+
+
+def main():
+    boxes.RUN_SECONDS = 90                                 # top up new box scores (usually 0-4 games)
+    try:
+        boxes.main()
+    except Exception as e:
+        print(f"  box score top-up skipped: {type(e).__name__}")
+    paper, players = read(PAPER), read(PLAYERS)
+    names = sorted({r["team"] for r in players})
+    key = os.environ.get("ANTHROPIC_API_KEY", "").strip()   # 25 Nov fix: the secret ends with a line break
+    for v in VARIANTS:
+        run_variant(*v, paper, players, names, key)
 
 
 if __name__ == "__main__":

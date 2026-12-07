@@ -67,6 +67,7 @@ F_FIELDS = ["time", "market_id", "event", "topic", "cid", "question", "end", "q"
 TEAM = "v3"      # 13 Nov fix: the small agents "think" before answering and ran out of room at 350 words-ish
                  # (stop: max_tokens). Now they get SMALL_TOKENS. Only v3 rows count in the verdict.
 SMALL_TOKENS = 2500                                    # room for thinking + a short answer (< $0.002 each)
+JUDGE_TOKENS = 3000      # 7 Dec fix: the judge also thinks first; 900 ran out once in 108 markets
 B_FIELDS = ["placed", "market_id", "event", "topic", "cid", "question", "end", "side", "token", "q", "avg_ask",
             "fee", "cost", "shares", "status", "settled", "payout", "pnl"]
 EXTRA_SKIP = re.compile(r"\b(election|elections|senate|house seat|governor|mayor|primary|runoff|nominee|"
@@ -343,7 +344,7 @@ def team(key, m, stop):
         elif prob(txt) is None:
             errs.append(f"{name}: no number")
     out["errors"] = one_line("; ".join(errs), 300)
-    verdict, err = ask(BIG, P_JUDGE, 900, rules_read=rules_read, facts=facts, searches=out["searches"],
+    verdict, err = ask(BIG, P_JUDGE, JUDGE_TOKENS, rules_read=rules_read, facts=facts, searches=out["searches"],
                        yes_case=ys[0] or "(unavailable)", no_case=ns[0] or "(unavailable)")
     if err or prob(verdict) is None:
         out["note"] += f"judge failed ({err or 'no number; reply ended: ' + one_line(verdict[-120:], 120)})"
