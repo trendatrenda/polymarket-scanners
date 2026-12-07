@@ -225,3 +225,6 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-07T17:03:20Z,7568520,1503682,other,Will commitments to the TownSquare public sale on Legion exceed $4M?,2026-12-15T04:59:00Z,439,0.6,0.545,0.455,0.4725,0.0025,42.3288,open,,,,v2
 2026-12-07T17:03:20Z,6684985,1314910,other,Will Vitality Win the PGL Major Singapore 2026?,2026-12-15T04:59:00Z,266002,0.33,0.335,0.665,0.6811,0.0111,29.3662,open,,,,v3
 2026-12-07T17:03:20Z,7404091,1103837,other,"Next Claude Sonnet (5.6+) released by December 14, 2026?",2026-12-15T04:59:00Z,3023,0.34,0.37,0.63,0.6614,0.0114,30.24,open,,,,v3
+2026-12-07T19:03:17Z,7660124,1523640,crypto,"Will the price of Ethereum be above $1,500 on December 14?",2026-12-14T17:00:00Z,0,,0.39,0.61,0.6423,0.0023,31.1379,open,,,,v2
+2026-12-07T19:03:17Z,7660144,1523642,crypto,"Will the price of Bitcoin be above $46,000 on December 14?",2026-12-14T17:00:00Z,0,,0.6,0.4,0.4325,0.0025,46.248,open,,,,v2
+2026-12-07T19:03:19Z,7660189,1523646,crypto,Will the price of XRP be above $0.60 on December 14?,2026-12-14T17:00:00Z,0,,0.503,0.497,0.0666,0.0006,300.2262,open,,,,v2
