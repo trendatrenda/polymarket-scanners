@@ -33,7 +33,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-22T17:03:16Z,6027339,1231997,politics,Will PP receive between 30% and 32% of the vote in the 2026 Spanish general election?,2026-11-30T04:59:00Z,7287,0.45,0.415,0.585,0.6021,0.0121,33.2173,open,,,,v2
 2026-11-22T17:03:16Z,6027370,1231999,politics,Will Vox receive between 16% and 18% of the vote in the 2026 Spanish general election?,2026-11-30T04:59:00Z,8755,0.33,0.32,0.68,0.7105,0.0105,28.1492,open,,,,v2
 2026-11-22T17:03:17Z,6027430,1232024,politics,Spain General Election: PSOE gains seats?,2026-11-30T04:59:00Z,15457,0.31,0.32,0.68,0.6909,0.0109,28.9486,won,28.9486,8.9486,2026-12-08T10:02:34Z,v2
-2026-11-22T17:03:17Z,6029137,1232330,politics,Will PSOE win the most seats in Biscay in the 2026 Spanish general election?,2026-11-30T04:59:00Z,8492,0.41,0.385,0.615,0.6417,0.0117,31.1694,open,,,,v2
+2026-11-22T17:03:17Z,6029137,1232330,politics,Will PSOE win the most seats in Biscay in the 2026 Spanish general election?,2026-11-30T04:59:00Z,8492,0.41,0.385,0.615,0.6417,0.0117,31.1694,lost,0.0,-20.0,2026-12-08T12:02:26Z,v2
 2026-11-22T17:03:17Z,6029248,1232335,politics,Will PSOE win the most seats in Badajoz in the 2026 Spanish general election?,2026-11-30T04:59:00Z,6719,0.33,0.345,0.655,0.6909,0.0109,28.9486,won,28.9486,8.9486,2026-11-30T07:02:17Z,v2
 2026-11-22T17:03:18Z,6029656,1232355,politics,Will PSOE win the most seats in Cáceres in the 2026 Spanish general election?,2026-11-30T04:59:00Z,19179,0.35,0.345,0.655,0.6794,0.0111,29.4372,open,,,,v2
 2026-11-22T17:03:18Z,6029997,1232401,politics,Will ERC win the most seats in Lleida in the 2026 Spanish general election?,2026-11-30T04:59:00Z,7906,0.31,0.335,0.665,0.6811,0.0111,29.3662,won,29.3662,9.3662,2026-11-30T07:02:17Z,v2
@@ -235,3 +235,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-08T04:04:11Z,7660161,1523643,crypto,Will the price of Solana be between $50 and $60 on December 14?,2026-12-14T17:00:00Z,0,,0.46,0.54,0.5824,0.0024,34.3385,open,,,,v2
 2026-12-08T04:04:11Z,7660170,1523644,crypto,Will the price of Solana be above $60 on December 14?,2026-12-14T17:00:00Z,0,,0.45,0.55,0.5824,0.0024,34.3385,open,,,,v2
 2026-12-08T05:02:54Z,6977284,1367910,other,Will Koumba Diallo come in third-place on The Voice season 30?,2026-12-15T04:59:00Z,2218,0.18,0.435,0.565,0.5954,0.0024,33.5901,open,,,,v2
+2026-12-08T12:02:49Z,7001733,1375540,economy,Will South Korea's SA Unemployment Rate increase between October and November 2026?,2026-12-16T00:00:00Z,9777,0.46,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v2
+2026-12-08T12:02:49Z,7001733,1375540,economy,Will South Korea's SA Unemployment Rate increase between October and November 2026?,2026-12-16T00:00:00Z,9777,0.46,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v3
