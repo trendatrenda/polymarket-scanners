@@ -238,3 +238,8 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-08T12:02:49Z,7001733,1375540,economy,Will South Korea's SA Unemployment Rate increase between October and November 2026?,2026-12-16T00:00:00Z,9777,0.46,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v2
 2026-12-08T12:02:49Z,7001733,1375540,economy,Will South Korea's SA Unemployment Rate increase between October and November 2026?,2026-12-16T00:00:00Z,9777,0.46,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v3
 2026-12-08T15:03:06Z,7550191,1498304,other,Will MrBeast Gaming's next video get between 62 and 68 million views on week 1?,2026-12-15T04:59:00Z,261,0.201,0.5155,0.4845,0.5245,0.0025,38.1319,open,,,,v2
+2026-12-08T17:03:42Z,7373971,1373261,world,"Russia x Ukraine prisoner exchange by December 15, 2026?",2026-12-16T04:59:00Z,6367,0.55,0.565,0.435,0.45,0.0,44.4444,open,,,,v2
+2026-12-08T17:03:42Z,7374009,1373158,world,"Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",2026-12-16T04:59:00Z,25681,0.37,0.42,0.58,0.6,0.0,33.3333,open,,,,v2
+2026-12-08T17:03:44Z,7585623,1508173,politics,Will the Trump and Xi handshake last 10–15 seconds at the G20?,2026-12-16T04:59:00Z,625,0.3,0.3,0.7,0.722,0.002,27.7002,open,,,,v2
+2026-12-08T17:03:44Z,7373971,1373261,world,"Russia x Ukraine prisoner exchange by December 15, 2026?",2026-12-16T04:59:00Z,6367,0.55,0.565,0.435,0.45,0.0,44.4444,open,,,,v3
+2026-12-08T17:03:44Z,7374009,1373158,world,"Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",2026-12-16T04:59:00Z,25681,0.37,0.42,0.58,0.6,0.0,33.3333,open,,,,v3
