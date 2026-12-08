@@ -126,7 +126,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-29T17:03:43Z,7350592,1266253,world,"Next Israeli government formed by December 6, 2026?",2026-12-07T04:59:00Z,34154,0.48,0.46,0.54,0.5525,0.0025,36.2007,won,36.2007,16.2007,2026-12-07T08:02:47Z,v3
 2026-11-29T17:03:43Z,7389646,1467592,other,Will 16+ ships transit the Strait of Hormuz week of November 30?,2026-12-07T04:59:00Z,558,0.53,0.475,0.525,0.5525,0.0025,36.2007,open,,,,v3
 2026-11-29T17:03:43Z,7389653,1467593,other,Will 185+ ships transit the Bab el-Mandeb Strait week of November 30?,2026-12-07T04:59:00Z,130,0.48,0.545,0.455,0.4625,0.0025,43.2447,open,,,,v3
-2026-11-30T02:02:42Z,7402461,1469934,other,Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?,2026-12-06T23:59:00Z,2068,0.32,0.305,0.695,0.722,0.002,27.7002,open,,,,v2
+2026-11-30T02:02:42Z,7402461,1469934,other,Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?,2026-12-06T23:59:00Z,2068,0.32,0.305,0.695,0.722,0.002,27.7002,won,27.7002,7.7002,2026-12-08T15:02:45Z,v2
 2026-11-30T06:02:51Z,7389672,1467596,other,Will 1550+ ships transit the Malacca Strait week of November 30?,2026-12-07T04:59:00Z,31,0.42,0.46,0.54,0.5525,0.0025,36.2007,open,,,,v2
 2026-11-30T06:02:52Z,7389684,1467598,other,Will 36+ ships transit the Bab el-Mandeb Strait on any day week of November 30?,2026-12-07T04:59:00Z,302,0.45,0.4,0.6,0.6423,0.0023,31.1379,open,,,,v2
 2026-11-30T07:02:42Z,7389660,1467594,other,Will 320+ ships transit the Suez Canal week of November 30?,2026-12-07T04:59:00Z,238,0.42,0.35,0.65,0.6722,0.0022,29.7526,open,,,,v2
@@ -237,3 +237,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-08T05:02:54Z,6977284,1367910,other,Will Koumba Diallo come in third-place on The Voice season 30?,2026-12-15T04:59:00Z,2218,0.18,0.435,0.565,0.5954,0.0024,33.5901,open,,,,v2
 2026-12-08T12:02:49Z,7001733,1375540,economy,Will South Korea's SA Unemployment Rate increase between October and November 2026?,2026-12-16T00:00:00Z,9777,0.46,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v2
 2026-12-08T12:02:49Z,7001733,1375540,economy,Will South Korea's SA Unemployment Rate increase between October and November 2026?,2026-12-16T00:00:00Z,9777,0.46,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v3
+2026-12-08T15:03:06Z,7550191,1498304,other,Will MrBeast Gaming's next video get between 62 and 68 million views on week 1?,2026-12-15T04:59:00Z,261,0.201,0.5155,0.4845,0.5245,0.0025,38.1319,open,,,,v2
