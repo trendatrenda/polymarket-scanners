@@ -231,3 +231,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-07T20:03:04Z,7514697,1491659,other,"Will ""Zero A.D.: The Birth of Christ"" score at least 60 on the Rotten Tomatoes Tomatometer?",2026-12-14T15:00:00Z,247,0.31,0.385,0.615,0.6622,0.0022,30.2003,open,,,,v2
 2026-12-07T20:03:04Z,7660182,1523645,crypto,Will the price of XRP be between $0.70 and $0.80 on December 14?,2026-12-14T17:00:00Z,0,,0.345,0.655,0.7021,0.0021,28.486,open,,,,v2
 2026-12-07T20:03:05Z,7288457,1448464,other,Will 100 Thieves win Red Bull Home Ground 2026?,2026-12-15T04:59:00Z,1343,0.21,0.33,0.67,0.7105,0.0105,28.1492,open,,,,v2
+2026-12-08T00:03:23Z,7515054,1491719,other,Will Team Yandex win DreamLeague Season 30?,2026-12-15T04:59:00Z,11,0.5,0.405,0.595,0.6318,0.0118,31.6566,open,,,,v2
