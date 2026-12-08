@@ -91,7 +91,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-23T17:02:55Z,6685283,1250151,other,Will Apple (AAPL) hit (LOW) $336 in November?,2026-12-01T04:59:59.999Z,602,0.43,0.35,0.65,0.6909,0.0109,28.9486,won,28.9486,8.9486,2026-11-30T22:02:59Z,v2
 2026-11-23T17:02:55Z,6753946,1250282,other,Will SpaceX (SPCX) hit (LOW) $125 in November?,2026-12-01T04:59:59.999Z,857,0.51,0.32,0.68,0.7203,0.0103,27.7664,lost,0.0,-20.0,2026-11-24T16:02:55Z,v2
 2026-11-23T17:02:56Z,6910575,1250231,other,Will NVIDIA (NVDA) hit (HIGH) $184 in November?,2026-12-01T04:59:59.999Z,13533,0.327,0.3125,0.6875,0.7234,0.0102,27.6454,won,27.6454,7.6454,2026-11-30T22:02:59Z,v2
-2026-11-23T17:02:58Z,7029389,1383736,other,Will the 7-day average ship traffic through the Suez Canal be 44+ on November 30?,2026-12-01T04:59:00Z,883,0.5,0.53,0.47,0.5125,0.0025,39.0245,open,,,,v2
+2026-11-23T17:02:58Z,7029389,1383736,other,Will the 7-day average ship traffic through the Suez Canal be 44+ on November 30?,2026-12-01T04:59:00Z,883,0.5,0.53,0.47,0.5125,0.0025,39.0245,won,39.0245,19.0245,2026-12-08T16:02:13Z,v2
 2026-11-23T17:02:58Z,7029396,1383737,other,Will the 7-day average ship traffic through the Panama Canal be 28+ on November 30?,2026-12-01T04:59:00Z,617,0.55,0.505,0.495,0.5025,0.0025,39.801,open,,,,v2
 2026-11-23T17:02:58Z,7043509,1292830,crypto,"Will Ethereum reach $1,900 in November?",2026-12-01T05:00:00Z,58182,0.36,0.385,0.615,0.6323,0.0023,31.629,won,31.629,11.629,2026-12-01T06:02:47Z,v2
 2026-11-23T17:02:58Z,7043510,1292831,crypto,Will Solana reach $80 in November?,2026-12-01T05:00:00Z,5244,0.73,0.47,0.53,0.5625,0.0025,35.5578,won,35.5578,15.5578,2026-12-01T06:02:47Z,v2
@@ -121,19 +121,19 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-29T12:03:31Z,7402470,1469935,other,Will there be 0 earthquakes of 6.5 or above magnitude worldwide?,2026-12-06T23:59:00Z,245,0.44,0.435,0.565,0.5824,0.0024,34.3385,open,,,,v2
 2026-11-29T12:03:31Z,7402470,1469935,other,Will there be 0 earthquakes of 6.5 or above magnitude worldwide?,2026-12-06T23:59:00Z,245,0.44,0.435,0.565,0.5824,0.0024,34.3385,open,,,,v3
 2026-11-29T17:03:42Z,7350592,1266253,world,"Next Israeli government formed by December 6, 2026?",2026-12-07T04:59:00Z,34154,0.48,0.46,0.54,0.5525,0.0025,36.2007,won,36.2007,16.2007,2026-12-07T08:02:46Z,v2
-2026-11-29T17:03:42Z,7389646,1467592,other,Will 16+ ships transit the Strait of Hormuz week of November 30?,2026-12-07T04:59:00Z,558,0.53,0.475,0.525,0.5525,0.0025,36.2007,open,,,,v2
-2026-11-29T17:03:43Z,7389653,1467593,other,Will 185+ ships transit the Bab el-Mandeb Strait week of November 30?,2026-12-07T04:59:00Z,130,0.48,0.545,0.455,0.4625,0.0025,43.2447,open,,,,v2
+2026-11-29T17:03:42Z,7389646,1467592,other,Will 16+ ships transit the Strait of Hormuz week of November 30?,2026-12-07T04:59:00Z,558,0.53,0.475,0.525,0.5525,0.0025,36.2007,lost,0.0,-20.0,2026-12-08T16:02:13Z,v2
+2026-11-29T17:03:43Z,7389653,1467593,other,Will 185+ ships transit the Bab el-Mandeb Strait week of November 30?,2026-12-07T04:59:00Z,130,0.48,0.545,0.455,0.4625,0.0025,43.2447,lost,0.0,-20.0,2026-12-08T16:02:14Z,v2
 2026-11-29T17:03:43Z,7350592,1266253,world,"Next Israeli government formed by December 6, 2026?",2026-12-07T04:59:00Z,34154,0.48,0.46,0.54,0.5525,0.0025,36.2007,won,36.2007,16.2007,2026-12-07T08:02:47Z,v3
-2026-11-29T17:03:43Z,7389646,1467592,other,Will 16+ ships transit the Strait of Hormuz week of November 30?,2026-12-07T04:59:00Z,558,0.53,0.475,0.525,0.5525,0.0025,36.2007,open,,,,v3
-2026-11-29T17:03:43Z,7389653,1467593,other,Will 185+ ships transit the Bab el-Mandeb Strait week of November 30?,2026-12-07T04:59:00Z,130,0.48,0.545,0.455,0.4625,0.0025,43.2447,open,,,,v3
+2026-11-29T17:03:43Z,7389646,1467592,other,Will 16+ ships transit the Strait of Hormuz week of November 30?,2026-12-07T04:59:00Z,558,0.53,0.475,0.525,0.5525,0.0025,36.2007,lost,0.0,-20.0,2026-12-08T16:02:14Z,v3
+2026-11-29T17:03:43Z,7389653,1467593,other,Will 185+ ships transit the Bab el-Mandeb Strait week of November 30?,2026-12-07T04:59:00Z,130,0.48,0.545,0.455,0.4625,0.0025,43.2447,lost,0.0,-20.0,2026-12-08T16:02:14Z,v3
 2026-11-30T02:02:42Z,7402461,1469934,other,Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?,2026-12-06T23:59:00Z,2068,0.32,0.305,0.695,0.722,0.002,27.7002,won,27.7002,7.7002,2026-12-08T15:02:45Z,v2
-2026-11-30T06:02:51Z,7389672,1467596,other,Will 1550+ ships transit the Malacca Strait week of November 30?,2026-12-07T04:59:00Z,31,0.42,0.46,0.54,0.5525,0.0025,36.2007,open,,,,v2
-2026-11-30T06:02:52Z,7389684,1467598,other,Will 36+ ships transit the Bab el-Mandeb Strait on any day week of November 30?,2026-12-07T04:59:00Z,302,0.45,0.4,0.6,0.6423,0.0023,31.1379,open,,,,v2
-2026-11-30T07:02:42Z,7389660,1467594,other,Will 320+ ships transit the Suez Canal week of November 30?,2026-12-07T04:59:00Z,238,0.42,0.35,0.65,0.6722,0.0022,29.7526,open,,,,v2
-2026-11-30T07:02:42Z,7389666,1467595,other,Will 195+ ships transit the Panama Canal week of November 30?,2026-12-07T04:59:00Z,164,0.59,0.4,0.6,0.5337,0.0025,37.4749,open,,,,v2
+2026-11-30T06:02:51Z,7389672,1467596,other,Will 1550+ ships transit the Malacca Strait week of November 30?,2026-12-07T04:59:00Z,31,0.42,0.46,0.54,0.5525,0.0025,36.2007,won,36.2007,16.2007,2026-12-08T16:02:14Z,v2
+2026-11-30T06:02:52Z,7389684,1467598,other,Will 36+ ships transit the Bab el-Mandeb Strait on any day week of November 30?,2026-12-07T04:59:00Z,302,0.45,0.4,0.6,0.6423,0.0023,31.1379,won,31.1379,11.1379,2026-12-08T16:02:14Z,v2
+2026-11-30T07:02:42Z,7389660,1467594,other,Will 320+ ships transit the Suez Canal week of November 30?,2026-12-07T04:59:00Z,238,0.42,0.35,0.65,0.6722,0.0022,29.7526,lost,0.0,-20.0,2026-12-08T16:02:15Z,v2
+2026-11-30T07:02:42Z,7389666,1467595,other,Will 195+ ships transit the Panama Canal week of November 30?,2026-12-07T04:59:00Z,164,0.59,0.4,0.6,0.5337,0.0025,37.4749,lost,0.0,-20.0,2026-12-08T16:02:15Z,v2
 2026-11-30T07:02:42Z,7468892,1482303,crypto,"Will Bitcoin reach $64,000 November 30-December 6?",2026-12-07T05:00:00Z,1368,0.36,0.355,0.645,0.6523,0.0023,30.6619,won,30.6619,10.6619,2026-12-07T06:02:37Z,v2
 2026-11-30T07:02:43Z,7468931,1482306,crypto,"Will Ethereum reach $1,800 November 30-December 6?",2026-12-07T05:00:00Z,558,,0.375,0.625,0.6382,0.0023,31.339,won,31.339,11.339,2026-12-07T06:02:37Z,v2
-2026-11-30T09:03:12Z,7389677,1467597,other,Will 5+ ships transit the Strait of Hormuz on any day week of November 30?,2026-12-07T04:59:00Z,110,0.54,0.5,0.5,0.5221,0.0025,38.3065,open,,,,v2
+2026-11-30T09:03:12Z,7389677,1467597,other,Will 5+ ships transit the Strait of Hormuz on any day week of November 30?,2026-12-07T04:59:00Z,110,0.54,0.5,0.5,0.5221,0.0025,38.3065,lost,0.0,-20.0,2026-12-08T16:02:15Z,v2
 2026-11-30T13:03:33Z,7468984,1482311,crypto,Will XRP reach $1.00 November 30-December 6?,2026-12-07T05:00:00Z,549,0.63,0.49,0.51,0.5525,0.0025,36.2007,won,36.2007,16.2007,2026-12-07T06:02:38Z,v2
 2026-11-30T17:03:36Z,7001926,1375696,other,Will Forgotten Island be nominated for Best Motion Picture – Animated at the 84th Golden Globes?,2026-12-08T04:59:00Z,0,,0.49,0.51,0.5525,0.0025,36.2007,won,36.2007,16.2007,2026-12-07T16:03:25Z,v2
 2026-11-30T17:03:36Z,7001943,1375703,other,Will Yura Borisov be nominated for Best Actor – Musical or Comedy at the 84th Golden Globes?,2026-12-08T04:59:00Z,0,,0.355,0.645,0.6921,0.0021,28.8959,lost,0.0,-20.0,2026-12-07T16:03:25Z,v2
