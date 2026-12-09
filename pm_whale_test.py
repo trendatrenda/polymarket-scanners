@@ -14,6 +14,10 @@ THE RULE (locked before seeing any result):
 PASS only if ALL of: 150+ bets, profit > 0, luck range above 0 (by event), both halves of the
 year profitable, still profitable with a 4c gap.
 EXPLORATION ONLY: other groups, T = 1 day / 30 days, fading small traders, by topic, mega only.
+RUN 2 (9 Dec, rule locked before running): run 1 found only 11 whale signals, because big traders
+split orders into many small trades. Now trades are ADDED UP PER WALLET over the 7 days: a wallet
+whose net buying is $10k+ is a whale, however it split its orders. Groups = wallet totals:
+small < $100 | medium $100-1k | big $1k-10k | whale $10k-100k | mega $100k+. 1,500 markets.
 Writes wt_results.txt and wt_bets.csv. Run with the backtest button: pm_whale_test.py
 """
 import csv
@@ -31,7 +35,7 @@ DAYS_BACK, WINDOW = 365, 7 * 86400
 MOMENTS = {"1 day": 1, "7 days": 7, "30 days": 30}
 GROUPS = [("small", 0, 100), ("medium", 100, 1_000), ("big", 1_000, 10_000), ("whale", 10_000, 100_000),
           ("mega", 100_000, 1e12)]
-MIN_VOL, MAX_VOL, SAMPLE = 50_000, 3_000_000, 700
+MIN_VOL, MAX_VOL, SAMPLE = 50_000, 3_000_000, 1500
 GAP, GAP2, MIN_BETS, WHALE_MIN = 0.02, 0.04, 150, 10_000
 RUN_SECONDS = 115 * 60
 DIAG = []
@@ -126,7 +130,8 @@ def taker_trades(m, oldest, deadline):
                 continue
             usd = price * size
             towards_yes = (int(oi) == 0) == (side == "BUY")
-            out.append((ts, usd if towards_yes else -usd))
+            wallet = str(t.get("proxy_wallet") or t.get("proxyWallet") or t.get("transaction_hash") or "?")
+            out.append((ts, usd if towards_yes else -usd, wallet))
         pag = d.get("pagination", {}) if isinstance(d, dict) else {}
         cursor = pag.get("next_cursor") or (d.get("next_cursor") if isinstance(d, dict) else None)
         if done or not items or not cursor or pag.get("has_more") is False:
@@ -135,13 +140,17 @@ def taker_trades(m, oldest, deadline):
 
 
 def flows(trades, t):
-    """Net YES money per group in the 7 days before moment t."""
-    net = {g: 0.0 for g, _, _ in GROUPS}
-    for ts, usd in trades:
+    """Net YES money per group in the 7 days before moment t. Each WALLET's trades are added up
+    first; the wallet's total decides its group (a whale who split orders is still a whale)."""
+    per_wallet = {}
+    for ts, usd, w in trades:
         if t - WINDOW < ts <= t:
-            for g, lo, hi in GROUPS:
-                if lo <= abs(usd) < hi:
-                    net[g] += usd
+            per_wallet[w] = per_wallet.get(w, 0.0) + usd
+    net = {g: 0.0 for g, _, _ in GROUPS}
+    for w, usd in per_wallet.items():
+        for g, lo, hi in GROUPS:
+            if lo <= abs(usd) < hi:
+                net[g] += usd
     return net
 
 
@@ -159,7 +168,7 @@ def main():
     mk, why = markets(t0 + 20 * 60)
     random.Random(43).shuffle(mk)
     mk = mk[:SAMPLE]
-    L.say(f"#43 WHALE TEST   run {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC")
+    L.say(f"#43 WHALE TEST, RUN 2 (grouped by wallet)   run {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC")
     L.say(f"finished markets found: {sum(why.values())}   usable: {why.get('ok', 0)}   "
           f"tested (random sample): {len(mk)}   (why not: {why})")
     rows, unread = [], 0
@@ -208,7 +217,7 @@ def main():
     mid = sorted(r["end"] for r in main_rows)[len(main_rows) // 2] if main_rows else 0
     old, new = [r for r in main_rows if r["end"] < mid], [r for r in main_rows if r["end"] >= mid]
     L.say("")
-    L.say("=== MAIN TEST (locked): follow whales+mega ($10k+ net in the 7 days before), 7 days before the end ===")
+    L.say("=== MAIN TEST (locked): follow whale+mega WALLETS ($10k+ net in the 7 days before), 7 days before the end ===")
     L.line("all", main_rows)
     L.line("same bets with a 4c gap", main_rows, "pnl2")
     L.line("older half", old)
