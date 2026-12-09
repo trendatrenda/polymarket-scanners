@@ -250,3 +250,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-08T19:03:07Z,7681643,1529429,crypto,Will the price of XRP be between $0.70 and $0.80 on December 15?,2026-12-15T17:00:00Z,0,,0.38,0.62,0.6622,0.0022,30.2003,open,,,,v2
 2026-12-08T19:03:07Z,7681663,1529430,crypto,Will the price of XRP be above $0.80 on December 15?,2026-12-15T17:00:00Z,0,,0.48,0.52,0.5525,0.0025,36.2007,open,,,,v2
 2026-12-08T22:03:11Z,7643237,1519089,other,"Will ""Last Christmas - Wham!"" be the Billboard Hot 100 #2 song for the week of December 19?",2026-12-15T23:59:00Z,541,0.64,0.505,0.495,0.5425,0.0025,36.8674,open,,,,v2
+2026-12-09T07:03:20Z,7657899,1523140,politics,Will Trump insult a G20 world leader during the G20?,2026-12-16T04:59:00Z,1460,0.3,0.32,0.68,0.7051,0.0021,28.3664,open,,,,v2
