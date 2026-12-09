@@ -178,12 +178,12 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-02T17:02:24Z,7367084,1463122,other,Will Rembrandt's “Study of a Man with Dishevelled Hair” sell for less than £7.5m at auction?,2026-12-10T04:59:00Z,2101,0.28,0.32,0.68,0.722,0.002,27.7002,open,,,,v2
 2026-12-02T17:02:24Z,3215054,770454,economy,Will no one dissent the December Fed decision?,2026-12-10T04:59:00Z,45767,0.62,0.59,0.41,0.4325,0.0025,46.248,open,,,,v3
 2026-12-02T17:02:24Z,7367084,1463122,other,Will Rembrandt's “Study of a Man with Dishevelled Hair” sell for less than £7.5m at auction?,2026-12-10T04:59:00Z,2101,0.28,0.32,0.68,0.722,0.002,27.7002,open,,,,v3
-2026-12-02T18:03:06Z,7537872,1496061,crypto,"Will the price of Ethereum be above $1,700 on December 9?",2026-12-09T17:00:00Z,0,,0.395,0.605,0.6423,0.0023,31.1379,open,,,,v2
+2026-12-02T18:03:06Z,7537872,1496061,crypto,"Will the price of Ethereum be above $1,700 on December 9?",2026-12-09T17:00:00Z,0,,0.395,0.605,0.6423,0.0023,31.1379,won,31.1379,11.1379,2026-12-09T18:02:23Z,v2
 2026-12-02T18:03:06Z,7537903,1496064,crypto,"Will the price of Ethereum be between $1,600 and $1,700 on December 9?",2026-12-09T17:00:00Z,0,,0.3,0.7,0.7419,0.0019,26.9569,open,,,,v2
-2026-12-02T18:03:06Z,7537908,1496065,crypto,"Will the price of Bitcoin be above $60,000 on December 9?",2026-12-09T17:00:00Z,0,,0.445,0.555,0.5924,0.0024,33.7599,open,,,,v2
-2026-12-02T18:03:06Z,7537944,1496066,crypto,Will the price of Solana be between $70 and $80 on December 9?,2026-12-09T17:00:00Z,0,,0.515,0.485,0.5325,0.0025,37.5593,open,,,,v2
-2026-12-02T18:03:06Z,7537949,1496067,crypto,Will the price of Solana be above $75 on December 9?,2026-12-09T17:00:00Z,0,,0.315,0.685,0.7121,0.0021,28.0876,open,,,,v2
-2026-12-02T18:03:07Z,7538027,1496113,crypto,Will the price of XRP be between $0.90 and $1.00 on December 9?,2026-12-09T17:00:00Z,0,,0.46,0.54,0.5824,0.0024,34.3385,open,,,,v2
+2026-12-02T18:03:06Z,7537908,1496065,crypto,"Will the price of Bitcoin be above $60,000 on December 9?",2026-12-09T17:00:00Z,0,,0.445,0.555,0.5924,0.0024,33.7599,won,33.7599,13.7599,2026-12-09T18:02:23Z,v2
+2026-12-02T18:03:06Z,7537944,1496066,crypto,Will the price of Solana be between $70 and $80 on December 9?,2026-12-09T17:00:00Z,0,,0.515,0.485,0.5325,0.0025,37.5593,won,37.5593,17.5593,2026-12-09T18:02:23Z,v2
+2026-12-02T18:03:06Z,7537949,1496067,crypto,Will the price of Solana be above $75 on December 9?,2026-12-09T17:00:00Z,0,,0.315,0.685,0.7121,0.0021,28.0876,won,28.0876,8.0876,2026-12-09T18:02:24Z,v2
+2026-12-02T18:03:07Z,7538027,1496113,crypto,Will the price of XRP be between $0.90 and $1.00 on December 9?,2026-12-09T17:00:00Z,0,,0.46,0.54,0.5824,0.0024,34.3385,won,34.3385,14.3385,2026-12-09T18:02:24Z,v2
 2026-12-02T19:02:42Z,7319585,1064297,other,"Next Grok Model (4.8+) released by December 9, 2026?",2026-12-10T04:59:00Z,43,0.4,0.375,0.625,0.6614,0.0114,30.24,open,,,,v3
 2026-12-02T22:02:39Z,7340241,1457624,other,"Will J.M.W. Turner's “Rome, from Mount Aventine” sell for between £50m and £55m at auction?",2026-12-10T04:59:00Z,906,0.3,0.325,0.675,0.7021,0.0021,28.486,open,,,,v2
 2026-12-03T02:03:18Z,6971954,1366218,economy,Will November 2026 Core CPI MoM be 0.2%?,2026-12-10T13:30:00Z,3523,0.41,0.39,0.61,0.6224,0.0024,32.1359,open,,,,v2
@@ -251,3 +251,9 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-08T19:03:07Z,7681663,1529430,crypto,Will the price of XRP be above $0.80 on December 15?,2026-12-15T17:00:00Z,0,,0.48,0.52,0.5525,0.0025,36.2007,open,,,,v2
 2026-12-08T22:03:11Z,7643237,1519089,other,"Will ""Last Christmas - Wham!"" be the Billboard Hot 100 #2 song for the week of December 19?",2026-12-15T23:59:00Z,541,0.64,0.505,0.495,0.5425,0.0025,36.8674,open,,,,v2
 2026-12-09T07:03:20Z,7657899,1523140,politics,Will Trump insult a G20 world leader during the G20?,2026-12-16T04:59:00Z,1460,0.3,0.32,0.68,0.7051,0.0021,28.3664,open,,,,v2
+2026-12-09T18:02:35Z,7705655,1534916,crypto,"Will the price of Ethereum be above $1,500 on December 16?",2026-12-16T17:00:00Z,0,,0.49,0.51,0.5425,0.0025,36.8674,open,,,,v2
+2026-12-09T18:02:35Z,7705690,1534920,crypto,"Will the price of Bitcoin be above $50,000 on December 16?",2026-12-16T17:00:00Z,0,,0.565,0.435,0.4625,0.0025,43.2447,open,,,,v2
+2026-12-09T18:02:35Z,7705720,1534921,crypto,Will the price of Solana be between $50 and $60 on December 16?,2026-12-16T17:00:00Z,0,,0.375,0.625,0.6622,0.0022,30.2003,open,,,,v2
+2026-12-09T18:02:36Z,7705734,1534922,crypto,Will the price of Solana be above $60 on December 16?,2026-12-16T17:00:00Z,0,,0.6,0.4,0.4224,0.0024,47.3444,open,,,,v2
+2026-12-09T18:02:36Z,7705752,1534923,crypto,Will the price of XRP be between $0.70 and $0.80 on December 16?,2026-12-16T17:00:00Z,0,,0.37,0.63,0.6722,0.0022,29.7526,open,,,,v2
+2026-12-09T18:02:36Z,7705764,1534924,crypto,Will the price of XRP be above $0.80 on December 16?,2026-12-16T17:00:00Z,0,,0.515,0.485,0.5225,0.0025,38.2778,open,,,,v2
