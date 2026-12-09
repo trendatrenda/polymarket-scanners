@@ -179,7 +179,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-02T17:02:24Z,3215054,770454,economy,Will no one dissent the December Fed decision?,2026-12-10T04:59:00Z,45767,0.62,0.59,0.41,0.4325,0.0025,46.248,open,,,,v3
 2026-12-02T17:02:24Z,7367084,1463122,other,Will Rembrandt's “Study of a Man with Dishevelled Hair” sell for less than £7.5m at auction?,2026-12-10T04:59:00Z,2101,0.28,0.32,0.68,0.722,0.002,27.7002,open,,,,v3
 2026-12-02T18:03:06Z,7537872,1496061,crypto,"Will the price of Ethereum be above $1,700 on December 9?",2026-12-09T17:00:00Z,0,,0.395,0.605,0.6423,0.0023,31.1379,won,31.1379,11.1379,2026-12-09T18:02:23Z,v2
-2026-12-02T18:03:06Z,7537903,1496064,crypto,"Will the price of Ethereum be between $1,600 and $1,700 on December 9?",2026-12-09T17:00:00Z,0,,0.3,0.7,0.7419,0.0019,26.9569,open,,,,v2
+2026-12-02T18:03:06Z,7537903,1496064,crypto,"Will the price of Ethereum be between $1,600 and $1,700 on December 9?",2026-12-09T17:00:00Z,0,,0.3,0.7,0.7419,0.0019,26.9569,won,26.9569,6.9569,2026-12-09T19:02:41Z,v2
 2026-12-02T18:03:06Z,7537908,1496065,crypto,"Will the price of Bitcoin be above $60,000 on December 9?",2026-12-09T17:00:00Z,0,,0.445,0.555,0.5924,0.0024,33.7599,won,33.7599,13.7599,2026-12-09T18:02:23Z,v2
 2026-12-02T18:03:06Z,7537944,1496066,crypto,Will the price of Solana be between $70 and $80 on December 9?,2026-12-09T17:00:00Z,0,,0.515,0.485,0.5325,0.0025,37.5593,won,37.5593,17.5593,2026-12-09T18:02:23Z,v2
 2026-12-02T18:03:06Z,7537949,1496067,crypto,Will the price of Solana be above $75 on December 9?,2026-12-09T17:00:00Z,0,,0.315,0.685,0.7121,0.0021,28.0876,won,28.0876,8.0876,2026-12-09T18:02:24Z,v2
