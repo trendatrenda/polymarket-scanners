@@ -1,45 +1,45 @@
-#43 WHALE TEST   run 2026-12-09 14:03 UTC
-finished markets found: 74894   usable: 10896   tested (random sample): 700   (why not: {'ok': 10896, 'sports': 17626, 'not yes/no': 40262, 'too short': 6102, 'not cleanly resolved': 8})
+#43 WHALE TEST, RUN 2 (grouped by wallet)   run 2026-12-09 14:39 UTC
+finished markets found: 74882   usable: 10896   tested (random sample): 1500   (why not: {'ok': 10896, 'sports': 17617, 'not yes/no': 40224, 'too short': 6137, 'not cleanly resolved': 8})
 markets whose trades could not be read: 0   (trade fields seen: [['bio', 'condition_id', 'event_slug', 'icon', 'name', 'outcome', 'outcome_index', 'price', 'profile_image', 'profile_image_optimized', 'proxy_wallet', 'pseudonym', 'side', 'size', 'slug', 'timestamp', 'title', 'token_id', 'transaction_hash']])
 
-=== MAIN TEST (locked): follow whales+mega ($10k+ net in the 7 days before), 7 days before the end ===
-  all                                       11 bets  win 90.9%  avg +10.1% per bet  ($      +22)  luck range -21.6% .. +47.1%
-  same bets with a 4c gap                   11 bets  win 90.9%  avg  +7.3% per bet  ($      +16)  luck range -23.3% .. +42.1%
-  older half                                 5 bets  win 100.0%  avg  +4.9% per bet  ($       +5)  luck range +3.1% .. +6.7%
-  newer half                                 6 bets  win 83.3%  avg +14.5% per bet  ($      +17)  luck range -45.6% .. +80.1%
+=== MAIN TEST (locked): follow whale+mega WALLETS ($10k+ net in the 7 days before), 7 days before the end ===
+  all                                       46 bets  win 78.3%  avg  +5.6% per bet  ($      +51)  luck range -21.5% .. +39.1%
+  same bets with a 4c gap                   46 bets  win 78.3%  avg  +1.5% per bet  ($      +14)  luck range -23.3% .. +31.2%
+  older half                                22 bets  win 81.8%  avg +22.5% per bet  ($      +99)  luck range -21.1% .. +89.4%
+  newer half                                24 bets  win 75.0%  avg -10.0% per bet  ($      -48)  luck range -35.6% .. +12.9%
   [NO ] at least 150 bets
   [ok ] profit > 0
   [NO ] luck range above 0
-  [ok ] both halves profitable
+  [NO ] both halves profitable
   [ok ] still profitable at 4c gap
 VERDICT: FAIL
 
 === EXPLORATION ONLY (many slices = some look good by luck) ===
--- moment: 1 day before the end (125 market-moments) --
-    follow whales+mega ($10k+ net)           6 bets  win 100.0%  avg +37.3% per bet  ($      +45)  luck range +4.3% .. +95.5%
+-- moment: 1 day before the end (282 market-moments) --
+    follow whales+mega ($10k+ net)          45 bets  win 73.3%  avg  -9.6% per bet  ($      -87)  luck range -27.1% .. +8.1%
     follow mega only ($100k+ net)          0 bets
-    follow big ($1k-10k, $5k+ net)          32 bets  win 65.6%  avg -16.7% per bet  ($     -107)  luck range -41.4% .. +9.6%
-    follow medium ($100-1k, $2k+ net)       58 bets  win 67.2%  avg -13.1% per bet  ($     -152)  luck range -30.9% .. +4.1%
-    FADE small (<$100, $500+ net)           79 bets  win 26.6%  avg  +2.9% per bet  ($      +46)  luck range -47.8% .. +64.9%
-    follow small (<$100, $500+ net)         79 bets  win 73.4%  avg  +1.4% per bet  ($      +22)  luck range -19.8% .. +31.7%
--- moment: 7 days before the end (225 market-moments) --
-    follow whales+mega ($10k+ net)          11 bets  win 90.9%  avg +10.1% per bet  ($      +22)  luck range -21.6% .. +47.1%
+    follow big ($1k-10k, $5k+ net)         102 bets  win 69.6%  avg -18.1% per bet  ($     -370)  luck range -29.5% .. -7.5%
+    follow medium ($100-1k, $2k+ net)      121 bets  win 71.9%  avg  -8.5% per bet  ($     -205)  luck range -18.9% .. +2.5%
+    FADE small (<$100, $500+ net)          106 bets  win 40.6%  avg  +4.8% per bet  ($     +101)  luck range -31.7% .. +52.0%
+    follow small (<$100, $500+ net)        106 bets  win 59.4%  avg  +3.4% per bet  ($      +71)  luck range -26.9% .. +43.9%
+-- moment: 7 days before the end (487 market-moments) --
+    follow whales+mega ($10k+ net)          46 bets  win 78.3%  avg  +5.6% per bet  ($      +51)  luck range -21.5% .. +39.1%
+    follow mega only ($100k+ net)            1 bets  win 100.0%  avg  +7.2% per bet  ($       +1)
+    follow big ($1k-10k, $5k+ net)         135 bets  win 80.0%  avg  -9.3% per bet  ($     -252)  luck range -18.4% .. -1.0%
+    follow medium ($100-1k, $2k+ net)      138 bets  win 73.2%  avg -13.2% per bet  ($     -365)  luck range -24.2% .. -2.4%
+    FADE small (<$100, $500+ net)          118 bets  win 45.8%  avg +11.4% per bet  ($     +269)  luck range -26.3% .. +60.4%
+    follow small (<$100, $500+ net)        118 bets  win 54.2%  avg -16.7% per bet  ($     -395)  luck range -35.3% .. +7.2%
+-- moment: 30 days before the end (477 market-moments) --
+    follow whales+mega ($10k+ net)          20 bets  win 75.0%  avg -18.6% per bet  ($      -74)  luck range -41.3% .. -0.1%
     follow mega only ($100k+ net)          0 bets
-    follow big ($1k-10k, $5k+ net)          38 bets  win 81.6%  avg -10.1% per bet  ($      -77)  luck range -25.1% .. +3.2%
-    follow medium ($100-1k, $2k+ net)       61 bets  win 73.8%  avg -17.8% per bet  ($     -217)  luck range -31.1% .. -5.4%
-    FADE small (<$100, $500+ net)          117 bets  win 23.9%  avg  +2.7% per bet  ($      +63)  luck range -49.2% .. +62.8%
-    follow small (<$100, $500+ net)        117 bets  win 76.1%  avg  -6.3% per bet  ($     -148)  luck range -18.8% .. +6.9%
--- moment: 30 days before the end (217 market-moments) --
-    follow whales+mega ($10k+ net)           6 bets  win 83.3%  avg -11.3% per bet  ($      -14)  luck range -47.4% .. +9.8%
-    follow mega only ($100k+ net)          0 bets
-    follow big ($1k-10k, $5k+ net)          22 bets  win 86.4%  avg  +3.3% per bet  ($      +14)  luck range -17.2% .. +23.1%
-    follow medium ($100-1k, $2k+ net)       31 bets  win 74.2%  avg  +3.8% per bet  ($      +24)  luck range -24.5% .. +33.2%
-    FADE small (<$100, $500+ net)           53 bets  win 28.3%  avg -13.9% per bet  ($     -148)  luck range -67.2% .. +59.2%
-    follow small (<$100, $500+ net)         53 bets  win 71.7%  avg  -1.2% per bet  ($      -12)  luck range -20.8% .. +19.0%
-  main rule, topic politics                  3 bets  win 100.0%  avg +59.5% per bet  ($      +36)
+    follow big ($1k-10k, $5k+ net)          49 bets  win 71.4%  avg -19.3% per bet  ($     -189)  luck range -34.5% .. -4.4%
+    follow medium ($100-1k, $2k+ net)       44 bets  win 59.1%  avg -15.1% per bet  ($     -133)  luck range -40.2% .. +9.3%
+    FADE small (<$100, $500+ net)           43 bets  win 34.9%  avg -40.9% per bet  ($     -352)  luck range -69.6% .. -8.5%
+    follow small (<$100, $500+ net)         43 bets  win 65.1%  avg +20.0% per bet  ($     +172)  luck range -26.4% .. +84.2%
+  main rule, topic politics                 11 bets  win 72.7%  avg  -2.1% per bet  ($       -5)  luck range -47.0% .. +42.7%
   main rule, topic economy                 0 bets
-  main rule, topic world                     4 bets  win 100.0%  avg  +5.7% per bet  ($       +5)
-  main rule, topic crypto                    1 bets  win 100.0%  avg  +1.1% per bet  ($       +0)
-  main rule, topic other                     3 bets  win 66.7%  avg -30.3% per bet  ($      -18)
+  main rule, topic world                    11 bets  win 81.8%  avg -11.6% per bet  ($      -25)  luck range -41.2% .. +9.1%
+  main rule, topic crypto                    8 bets  win 87.5%  avg +68.6% per bet  ($     +110)  luck range -30.5% .. +227.5%
+  main rule, topic other                    16 bets  win 75.0%  avg  -8.9% per bet  ($      -28)  luck range -38.5% .. +22.6%
 
-requests: {'calls': 3756, 'failed': 0}   time: 1455 s
+requests: {'calls': 7241, 'failed': 0}   time: 3281 s
