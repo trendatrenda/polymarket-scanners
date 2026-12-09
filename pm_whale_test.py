@@ -18,6 +18,10 @@ RUN 2 (9 Dec, rule locked before running): run 1 found only 11 whale signals, be
 split orders into many small trades. Now trades are ADDED UP PER WALLET over the 7 days: a wallet
 whose net buying is $10k+ is a whale, however it split its orders. Groups = wallet totals:
 small < $100 | medium $100-1k | big $1k-10k | whale $10k-100k | mega $100k+. 1,500 markets.
+RUN 3 (9 Dec, rule locked before running): run 2's most consistent pattern was that FOLLOWING
+mid-sized wallets ($100-10k) lost at every moment. Run 3 tests FADING them, on the YEAR BEFORE
+(markets runs 1-2 never saw): medium+big wallets net $5k+ one way in the 7 days before ->
+bet the OTHER side, 7 days before the end. Same PASS checks.
 Writes wt_results.txt and wt_bets.csv. Run with the backtest button: pm_whale_test.py
 """
 import csv
@@ -31,7 +35,7 @@ import pm_rewards_scanner as rs
 import pm_longshot_test as L
 
 GAMMA, TRADES = L.GAMMA, "https://data-api.polymarket.com/v2/trades"
-DAYS_BACK, WINDOW = 365, 7 * 86400
+DAYS_FROM, DAYS_BACK, WINDOW = 365, 730, 7 * 86400   # run 3: the year before
 MOMENTS = {"1 day": 1, "7 days": 7, "30 days": 30}
 GROUPS = [("small", 0, 100), ("medium", 100, 1_000), ("big", 1_000, 10_000), ("whale", 10_000, 100_000),
           ("mega", 100_000, 1e12)]
@@ -52,7 +56,7 @@ def markets(stop):
     """Closed, cleanly resolved, non-sports Yes/No markets with $50k-3M volume, 10-day slices."""
     now = datetime.now(timezone.utc)
     out, why, seen = [], {}, set()
-    for k in range(DAYS_BACK // 10 + 1):
+    for k in range(DAYS_FROM // 10, DAYS_BACK // 10 + 1):
         hi, lo = now - timedelta(days=10 * k), now - timedelta(days=10 * (k + 1))
         for page in range(21):
             if time.time() > stop:
@@ -168,7 +172,7 @@ def main():
     mk, why = markets(t0 + 20 * 60)
     random.Random(43).shuffle(mk)
     mk = mk[:SAMPLE]
-    L.say(f"#43 WHALE TEST, RUN 2 (grouped by wallet)   run {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC")
+    L.say(f"#43 WHALE TEST, RUN 3 (fade mid-sized wallets, the year before)   run {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC")
     L.say(f"finished markets found: {sum(why.values())}   usable: {why.get('ok', 0)}   "
           f"tested (random sample): {len(mk)}   (why not: {why})")
     rows, unread = [], 0
@@ -210,14 +214,14 @@ def main():
         return out
 
     wk = [r for r in rows if r["moment"] == "7 days"]
-    main_rows = strat(wk, ["whale", "mega"], WHALE_MIN)
-    main4 = strat(wk, ["whale", "mega"], WHALE_MIN, gap=GAP2)
+    main_rows = strat(wk, ["medium", "big"], 5_000, follow=False)
+    main4 = strat(wk, ["medium", "big"], 5_000, follow=False, gap=GAP2)
     for a, b in zip(main_rows, main4):
         a["pnl2"] = b["pnl"]
     mid = sorted(r["end"] for r in main_rows)[len(main_rows) // 2] if main_rows else 0
     old, new = [r for r in main_rows if r["end"] < mid], [r for r in main_rows if r["end"] >= mid]
     L.say("")
-    L.say("=== MAIN TEST (locked): follow whale+mega WALLETS ($10k+ net in the 7 days before), 7 days before the end ===")
+    L.say("=== MAIN TEST (locked): FADE medium+big WALLETS ($100-10k wallets, $5k+ net), 7 days before the end ===")
     L.line("all", main_rows)
     L.line("same bets with a 4c gap", main_rows, "pnl2")
     L.line("older half", old)
@@ -242,6 +246,7 @@ def main():
         L.line("  follow mega only ($100k+ net)", strat(rr, ["mega"], 100_000))
         L.line("  follow big ($1k-10k, $5k+ net)", strat(rr, ["big"], 5_000))
         L.line("  follow medium ($100-1k, $2k+ net)", strat(rr, ["medium"], 2_000))
+        L.line("  FADE medium+big ($5k+ net)", strat(rr, ["medium", "big"], 5_000, follow=False))
         L.line("  FADE small (<$100, $500+ net)", strat(rr, ["small"], 500, follow=False))
         L.line("  follow small (<$100, $500+ net)", strat(rr, ["small"], 500))
     for c in ("politics", "economy", "world", "crypto", "other"):
