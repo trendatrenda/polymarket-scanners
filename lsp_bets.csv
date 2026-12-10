@@ -259,3 +259,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-09T18:02:36Z,7705764,1534924,crypto,Will the price of XRP be above $0.80 on December 16?,2026-12-16T17:00:00Z,0,,0.515,0.485,0.5225,0.0025,38.2778,open,,,,v2
 2026-12-10T12:02:38Z,5785092,1201178,economy,Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the December meeting,2026-12-18T00:00:00Z,14805,0.35,0.3455,0.6545,0.6861,0.0022,29.1481,open,,,,v2
 2026-12-10T12:02:38Z,5785092,1201178,economy,Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the December meeting,2026-12-18T00:00:00Z,14805,0.35,0.3455,0.6545,0.6861,0.0022,29.1481,open,,,,v3
+2026-12-10T17:03:44Z,7659722,1523576,politics,"Will Howard Lutnick say ""Trump"" 10+ times during his Senate hearing?",2026-12-18T04:59:00Z,345,0.45,0.41,0.59,0.6124,0.0024,32.6595,open,,,,v2
+2026-12-10T17:03:44Z,7659722,1523576,politics,"Will Howard Lutnick say ""Trump"" 10+ times during his Senate hearing?",2026-12-18T04:59:00Z,345,0.45,0.41,0.59,0.6124,0.0024,32.6595,open,,,,v3
