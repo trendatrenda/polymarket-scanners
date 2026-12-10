@@ -86,3 +86,5 @@ time,ko,game,cid,team_a,q_a,ask_a,ask_b,mid_a,decision,a_won
 2026-12-04T14:02:25+00:00,1796403600,Besiktas vs. Panathinaikos,0xe1cd58e9fc11f07ba819b1e263c5a6a6b112e19414e729047729f2ebd58f0759,Besiktas,0.4753,0.3,0.71,0.295,BET Besiktas at 0.310 (our chance 0.475),0
 2026-12-04T15:02:11+00:00,1796407200,Zalgiris Kaunas vs. BC Dubai,0xcf9a300105f42e121fa21a4a5d84ae6c14c144f397f4e6e959d1432439340cf7,Zalgiris Kaunas,0.6434,0.61,0.4,0.605,no bet,0
 2026-12-04T17:02:09+00:00,1796411700,Olympiacos B.C. vs. ASVEL Lyon-Villeurbanne,0x76e862e7dde99c4cf56c9c4557dfd46b7e394b2c43eb86245d718a96b3829334,Olympiacos B.C.,0.871,0.93,0.08,0.925,no bet,1
+2026-12-10T15:02:18+00:00,1796925600,Zalgiris Kaunas vs. Kosner Baskonia,0x0198ce05b5b15f28500e2e701c167c598e000000000000000000000000000000,Zalgiris Kaunas,0.6942,0.8,0.21,0.795,BET Kosner Baskonia at 0.218 (our chance 0.306),
+2026-12-10T15:02:18+00:00,1796924700,Fenerbahce vs. Anadolu Efes,0x01b37bb56cf673f4de10564b246392fea8000000000000000000000000000000,Fenerbahce,0.7109,0.75,0.26,0.745,no bet,
