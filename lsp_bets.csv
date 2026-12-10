@@ -261,3 +261,14 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-10T12:02:38Z,5785092,1201178,economy,Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the December meeting,2026-12-18T00:00:00Z,14805,0.35,0.3455,0.6545,0.6861,0.0022,29.1481,open,,,,v3
 2026-12-10T17:03:44Z,7659722,1523576,politics,"Will Howard Lutnick say ""Trump"" 10+ times during his Senate hearing?",2026-12-18T04:59:00Z,345,0.45,0.41,0.59,0.6124,0.0024,32.6595,open,,,,v2
 2026-12-10T17:03:44Z,7659722,1523576,politics,"Will Howard Lutnick say ""Trump"" 10+ times during his Senate hearing?",2026-12-18T04:59:00Z,345,0.45,0.41,0.59,0.6124,0.0024,32.6595,open,,,,v3
+2026-12-10T18:04:05Z,7727022,1540366,crypto,"Will the price of Ethereum be above $1,500 on December 17?",2026-12-17T17:00:00Z,0,,0.41,0.59,0.6224,0.0024,32.1359,open,,,,v2
+2026-12-10T18:04:05Z,7727045,1540370,crypto,"Will the price of Bitcoin be above $48,000 on December 17?",2026-12-17T17:00:00Z,0,0.43,0.445,0.555,0.5824,0.0024,34.3385,open,,,,v2
+2026-12-10T18:04:05Z,7727064,1540371,crypto,Will the price of Solana be between $50 and $60 on December 17?,2026-12-17T17:00:00Z,0,,0.51,0.49,0.5325,0.0025,37.5593,open,,,,v2
+2026-12-10T18:04:06Z,7727069,1540372,crypto,Will the price of Solana be above $60 on December 17?,2026-12-17T17:00:00Z,0,,0.43,0.57,0.6124,0.0024,32.6595,open,,,,v2
+2026-12-10T18:04:06Z,7727085,1540373,crypto,Will the price of XRP be between $0.70 and $0.80 on December 17?,2026-12-17T17:00:00Z,0,,0.4,0.6,0.6323,0.0023,31.629,open,,,,v2
+2026-12-10T18:04:06Z,7727092,1540374,crypto,Will the price of XRP be above $0.80 on December 17?,2026-12-17T17:00:00Z,0,,0.475,0.525,0.5725,0.0025,34.9375,open,,,,v2
+2026-12-10T18:04:06Z,7359731,1460891,other,Will UMich Consumer Sentiment be between 56.0 and 58.9 in December?,2026-12-18T06:00:00Z,3940,0.348,0.3495,0.6505,0.6534,0.0023,30.6094,open,,,,v2
+2026-12-10T18:04:07Z,7727022,1540366,crypto,"Will the price of Ethereum be above $1,500 on December 17?",2026-12-17T17:00:00Z,0,,0.41,0.59,0.6224,0.0024,32.1359,open,,,,v3
+2026-12-10T18:04:07Z,7727045,1540370,crypto,"Will the price of Bitcoin be above $48,000 on December 17?",2026-12-17T17:00:00Z,0,0.43,0.445,0.555,0.5824,0.0024,34.3385,open,,,,v3
+2026-12-10T18:04:07Z,7727064,1540371,crypto,Will the price of Solana be between $50 and $60 on December 17?,2026-12-17T17:00:00Z,0,,0.51,0.49,0.5325,0.0025,37.5593,open,,,,v3
+2026-12-10T18:04:07Z,7359731,1460891,other,Will UMich Consumer Sentiment be between 56.0 and 58.9 in December?,2026-12-18T06:00:00Z,3940,0.348,0.3495,0.6505,0.6534,0.0023,30.6094,open,,,,v3
