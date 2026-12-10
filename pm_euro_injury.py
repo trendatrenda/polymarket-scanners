@@ -120,7 +120,8 @@ def ask(key, prompt, sites=SITES, uses=2):
     body = {"model": MODEL, "max_tokens": 2500, "messages": [{"role": "user", "content": prompt}],
             "tools": [{"type": "web_search_20250305", "name": "web_search", "max_uses": uses, "allowed_domains": sites}]}
     msgs, text, usd, waited = body["messages"], "", 0.0, False
-    for _ in range(5):
+    dropped = []
+    for _ in range(7):
         req = urllib.request.Request(API, data=json.dumps(body).encode(), method="POST", headers={
             "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
         try:
@@ -135,6 +136,16 @@ def ask(key, prompt, sites=SITES, uses=2):
                 msg = json.loads(e.read().decode()).get("error", {}).get("message", "")
             except Exception:
                 msg = ""
+            if e.code == 400 and "not accessible" in msg:
+                # 10 Dec fix: some news sites block AI search tools, and ONE such site makes the
+                # whole search fail. Drop the sites the error names and try again at once.
+                tool = body["tools"][0]
+                bad = [d for d in re.findall(r"'([a-z0-9.\-]+\.[a-z]{2,})'", msg) if d in tool["allowed_domains"]]
+                if bad:
+                    tool["allowed_domains"] = [d for d in tool["allowed_domains"] if d not in bad]
+                    dropped += bad
+                    print(f"    (sites that block AI search, dropped: {', '.join(bad)})")
+                    continue
             return text, usd, f"API error {e.code}: {msg[:150]}"
         except Exception as e:
             return text, usd, f"API error {type(e).__name__}: {str(e)[:80]}"
