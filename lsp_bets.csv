@@ -257,3 +257,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-09T18:02:36Z,7705734,1534922,crypto,Will the price of Solana be above $60 on December 16?,2026-12-16T17:00:00Z,0,,0.6,0.4,0.4224,0.0024,47.3444,open,,,,v2
 2026-12-09T18:02:36Z,7705752,1534923,crypto,Will the price of XRP be between $0.70 and $0.80 on December 16?,2026-12-16T17:00:00Z,0,,0.37,0.63,0.6722,0.0022,29.7526,open,,,,v2
 2026-12-09T18:02:36Z,7705764,1534924,crypto,Will the price of XRP be above $0.80 on December 16?,2026-12-16T17:00:00Z,0,,0.515,0.485,0.5225,0.0025,38.2778,open,,,,v2
+2026-12-10T12:02:38Z,5785092,1201178,economy,Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the December meeting,2026-12-18T00:00:00Z,14805,0.35,0.3455,0.6545,0.6861,0.0022,29.1481,open,,,,v2
+2026-12-10T12:02:38Z,5785092,1201178,economy,Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the December meeting,2026-12-18T00:00:00Z,14805,0.35,0.3455,0.6545,0.6861,0.0022,29.1481,open,,,,v3
