@@ -184,7 +184,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-02T18:03:06Z,7537944,1496066,crypto,Will the price of Solana be between $70 and $80 on December 9?,2026-12-09T17:00:00Z,0,,0.515,0.485,0.5325,0.0025,37.5593,won,37.5593,17.5593,2026-12-09T18:02:23Z,v2
 2026-12-02T18:03:06Z,7537949,1496067,crypto,Will the price of Solana be above $75 on December 9?,2026-12-09T17:00:00Z,0,,0.315,0.685,0.7121,0.0021,28.0876,won,28.0876,8.0876,2026-12-09T18:02:24Z,v2
 2026-12-02T18:03:07Z,7538027,1496113,crypto,Will the price of XRP be between $0.90 and $1.00 on December 9?,2026-12-09T17:00:00Z,0,,0.46,0.54,0.5824,0.0024,34.3385,won,34.3385,14.3385,2026-12-09T18:02:24Z,v2
-2026-12-02T19:02:42Z,7319585,1064297,other,"Next Grok Model (4.8+) released by December 9, 2026?",2026-12-10T04:59:00Z,43,0.4,0.375,0.625,0.6614,0.0114,30.24,open,,,,v3
+2026-12-02T19:02:42Z,7319585,1064297,other,"Next Grok Model (4.8+) released by December 9, 2026?",2026-12-10T04:59:00Z,43,0.4,0.375,0.625,0.6614,0.0114,30.24,won,30.24,10.24,2026-12-10T07:02:47Z,v3
 2026-12-02T22:02:39Z,7340241,1457624,other,"Will J.M.W. Turner's “Rome, from Mount Aventine” sell for between £50m and £55m at auction?",2026-12-10T04:59:00Z,906,0.3,0.325,0.675,0.7021,0.0021,28.486,won,28.486,8.486,2026-12-10T02:02:58Z,v2
 2026-12-03T02:03:18Z,6971954,1366218,economy,Will November 2026 Core CPI MoM be 0.2%?,2026-12-10T13:30:00Z,3523,0.41,0.39,0.61,0.6224,0.0024,32.1359,open,,,,v2
 2026-12-03T17:03:02Z,7001286,1375477,economy,Will November 2026 CPI MoM be -0.1%?,2026-12-11T04:59:00Z,6574,0.44,0.445,0.555,0.5678,0.0025,35.2267,open,,,,v3
