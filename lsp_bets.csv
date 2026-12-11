@@ -272,3 +272,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-10T18:04:07Z,7727045,1540370,crypto,"Will the price of Bitcoin be above $48,000 on December 17?",2026-12-17T17:00:00Z,0,0.43,0.445,0.555,0.5824,0.0024,34.3385,open,,,,v3
 2026-12-10T18:04:07Z,7727064,1540371,crypto,Will the price of Solana be between $50 and $60 on December 17?,2026-12-17T17:00:00Z,0,,0.51,0.49,0.5325,0.0025,37.5593,open,,,,v3
 2026-12-10T18:04:07Z,7359731,1460891,other,Will UMich Consumer Sentiment be between 56.0 and 58.9 in December?,2026-12-18T06:00:00Z,3940,0.348,0.3495,0.6505,0.6534,0.0023,30.6094,open,,,,v3
+2026-12-11T17:03:28Z,7685008,1427706,other,"Next GPT Sol (6.3+) released by December 18, 2026?",2026-12-19T04:59:00Z,2801,0.42,0.425,0.575,0.6021,0.0121,33.2173,open,,,,v2
+2026-12-11T17:03:28Z,7741666,1544032,politics,"Will Trump's approval rating be between 37.5 and 37.9 on December 18, 2026?",2026-12-19T04:59:00Z,35,0.23,0.31,0.69,0.7121,0.0021,28.0876,open,,,,v2
+2026-12-11T17:03:28Z,7685008,1427706,other,"Next GPT Sol (6.3+) released by December 18, 2026?",2026-12-19T04:59:00Z,2801,0.42,0.425,0.575,0.6021,0.0121,33.2173,open,,,,v3
+2026-12-11T17:03:28Z,7741666,1544032,politics,"Will Trump's approval rating be between 37.5 and 37.9 on December 18, 2026?",2026-12-19T04:59:00Z,35,0.23,0.31,0.69,0.7121,0.0021,28.0876,open,,,,v3
