@@ -116,8 +116,8 @@ def month_cost(cost_file=COST):
     return sum(f(r["usd"]) for r in read(cost_file) if str(r.get("time", "")).startswith(m))
 
 
-def ask(key, prompt, sites=SITES, uses=2):
-    body = {"model": MODEL, "max_tokens": 2500, "messages": [{"role": "user", "content": prompt}],
+def ask(key, prompt, sites=SITES, uses=2, tokens=2500):
+    body = {"model": MODEL, "max_tokens": tokens, "messages": [{"role": "user", "content": prompt}],
             "tools": [{"type": "web_search_20250305", "name": "web_search", "max_uses": uses, "allowed_domains": sites}]}
     msgs, text, usd, waited = body["messages"], "", 0.0, False
     dropped = []
@@ -307,7 +307,7 @@ def run_variant(label, bets_file, cost_file, sites, uses, kind, paper, players, 
             else:
                 prompt = PROMPT.format(**args, mine=", ".join(n for n, _ in mine),
                                        theirs=", ".join(n for n, _ in theirs) or "(no data)")
-            text, usd, err = ask(key, prompt, sites, uses)
+            text, usd, err = ask(key, prompt, sites, uses, 4000 if kind == "C" else 2500)   # 11 Dec: #37c reads more, needs room
             with cost_file.open("a", newline="") as fh:
                 w = csv.writer(fh)
                 if fh.tell() == 0:
