@@ -283,3 +283,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-11T18:03:05Z,7747420,1545446,crypto,Will the price of XRP be between $0.70 and $0.80 on December 18?,2026-12-18T17:00:00Z,46,,0.445,0.555,0.6024,0.0024,33.2005,open,,,,v2
 2026-12-11T18:03:05Z,7747424,1545447,crypto,Will the price of XRP be above $0.80 on December 18?,2026-12-18T17:00:00Z,0,,0.345,0.655,0.6921,0.0021,28.8959,open,,,,v2
 2026-12-11T20:02:49Z,7741673,1544033,politics,Democratic 2028 presidential odds 66-68% on December 18?,2026-12-18T17:00:00Z,1033,0.62,0.59,0.41,0.4224,0.0024,47.3444,open,,,,v2
+2026-12-11T21:02:50Z,7741712,1544046,politics,"Will Trump's approval rating be at least 38.0 on December 18, 2026?",2026-12-19T04:59:00Z,1439,0.59,0.6,0.4,0.4183,0.0024,47.8159,open,,,,v2
+2026-12-11T21:02:50Z,7741712,1544046,politics,"Will Trump's approval rating be at least 38.0 on December 18, 2026?",2026-12-19T04:59:00Z,1439,0.59,0.6,0.4,0.4183,0.0024,47.8159,open,,,,v3
