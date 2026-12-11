@@ -5825,3 +5825,11 @@
 
 2026-12-11 21:02:17 HTTP 404 for https://clob.polymarket.com/book?token_id=60196446994407284411220151074305776552106529350683670683153063310267159873974: {"error":"No orderbook exists for the requested token id"}
 
+2026-12-11 22:02:06 HTTP 404 for https://clob.polymarket.com/book?token_id=858588918374177274884291409325116563829763511838010771031367532608365789184: {"error":"No orderbook exists for the requested token id"}
+
+2026-12-11 22:02:06 HTTP 404 for https://clob.polymarket.com/book?token_id=858588918374177274884291409325116563829763511838010771031367532608365789185: {"error":"No orderbook exists for the requested token id"}
+
+2026-12-11 22:02:09 HTTP 404 for https://clob.polymarket.com/book?token_id=85285465440536912573460709049070048986001030672740458820798519691202268957337: {"error":"No orderbook exists for the requested token id"}
+
+2026-12-11 22:02:09 HTTP 404 for https://clob.polymarket.com/book?token_id=60196446994407284411220151074305776552106529350683670683153063310267159873974: {"error":"No orderbook exists for the requested token id"}
+

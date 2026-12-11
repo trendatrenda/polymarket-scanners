@@ -192,7 +192,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-04T07:03:40Z,7001286,1375477,economy,Will November 2026 CPI MoM be -0.1%?,2026-12-11T04:59:00Z,7949,0.43,0.395,0.605,0.6224,0.0024,32.1359,lost,0.0,-20.0,2026-12-10T16:02:30Z,v2
 2026-12-04T11:02:34Z,7024549,1382544,other,Will a dozen eggs cost between $2.30 and $2.40 in November?,2026-12-11T04:59:00Z,11742,0.45,0.415,0.585,0.6024,0.0024,33.2005,lost,0.0,-20.0,2026-12-10T16:02:30Z,v2
 2026-12-04T17:03:43Z,7494364,1487972,politics,"Will Donald Trump post 60-79 Truth Social posts from December 4 to December 11, 2026?",2026-12-11T17:00:00Z,5212,0.33,0.3,0.7,0.722,0.002,27.7002,won,27.7002,7.7002,2026-12-08T14:02:11Z,v3
-2026-12-04T17:03:44Z,7433121,1475351,other,"Will Obama say ""Artificial"" during his Democracy Forum keynote?",2026-12-12T04:59:00Z,4162,0.37,0.36,0.64,0.6822,0.0022,29.3179,open,,,,v3
+2026-12-04T17:03:44Z,7433121,1475351,other,"Will Obama say ""Artificial"" during his Democracy Forum keynote?",2026-12-12T04:59:00Z,4162,0.37,0.36,0.64,0.6822,0.0022,29.3179,won,29.3179,9.3179,2026-12-11T22:02:22Z,v3
 2026-12-05T10:37:47Z,7326925,1455196,other,"Will NVIDIA close below its pre-Jensen return closing low by December 11, 2026?",2026-12-12T04:59:00Z,17865,0.4,0.453,0.547,0.5922,0.0122,33.7735,open,,,,v2
 2026-12-05T10:37:47Z,7326925,1455196,other,"Will NVIDIA close below its pre-Jensen return closing low by December 11, 2026?",2026-12-12T04:59:00Z,17865,0.4,0.453,0.547,0.5922,0.0122,33.7735,open,,,,v3
 2026-12-05T12:02:57Z,7564759,1502340,politics,"Will Trump's approval rating be between 38.0 and 38.4 on December 11, 2026?",2026-12-12T04:59:00Z,20,0.25,0.405,0.595,0.6124,0.0024,32.6595,open,,,,v3
@@ -285,3 +285,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-11T20:02:49Z,7741673,1544033,politics,Democratic 2028 presidential odds 66-68% on December 18?,2026-12-18T17:00:00Z,1033,0.62,0.59,0.41,0.4224,0.0024,47.3444,open,,,,v2
 2026-12-11T21:02:50Z,7741712,1544046,politics,"Will Trump's approval rating be at least 38.0 on December 18, 2026?",2026-12-19T04:59:00Z,1439,0.59,0.6,0.4,0.4183,0.0024,47.8159,open,,,,v2
 2026-12-11T21:02:50Z,7741712,1544046,politics,"Will Trump's approval rating be at least 38.0 on December 18, 2026?",2026-12-19T04:59:00Z,1439,0.59,0.6,0.4,0.4183,0.0024,47.8159,open,,,,v3
+2026-12-11T22:02:35Z,2772251,659673,other,Will Captain America (Sam Wilson) die in Avengers: Doomsday?,2026-12-19T04:59:00Z,4738,0.52,0.51,0.49,0.5025,0.0025,39.801,open,,,,v2
