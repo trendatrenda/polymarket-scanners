@@ -171,8 +171,8 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-01T22:04:03Z,7505467,1490570,crypto,"Will the price of Ethereum be above $1,700 on December 8?",2026-12-08T17:00:00Z,0,,0.43,0.57,0.6024,0.0024,33.2005,won,33.2005,13.2005,2026-12-08T18:02:55Z,v2
 2026-12-01T22:04:04Z,7505527,1490573,crypto,"Will the price of Bitcoin be above $60,000 on December 8?",2026-12-08T17:00:00Z,29,0.56,0.525,0.475,0.5225,0.0025,38.2778,won,38.2778,18.2778,2026-12-08T18:02:55Z,v2
 2026-12-01T23:03:47Z,7505639,1490578,crypto,Will the price of XRP be above $0.90 on December 8?,2026-12-08T17:00:00Z,0,,0.51,0.49,0.3723,0.0023,53.7156,won,53.7156,33.7156,2026-12-08T18:02:56Z,v2
-2026-12-02T03:03:09Z,7519924,1492473,world,"Will Ukraine target Moscow on December 8, 2026?",2026-12-09T04:59:00Z,0,,0.57,0.43,0.48,0.0,41.6667,open,,,,v2
-2026-12-02T03:03:09Z,7519924,1492473,world,"Will Ukraine target Moscow on December 8, 2026?",2026-12-09T04:59:00Z,0,,0.57,0.43,0.48,0.0,41.6667,open,,,,v3
+2026-12-02T03:03:09Z,7519924,1492473,world,"Will Ukraine target Moscow on December 8, 2026?",2026-12-09T04:59:00Z,0,,0.57,0.43,0.48,0.0,41.6667,won,41.6667,21.6667,2026-12-12T00:02:32Z,v2
+2026-12-02T03:03:09Z,7519924,1492473,world,"Will Ukraine target Moscow on December 8, 2026?",2026-12-09T04:59:00Z,0,,0.57,0.43,0.48,0.0,41.6667,won,41.6667,21.6667,2026-12-12T00:02:32Z,v3
 2026-12-02T05:03:28Z,7521343,1492767,politics,"Will Donald Trump publicly insult someone on December 8, 2026?",2026-12-09T04:59:00Z,40,0.83,0.565,0.435,0.4825,0.0025,41.4511,open,,,,v2
 2026-12-02T17:02:24Z,3215054,770454,economy,Will no one dissent the December Fed decision?,2026-12-10T04:59:00Z,45767,0.62,0.59,0.41,0.4325,0.0025,46.248,lost,0.0,-20.0,2026-12-09T21:02:52Z,v2
 2026-12-02T17:02:24Z,7367084,1463122,other,Will Rembrandt's “Study of a Man with Dishevelled Hair” sell for less than £7.5m at auction?,2026-12-10T04:59:00Z,2101,0.28,0.32,0.68,0.722,0.002,27.7002,won,27.7002,7.7002,2026-12-09T22:02:40Z,v2
@@ -286,3 +286,6 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-11T21:02:50Z,7741712,1544046,politics,"Will Trump's approval rating be at least 38.0 on December 18, 2026?",2026-12-19T04:59:00Z,1439,0.59,0.6,0.4,0.4183,0.0024,47.8159,open,,,,v2
 2026-12-11T21:02:50Z,7741712,1544046,politics,"Will Trump's approval rating be at least 38.0 on December 18, 2026?",2026-12-19T04:59:00Z,1439,0.59,0.6,0.4,0.4183,0.0024,47.8159,open,,,,v3
 2026-12-11T22:02:35Z,2772251,659673,other,Will Captain America (Sam Wilson) die in Avengers: Doomsday?,2026-12-19T04:59:00Z,4738,0.52,0.51,0.49,0.5025,0.0025,39.801,open,,,,v2
+2026-12-12T00:02:58Z,7747377,1545442,crypto,"Will the price of Ethereum be between $1,400 and $1,500 on December 18?",2026-12-18T17:00:00Z,625,0.32,0.3,0.7,0.7419,0.0019,26.9569,open,,,,v2
+2026-12-12T00:02:59Z,7755850,1546833,other,Will Apple (AAPL) hit (LOW) $336 Week of December 14 2026?,2026-12-18T21:00:00Z,0,,0.42,0.58,0.3055,0.0104,65.4596,open,,,,v2
+2026-12-12T00:03:10Z,7756359,1546878,other,Will NVIDIA (NVDA) hit (HIGH) $140 Week of December 14 2026?,2026-12-18T21:00:00Z,0,,0.3,0.7,0.7496,0.0096,26.6802,open,,,,v2
