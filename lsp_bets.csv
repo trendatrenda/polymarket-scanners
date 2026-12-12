@@ -230,7 +230,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-07T19:03:19Z,7660189,1523646,crypto,Will the price of XRP be above $0.60 on December 14?,2026-12-14T17:00:00Z,0,,0.503,0.497,0.0666,0.0006,300.2262,open,,,,v2
 2026-12-07T20:03:04Z,7514697,1491659,other,"Will ""Zero A.D.: The Birth of Christ"" score at least 60 on the Rotten Tomatoes Tomatometer?",2026-12-14T15:00:00Z,247,0.31,0.385,0.615,0.6622,0.0022,30.2003,open,,,,v2
 2026-12-07T20:03:04Z,7660182,1523645,crypto,Will the price of XRP be between $0.70 and $0.80 on December 14?,2026-12-14T17:00:00Z,0,,0.345,0.655,0.7021,0.0021,28.486,open,,,,v2
-2026-12-07T20:03:05Z,7288457,1448464,other,Will 100 Thieves win Red Bull Home Ground 2026?,2026-12-15T04:59:00Z,1343,0.21,0.33,0.67,0.7105,0.0105,28.1492,open,,,,v2
+2026-12-07T20:03:05Z,7288457,1448464,other,Will 100 Thieves win Red Bull Home Ground 2026?,2026-12-15T04:59:00Z,1343,0.21,0.33,0.67,0.7105,0.0105,28.1492,won,28.1492,8.1492,2026-12-12T07:02:25Z,v2
 2026-12-08T00:03:23Z,7515054,1491719,other,Will Team Yandex win DreamLeague Season 30?,2026-12-15T04:59:00Z,11,0.5,0.405,0.595,0.6318,0.0118,31.6566,open,,,,v2
 2026-12-08T04:04:11Z,7660161,1523643,crypto,Will the price of Solana be between $50 and $60 on December 14?,2026-12-14T17:00:00Z,0,,0.46,0.54,0.5824,0.0024,34.3385,open,,,,v2
 2026-12-08T04:04:11Z,7660170,1523644,crypto,Will the price of Solana be above $60 on December 14?,2026-12-14T17:00:00Z,0,,0.45,0.55,0.5824,0.0024,34.3385,open,,,,v2
@@ -290,3 +290,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-12T00:02:59Z,7755850,1546833,other,Will Apple (AAPL) hit (LOW) $336 Week of December 14 2026?,2026-12-18T21:00:00Z,0,,0.42,0.58,0.3055,0.0104,65.4596,open,,,,v2
 2026-12-12T00:03:10Z,7756359,1546878,other,Will NVIDIA (NVDA) hit (HIGH) $140 Week of December 14 2026?,2026-12-18T21:00:00Z,0,,0.3,0.7,0.7496,0.0096,26.6802,open,,,,v2
 2026-12-12T05:02:38Z,7756563,1546889,other,Will Micron (MU) finish week of December 14 above $700?,2026-12-18T21:00:00Z,0,,0.505,0.495,0.3309,0.0109,60.4449,open,,,,v2
+2026-12-12T07:03:04Z,7756482,1546885,other,Will Palantir Technologies Inc. (PLTR) hit (HIGH) $195 Week of December 14 2026?,2026-12-18T21:00:00Z,0,,0.3,0.7,0.7496,0.0096,26.6802,open,,,,v2
