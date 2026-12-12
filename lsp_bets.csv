@@ -222,7 +222,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-07T17:03:19Z,6684985,1314910,other,Will Vitality Win the PGL Major Singapore 2026?,2026-12-15T04:59:00Z,266002,0.33,0.335,0.665,0.6811,0.0111,29.3662,won,29.3662,9.3662,2026-12-11T14:02:37Z,v2
 2026-12-07T17:03:19Z,7399053,1071679,other,"Next Claude Opus (5.6+) released by December 14, 2026?",2026-12-15T04:59:00Z,20192,0.32,0.315,0.685,0.7105,0.0105,28.1492,open,,,,v2
 2026-12-07T17:03:19Z,7404091,1103837,other,"Next Claude Sonnet (5.6+) released by December 14, 2026?",2026-12-15T04:59:00Z,3023,0.34,0.37,0.63,0.6614,0.0114,30.24,open,,,,v2
-2026-12-07T17:03:20Z,7568520,1503682,other,Will commitments to the TownSquare public sale on Legion exceed $4M?,2026-12-15T04:59:00Z,439,0.6,0.545,0.455,0.4725,0.0025,42.3288,open,,,,v2
+2026-12-07T17:03:20Z,7568520,1503682,other,Will commitments to the TownSquare public sale on Legion exceed $4M?,2026-12-15T04:59:00Z,439,0.6,0.545,0.455,0.4725,0.0025,42.3288,won,42.3288,22.3288,2026-12-12T05:02:12Z,v2
 2026-12-07T17:03:20Z,6684985,1314910,other,Will Vitality Win the PGL Major Singapore 2026?,2026-12-15T04:59:00Z,266002,0.33,0.335,0.665,0.6811,0.0111,29.3662,won,29.3662,9.3662,2026-12-11T14:02:37Z,v3
 2026-12-07T17:03:20Z,7404091,1103837,other,"Next Claude Sonnet (5.6+) released by December 14, 2026?",2026-12-15T04:59:00Z,3023,0.34,0.37,0.63,0.6614,0.0114,30.24,open,,,,v3
 2026-12-07T19:03:17Z,7660124,1523640,crypto,"Will the price of Ethereum be above $1,500 on December 14?",2026-12-14T17:00:00Z,0,,0.39,0.61,0.6423,0.0023,31.1379,open,,,,v2
@@ -289,3 +289,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-12T00:02:58Z,7747377,1545442,crypto,"Will the price of Ethereum be between $1,400 and $1,500 on December 18?",2026-12-18T17:00:00Z,625,0.32,0.3,0.7,0.7419,0.0019,26.9569,open,,,,v2
 2026-12-12T00:02:59Z,7755850,1546833,other,Will Apple (AAPL) hit (LOW) $336 Week of December 14 2026?,2026-12-18T21:00:00Z,0,,0.42,0.58,0.3055,0.0104,65.4596,open,,,,v2
 2026-12-12T00:03:10Z,7756359,1546878,other,Will NVIDIA (NVDA) hit (HIGH) $140 Week of December 14 2026?,2026-12-18T21:00:00Z,0,,0.3,0.7,0.7496,0.0096,26.6802,open,,,,v2
+2026-12-12T05:02:38Z,7756563,1546889,other,Will Micron (MU) finish week of December 14 above $700?,2026-12-18T21:00:00Z,0,,0.505,0.495,0.3309,0.0109,60.4449,open,,,,v2
