@@ -291,3 +291,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-12T00:03:10Z,7756359,1546878,other,Will NVIDIA (NVDA) hit (HIGH) $140 Week of December 14 2026?,2026-12-18T21:00:00Z,0,,0.3,0.7,0.7496,0.0096,26.6802,open,,,,v2
 2026-12-12T05:02:38Z,7756563,1546889,other,Will Micron (MU) finish week of December 14 above $700?,2026-12-18T21:00:00Z,0,,0.505,0.495,0.3309,0.0109,60.4449,open,,,,v2
 2026-12-12T07:03:04Z,7756482,1546885,other,Will Palantir Technologies Inc. (PLTR) hit (HIGH) $195 Week of December 14 2026?,2026-12-18T21:00:00Z,0,,0.3,0.7,0.7496,0.0096,26.6802,open,,,,v2
+2026-12-12T16:02:49Z,7330433,1455775,other,Will the Fear & Greed Index be between 25 and 34 on December 18?,2026-12-19T04:59:00Z,60,,0.37,0.63,0.6722,0.0022,29.7526,open,,,,v2
