@@ -297,3 +297,6 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-12T19:03:33Z,7775528,1550353,crypto,"Will the price of Bitcoin be above $48,000 on December 19?",2026-12-19T17:00:00Z,0,,0.46,0.54,0.5725,0.0025,34.9375,open,,,,v2
 2026-12-12T19:03:33Z,7775547,1550354,crypto,Will the price of Solana be between $50 and $60 on December 19?,2026-12-19T17:00:00Z,0,,0.57,0.43,0.4725,0.0025,42.3288,open,,,,v2
 2026-12-12T20:04:10Z,7775551,1550355,crypto,Will the price of Solana be above $60 on December 19?,2026-12-19T17:00:00Z,0,,0.335,0.665,0.6921,0.0021,28.8959,open,,,,v2
+2026-12-13T00:02:44Z,7521354,1492767,politics,"Will Donald Trump publicly insult someone on December 19, 2026?",2026-12-20T04:59:00Z,375,0.7,0.575,0.425,0.41,0.0024,48.7852,open,,,,v3
+2026-12-13T00:02:45Z,6439046,1285837,other,"Will ""Dune: Part Three"" Opening Weekend Box Office be between 70m and 90m?",2026-12-20T12:00:00Z,5484,0.46,0.44,0.56,0.5965,0.0024,33.5306,open,,,,v3
+2026-12-13T00:02:45Z,7511045,1490818,other,"Will ""Dune: Part Three"" + ""Avengers: Doomsday"" Combined Opening Weekend Box Office be between 500m and 550m?",2026-12-20T12:00:00Z,4320,0.46,0.48,0.52,0.5325,0.0025,37.5593,open,,,,v3
