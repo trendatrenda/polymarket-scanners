@@ -215,8 +215,8 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-07T15:03:10Z,7573558,1505387,other,Will 1550+ ships transit the Malacca Strait week of December 7?,2026-12-14T04:59:00Z,25,0.45,0.43,0.57,0.5924,0.0024,33.7599,open,,,,v2
 2026-12-07T16:03:48Z,7573564,1505388,other,Will 6+ ships transit the Strait of Hormuz on any day week of December 7?,2026-12-14T04:59:00Z,514,0.3,0.305,0.695,0.7121,0.0021,28.0876,open,,,,v2
 2026-12-07T16:03:49Z,7573567,1505389,other,Will 32+ ships transit the Bab el-Mandeb Strait on any day week of December 7?,2026-12-14T04:59:00Z,143,0.6,0.57,0.43,0.4625,0.0025,43.2447,open,,,,v2
-2026-12-07T16:03:49Z,7650765,1520951,crypto,"Will Bitcoin reach $52,000 December 7-13?",2026-12-14T05:00:00Z,7448,0.43,0.425,0.575,0.5824,0.0024,34.3385,open,,,,v2
-2026-12-07T16:03:50Z,7650807,1520953,crypto,"Will Ethereum reach $1,600 December 7-13?",2026-12-14T05:00:00Z,995,0.41,0.435,0.565,0.5725,0.0025,34.9375,open,,,,v2
+2026-12-07T16:03:49Z,7650765,1520951,crypto,"Will Bitcoin reach $52,000 December 7-13?",2026-12-14T05:00:00Z,7448,0.43,0.425,0.575,0.5824,0.0024,34.3385,won,34.3385,14.3385,2026-12-14T06:03:08Z,v2
+2026-12-07T16:03:50Z,7650807,1520953,crypto,"Will Ethereum reach $1,600 December 7-13?",2026-12-14T05:00:00Z,995,0.41,0.435,0.565,0.5725,0.0025,34.9375,won,34.9375,14.9375,2026-12-14T06:03:08Z,v2
 2026-12-07T16:03:52Z,7514689,1491658,other,"Will ""George Michael: The Faith Tour"" score at least 88 on the Rotten Tomatoes Tomatometer?",2026-12-14T15:00:00Z,5,,0.495,0.505,0.5418,0.0025,36.9133,open,,,,v2
 2026-12-07T16:03:52Z,5673503,1185010,economy,Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?,2026-12-15T00:00:00Z,25208,0.61,0.6,0.4,0.4124,0.0024,48.4944,open,,,,v2
 2026-12-07T17:03:19Z,6684985,1314910,other,Will Vitality Win the PGL Major Singapore 2026?,2026-12-15T04:59:00Z,266002,0.33,0.335,0.665,0.6811,0.0111,29.3662,won,29.3662,9.3662,2026-12-11T14:02:37Z,v2
@@ -306,3 +306,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-13T18:03:15Z,6439046,1285837,other,"Will ""Dune: Part Three"" Opening Weekend Box Office be between 70m and 90m?",2026-12-20T12:00:00Z,6408,0.43,0.33,0.67,0.7081,0.0021,28.2454,open,,,,v2
 2026-12-13T21:03:22Z,7511045,1490818,other,"Will ""Dune: Part Three"" + ""Avengers: Doomsday"" Combined Opening Weekend Box Office be between 500m and 550m?",2026-12-20T12:00:00Z,5507,0.33,0.345,0.655,0.6722,0.0022,29.7526,open,,,,v2
 2026-12-14T00:51:45Z,7747103,1545418,other,Will there be 0 earthquakes of 6.5 or above magnitude worldwide?,2026-12-20T23:59:00Z,121,0.47,0.47,0.53,0.5425,0.0025,36.8674,open,,,,v2
+2026-12-14T06:03:43Z,7747132,1545420,other,Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?,2026-12-20T23:59:00Z,2555,0.33,0.32,0.68,0.6921,0.0021,28.8959,open,,,,v2
+2026-12-14T06:03:44Z,7726401,1540175,other,Will MrBeast's next video get at least 110 million views on week 1?,2026-12-21T04:59:00Z,1378,0.32,0.305,0.695,0.7021,0.0021,28.486,open,,,,v2
