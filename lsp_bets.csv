@@ -249,7 +249,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-08T18:03:12Z,7681599,1529428,crypto,Will the price of Solana be above $60 on December 15?,2026-12-15T17:00:00Z,0,,0.5,0.5,0.5325,0.0025,37.5593,open,,,,v2
 2026-12-08T19:03:07Z,7681643,1529429,crypto,Will the price of XRP be between $0.70 and $0.80 on December 15?,2026-12-15T17:00:00Z,0,,0.38,0.62,0.6622,0.0022,30.2003,open,,,,v2
 2026-12-08T19:03:07Z,7681663,1529430,crypto,Will the price of XRP be above $0.80 on December 15?,2026-12-15T17:00:00Z,0,,0.48,0.52,0.5525,0.0025,36.2007,open,,,,v2
-2026-12-08T22:03:11Z,7643237,1519089,other,"Will ""Last Christmas - Wham!"" be the Billboard Hot 100 #2 song for the week of December 19?",2026-12-15T23:59:00Z,541,0.64,0.505,0.495,0.5425,0.0025,36.8674,open,,,,v2
+2026-12-08T22:03:11Z,7643237,1519089,other,"Will ""Last Christmas - Wham!"" be the Billboard Hot 100 #2 song for the week of December 19?",2026-12-15T23:59:00Z,541,0.64,0.505,0.495,0.5425,0.0025,36.8674,lost,0.0,-20.0,2026-12-14T21:03:13Z,v2
 2026-12-09T07:03:20Z,7657899,1523140,politics,Will Trump insult a G20 world leader during the G20?,2026-12-16T04:59:00Z,1460,0.3,0.32,0.68,0.7051,0.0021,28.3664,open,,,,v2
 2026-12-09T18:02:35Z,7705655,1534916,crypto,"Will the price of Ethereum be above $1,500 on December 16?",2026-12-16T17:00:00Z,0,,0.49,0.51,0.5425,0.0025,36.8674,open,,,,v2
 2026-12-09T18:02:35Z,7705690,1534920,crypto,"Will the price of Bitcoin be above $50,000 on December 16?",2026-12-16T17:00:00Z,0,,0.565,0.435,0.4625,0.0025,43.2447,open,,,,v2
@@ -316,3 +316,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-14T18:03:00Z,5178323,1114162,other,"Will ""Avengers: Doomsday"" score at least 85 on the Rotten Tomatoes Tomatometer?",2026-12-21T23:59:00Z,12801,0.4,0.4,0.6,0.6224,0.0024,32.1359,open,,,,v2
 2026-12-14T18:03:00Z,5178445,1114178,other,"Will ""Dune: Part Three"" score at least 80 on the Rotten Tomatoes Tomatometer?",2026-12-21T23:59:00Z,1787,0.39,0.385,0.615,0.6372,0.0023,31.3854,open,,,,v2
 2026-12-14T19:03:22Z,7819164,1561076,crypto,Will the price of XRP be above $0.80 on December 21?,2026-12-21T17:00:00Z,0,,0.305,0.695,0.732,0.002,27.3235,open,,,,v2
+2026-12-14T21:03:34Z,7819141,1561074,crypto,Will the price of Solana be above $55 on December 21?,2026-12-21T17:00:00Z,0,,0.58,0.42,0.4625,0.0025,43.2447,open,,,,v2
