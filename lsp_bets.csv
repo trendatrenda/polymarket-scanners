@@ -231,7 +231,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-07T20:03:04Z,7514697,1491659,other,"Will ""Zero A.D.: The Birth of Christ"" score at least 60 on the Rotten Tomatoes Tomatometer?",2026-12-14T15:00:00Z,247,0.31,0.385,0.615,0.6622,0.0022,30.2003,open,,,,v2
 2026-12-07T20:03:04Z,7660182,1523645,crypto,Will the price of XRP be between $0.70 and $0.80 on December 14?,2026-12-14T17:00:00Z,0,,0.345,0.655,0.7021,0.0021,28.486,open,,,,v2
 2026-12-07T20:03:05Z,7288457,1448464,other,Will 100 Thieves win Red Bull Home Ground 2026?,2026-12-15T04:59:00Z,1343,0.21,0.33,0.67,0.7105,0.0105,28.1492,won,28.1492,8.1492,2026-12-12T07:02:25Z,v2
-2026-12-08T00:03:23Z,7515054,1491719,other,Will Team Yandex win DreamLeague Season 30?,2026-12-15T04:59:00Z,11,0.5,0.405,0.595,0.6318,0.0118,31.6566,open,,,,v2
+2026-12-08T00:03:23Z,7515054,1491719,other,Will Team Yandex win DreamLeague Season 30?,2026-12-15T04:59:00Z,11,0.5,0.405,0.595,0.6318,0.0118,31.6566,won,31.6566,11.6566,2026-12-14T00:51:03Z,v2
 2026-12-08T04:04:11Z,7660161,1523643,crypto,Will the price of Solana be between $50 and $60 on December 14?,2026-12-14T17:00:00Z,0,,0.46,0.54,0.5824,0.0024,34.3385,open,,,,v2
 2026-12-08T04:04:11Z,7660170,1523644,crypto,Will the price of Solana be above $60 on December 14?,2026-12-14T17:00:00Z,0,,0.45,0.55,0.5824,0.0024,34.3385,open,,,,v2
 2026-12-08T05:02:54Z,6977284,1367910,other,Will Koumba Diallo come in third-place on The Voice season 30?,2026-12-15T04:59:00Z,2218,0.18,0.435,0.565,0.5954,0.0024,33.5901,open,,,,v2
@@ -305,3 +305,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-13T17:03:26Z,7741654,1544029,other,Will 320+ ships transit the Suez Canal week of December 14?,2026-12-21T04:59:00Z,290,0.43,0.44,0.56,0.6024,0.0024,33.2005,open,,,,v3
 2026-12-13T18:03:15Z,6439046,1285837,other,"Will ""Dune: Part Three"" Opening Weekend Box Office be between 70m and 90m?",2026-12-20T12:00:00Z,6408,0.43,0.33,0.67,0.7081,0.0021,28.2454,open,,,,v2
 2026-12-13T21:03:22Z,7511045,1490818,other,"Will ""Dune: Part Three"" + ""Avengers: Doomsday"" Combined Opening Weekend Box Office be between 500m and 550m?",2026-12-20T12:00:00Z,5507,0.33,0.345,0.655,0.6722,0.0022,29.7526,open,,,,v2
+2026-12-14T00:51:45Z,7747103,1545418,other,Will there be 0 earthquakes of 6.5 or above magnitude worldwide?,2026-12-20T23:59:00Z,121,0.47,0.47,0.53,0.5425,0.0025,36.8674,open,,,,v2
