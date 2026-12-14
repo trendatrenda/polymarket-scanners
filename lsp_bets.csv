@@ -217,7 +217,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-07T16:03:49Z,7573567,1505389,other,Will 32+ ships transit the Bab el-Mandeb Strait on any day week of December 7?,2026-12-14T04:59:00Z,143,0.6,0.57,0.43,0.4625,0.0025,43.2447,open,,,,v2
 2026-12-07T16:03:49Z,7650765,1520951,crypto,"Will Bitcoin reach $52,000 December 7-13?",2026-12-14T05:00:00Z,7448,0.43,0.425,0.575,0.5824,0.0024,34.3385,won,34.3385,14.3385,2026-12-14T06:03:08Z,v2
 2026-12-07T16:03:50Z,7650807,1520953,crypto,"Will Ethereum reach $1,600 December 7-13?",2026-12-14T05:00:00Z,995,0.41,0.435,0.565,0.5725,0.0025,34.9375,won,34.9375,14.9375,2026-12-14T06:03:08Z,v2
-2026-12-07T16:03:52Z,7514689,1491658,other,"Will ""George Michael: The Faith Tour"" score at least 88 on the Rotten Tomatoes Tomatometer?",2026-12-14T15:00:00Z,5,,0.495,0.505,0.5418,0.0025,36.9133,open,,,,v2
+2026-12-07T16:03:52Z,7514689,1491658,other,"Will ""George Michael: The Faith Tour"" score at least 88 on the Rotten Tomatoes Tomatometer?",2026-12-14T15:00:00Z,5,,0.495,0.505,0.5418,0.0025,36.9133,lost,0.0,-20.0,2026-12-14T18:02:47Z,v2
 2026-12-07T16:03:52Z,5673503,1185010,economy,Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?,2026-12-15T00:00:00Z,25208,0.61,0.6,0.4,0.4124,0.0024,48.4944,open,,,,v2
 2026-12-07T17:03:19Z,6684985,1314910,other,Will Vitality Win the PGL Major Singapore 2026?,2026-12-15T04:59:00Z,266002,0.33,0.335,0.665,0.6811,0.0111,29.3662,won,29.3662,9.3662,2026-12-11T14:02:37Z,v2
 2026-12-07T17:03:19Z,7399053,1071679,other,"Next Claude Opus (5.6+) released by December 14, 2026?",2026-12-15T04:59:00Z,20192,0.32,0.315,0.685,0.7105,0.0105,28.1492,open,,,,v2
@@ -225,15 +225,15 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-07T17:03:20Z,7568520,1503682,other,Will commitments to the TownSquare public sale on Legion exceed $4M?,2026-12-15T04:59:00Z,439,0.6,0.545,0.455,0.4725,0.0025,42.3288,won,42.3288,22.3288,2026-12-12T05:02:12Z,v2
 2026-12-07T17:03:20Z,6684985,1314910,other,Will Vitality Win the PGL Major Singapore 2026?,2026-12-15T04:59:00Z,266002,0.33,0.335,0.665,0.6811,0.0111,29.3662,won,29.3662,9.3662,2026-12-11T14:02:37Z,v3
 2026-12-07T17:03:20Z,7404091,1103837,other,"Next Claude Sonnet (5.6+) released by December 14, 2026?",2026-12-15T04:59:00Z,3023,0.34,0.37,0.63,0.6614,0.0114,30.24,open,,,,v3
-2026-12-07T19:03:17Z,7660124,1523640,crypto,"Will the price of Ethereum be above $1,500 on December 14?",2026-12-14T17:00:00Z,0,,0.39,0.61,0.6423,0.0023,31.1379,open,,,,v2
-2026-12-07T19:03:17Z,7660144,1523642,crypto,"Will the price of Bitcoin be above $46,000 on December 14?",2026-12-14T17:00:00Z,0,,0.6,0.4,0.4325,0.0025,46.248,open,,,,v2
-2026-12-07T19:03:19Z,7660189,1523646,crypto,Will the price of XRP be above $0.60 on December 14?,2026-12-14T17:00:00Z,0,,0.503,0.497,0.0666,0.0006,300.2262,open,,,,v2
-2026-12-07T20:03:04Z,7514697,1491659,other,"Will ""Zero A.D.: The Birth of Christ"" score at least 60 on the Rotten Tomatoes Tomatometer?",2026-12-14T15:00:00Z,247,0.31,0.385,0.615,0.6622,0.0022,30.2003,open,,,,v2
-2026-12-07T20:03:04Z,7660182,1523645,crypto,Will the price of XRP be between $0.70 and $0.80 on December 14?,2026-12-14T17:00:00Z,0,,0.345,0.655,0.7021,0.0021,28.486,open,,,,v2
+2026-12-07T19:03:17Z,7660124,1523640,crypto,"Will the price of Ethereum be above $1,500 on December 14?",2026-12-14T17:00:00Z,0,,0.39,0.61,0.6423,0.0023,31.1379,won,31.1379,11.1379,2026-12-14T18:02:48Z,v2
+2026-12-07T19:03:17Z,7660144,1523642,crypto,"Will the price of Bitcoin be above $46,000 on December 14?",2026-12-14T17:00:00Z,0,,0.6,0.4,0.4325,0.0025,46.248,lost,0.0,-20.0,2026-12-14T18:02:48Z,v2
+2026-12-07T19:03:19Z,7660189,1523646,crypto,Will the price of XRP be above $0.60 on December 14?,2026-12-14T17:00:00Z,0,,0.503,0.497,0.0666,0.0006,300.2262,lost,0.0,-20.0,2026-12-14T18:02:48Z,v2
+2026-12-07T20:03:04Z,7514697,1491659,other,"Will ""Zero A.D.: The Birth of Christ"" score at least 60 on the Rotten Tomatoes Tomatometer?",2026-12-14T15:00:00Z,247,0.31,0.385,0.615,0.6622,0.0022,30.2003,won,30.2003,10.2003,2026-12-14T18:02:48Z,v2
+2026-12-07T20:03:04Z,7660182,1523645,crypto,Will the price of XRP be between $0.70 and $0.80 on December 14?,2026-12-14T17:00:00Z,0,,0.345,0.655,0.7021,0.0021,28.486,lost,0.0,-20.0,2026-12-14T18:02:48Z,v2
 2026-12-07T20:03:05Z,7288457,1448464,other,Will 100 Thieves win Red Bull Home Ground 2026?,2026-12-15T04:59:00Z,1343,0.21,0.33,0.67,0.7105,0.0105,28.1492,won,28.1492,8.1492,2026-12-12T07:02:25Z,v2
 2026-12-08T00:03:23Z,7515054,1491719,other,Will Team Yandex win DreamLeague Season 30?,2026-12-15T04:59:00Z,11,0.5,0.405,0.595,0.6318,0.0118,31.6566,won,31.6566,11.6566,2026-12-14T00:51:03Z,v2
-2026-12-08T04:04:11Z,7660161,1523643,crypto,Will the price of Solana be between $50 and $60 on December 14?,2026-12-14T17:00:00Z,0,,0.46,0.54,0.5824,0.0024,34.3385,open,,,,v2
-2026-12-08T04:04:11Z,7660170,1523644,crypto,Will the price of Solana be above $60 on December 14?,2026-12-14T17:00:00Z,0,,0.45,0.55,0.5824,0.0024,34.3385,open,,,,v2
+2026-12-08T04:04:11Z,7660161,1523643,crypto,Will the price of Solana be between $50 and $60 on December 14?,2026-12-14T17:00:00Z,0,,0.46,0.54,0.5824,0.0024,34.3385,lost,0.0,-20.0,2026-12-14T18:02:49Z,v2
+2026-12-08T04:04:11Z,7660170,1523644,crypto,Will the price of Solana be above $60 on December 14?,2026-12-14T17:00:00Z,0,,0.45,0.55,0.5824,0.0024,34.3385,won,34.3385,14.3385,2026-12-14T18:02:49Z,v2
 2026-12-08T05:02:54Z,6977284,1367910,other,Will Koumba Diallo come in third-place on The Voice season 30?,2026-12-15T04:59:00Z,2218,0.18,0.435,0.565,0.5954,0.0024,33.5901,open,,,,v2
 2026-12-08T12:02:49Z,7001733,1375540,economy,Will South Korea's SA Unemployment Rate increase between October and November 2026?,2026-12-16T00:00:00Z,9777,0.46,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v2
 2026-12-08T12:02:49Z,7001733,1375540,economy,Will South Korea's SA Unemployment Rate increase between October and November 2026?,2026-12-16T00:00:00Z,9777,0.46,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v3
@@ -309,3 +309,9 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-14T06:03:43Z,7747132,1545420,other,Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?,2026-12-20T23:59:00Z,2555,0.33,0.32,0.68,0.6921,0.0021,28.8959,open,,,,v2
 2026-12-14T06:03:44Z,7726401,1540175,other,Will MrBeast's next video get at least 110 million views on week 1?,2026-12-21T04:59:00Z,1378,0.32,0.305,0.695,0.7021,0.0021,28.486,open,,,,v2
 2026-12-14T16:03:22Z,7741648,1544028,other,Will 18+ ships transit the Strait of Hormuz week of December 14?,2026-12-21T04:59:00Z,58,0.54,0.575,0.425,0.4625,0.0025,43.2447,open,,,,v2
+2026-12-14T18:02:59Z,7819097,1561070,crypto,"Will the price of Ethereum be above $1,500 on December 21?",2026-12-21T17:00:00Z,0,,0.31,0.69,0.7223,0.002,27.6897,open,,,,v2
+2026-12-14T18:02:59Z,7819115,1561071,crypto,"Will the price of Ethereum be between $1,400 and $1,500 on December 21?",2026-12-21T17:00:00Z,0,,0.31,0.69,0.722,0.002,27.7002,open,,,,v2
+2026-12-14T18:02:59Z,7819117,1561072,crypto,"Will the price of Bitcoin be above $46,000 on December 21?",2026-12-21T17:00:00Z,379,0.56,0.545,0.455,0.4725,0.0025,42.3288,open,,,,v2
+2026-12-14T18:02:59Z,7819158,1561075,crypto,Will the price of XRP be between $0.70 and $0.80 on December 21?,2026-12-21T17:00:00Z,0,,0.53,0.47,0.5125,0.0025,39.0245,open,,,,v2
+2026-12-14T18:03:00Z,5178323,1114162,other,"Will ""Avengers: Doomsday"" score at least 85 on the Rotten Tomatoes Tomatometer?",2026-12-21T23:59:00Z,12801,0.4,0.4,0.6,0.6224,0.0024,32.1359,open,,,,v2
+2026-12-14T18:03:00Z,5178445,1114178,other,"Will ""Dune: Part Three"" score at least 80 on the Rotten Tomatoes Tomatometer?",2026-12-21T23:59:00Z,1787,0.39,0.385,0.615,0.6372,0.0023,31.3854,open,,,,v2
