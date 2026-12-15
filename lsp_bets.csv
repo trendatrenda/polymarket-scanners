@@ -319,3 +319,10 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-14T21:03:34Z,7819141,1561074,crypto,Will the price of Solana be above $55 on December 21?,2026-12-21T17:00:00Z,0,,0.58,0.42,0.4625,0.0025,43.2447,open,,,,v2
 2026-12-15T13:03:10Z,7747163,1545422,other,"Will ""Jingle Bell Rock - Bobby Helms"" be the Billboard Hot 100 #2 song for the week of December 26?",2026-12-22T23:59:00Z,2237,0.56,0.58,0.42,0.4425,0.0025,45.2014,open,,,,v2
 2026-12-15T13:03:10Z,7747163,1545422,other,"Will ""Jingle Bell Rock - Bobby Helms"" be the Billboard Hot 100 #2 song for the week of December 26?",2026-12-22T23:59:00Z,2237,0.56,0.58,0.42,0.4425,0.0025,45.2014,open,,,,v3
+2026-12-15T17:03:57Z,7837732,1566734,crypto,"Will the price of Ethereum be above $1,400 on December 22?",2026-12-22T17:00:00Z,0,,0.44,0.56,0.6024,0.0024,33.2005,open,,,,v2
+2026-12-15T17:03:58Z,7837771,1566736,crypto,"Will the price of Ethereum be between $1,300 and $1,400 on December 22?",2026-12-22T17:00:00Z,0,,0.305,0.695,0.7419,0.0019,26.9569,open,,,,v2
+2026-12-15T17:03:58Z,7837776,1566737,crypto,"Will the price of Bitcoin be above $44,000 on December 22?",2026-12-22T17:00:00Z,0,,0.58,0.42,0.4625,0.0025,43.2447,open,,,,v2
+2026-12-15T17:03:58Z,7837824,1566739,crypto,Will the price of Solana be above $55 on December 22?,2026-12-22T17:00:00Z,0,,0.52,0.48,0.5225,0.0025,38.2778,open,,,,v2
+2026-12-15T17:03:58Z,7837863,1566740,crypto,Will the price of XRP be between $0.70 and $0.80 on December 22?,2026-12-22T17:00:00Z,0,,0.545,0.455,0.5025,0.0025,39.801,open,,,,v2
+2026-12-15T17:03:59Z,7837732,1566734,crypto,"Will the price of Ethereum be above $1,400 on December 22?",2026-12-22T17:00:00Z,0,,0.44,0.56,0.6024,0.0024,33.2005,open,,,,v3
+2026-12-15T17:03:59Z,7837771,1566736,crypto,"Will the price of Ethereum be between $1,300 and $1,400 on December 22?",2026-12-22T17:00:00Z,0,,0.305,0.695,0.7419,0.0019,26.9569,open,,,,v3
