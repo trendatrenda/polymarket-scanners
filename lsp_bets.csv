@@ -317,3 +317,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-14T18:03:00Z,5178445,1114178,other,"Will ""Dune: Part Three"" score at least 80 on the Rotten Tomatoes Tomatometer?",2026-12-21T23:59:00Z,1787,0.39,0.385,0.615,0.6372,0.0023,31.3854,open,,,,v2
 2026-12-14T19:03:22Z,7819164,1561076,crypto,Will the price of XRP be above $0.80 on December 21?,2026-12-21T17:00:00Z,0,,0.305,0.695,0.732,0.002,27.3235,open,,,,v2
 2026-12-14T21:03:34Z,7819141,1561074,crypto,Will the price of Solana be above $55 on December 21?,2026-12-21T17:00:00Z,0,,0.58,0.42,0.4625,0.0025,43.2447,open,,,,v2
+2026-12-15T13:03:10Z,7747163,1545422,other,"Will ""Jingle Bell Rock - Bobby Helms"" be the Billboard Hot 100 #2 song for the week of December 26?",2026-12-22T23:59:00Z,2237,0.56,0.58,0.42,0.4425,0.0025,45.2014,open,,,,v2
+2026-12-15T13:03:10Z,7747163,1545422,other,"Will ""Jingle Bell Rock - Bobby Helms"" be the Billboard Hot 100 #2 song for the week of December 26?",2026-12-22T23:59:00Z,2237,0.56,0.58,0.42,0.4425,0.0025,45.2014,open,,,,v3
