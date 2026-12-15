@@ -221,10 +221,10 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-07T16:03:52Z,5673503,1185010,economy,Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?,2026-12-15T00:00:00Z,25208,0.61,0.6,0.4,0.4124,0.0024,48.4944,open,,,,v2
 2026-12-07T17:03:19Z,6684985,1314910,other,Will Vitality Win the PGL Major Singapore 2026?,2026-12-15T04:59:00Z,266002,0.33,0.335,0.665,0.6811,0.0111,29.3662,won,29.3662,9.3662,2026-12-11T14:02:37Z,v2
 2026-12-07T17:03:19Z,7399053,1071679,other,"Next Claude Opus (5.6+) released by December 14, 2026?",2026-12-15T04:59:00Z,20192,0.32,0.315,0.685,0.7105,0.0105,28.1492,open,,,,v2
-2026-12-07T17:03:19Z,7404091,1103837,other,"Next Claude Sonnet (5.6+) released by December 14, 2026?",2026-12-15T04:59:00Z,3023,0.34,0.37,0.63,0.6614,0.0114,30.24,open,,,,v2
+2026-12-07T17:03:19Z,7404091,1103837,other,"Next Claude Sonnet (5.6+) released by December 14, 2026?",2026-12-15T04:59:00Z,3023,0.34,0.37,0.63,0.6614,0.0114,30.24,won,30.24,10.24,2026-12-15T07:03:09Z,v2
 2026-12-07T17:03:20Z,7568520,1503682,other,Will commitments to the TownSquare public sale on Legion exceed $4M?,2026-12-15T04:59:00Z,439,0.6,0.545,0.455,0.4725,0.0025,42.3288,won,42.3288,22.3288,2026-12-12T05:02:12Z,v2
 2026-12-07T17:03:20Z,6684985,1314910,other,Will Vitality Win the PGL Major Singapore 2026?,2026-12-15T04:59:00Z,266002,0.33,0.335,0.665,0.6811,0.0111,29.3662,won,29.3662,9.3662,2026-12-11T14:02:37Z,v3
-2026-12-07T17:03:20Z,7404091,1103837,other,"Next Claude Sonnet (5.6+) released by December 14, 2026?",2026-12-15T04:59:00Z,3023,0.34,0.37,0.63,0.6614,0.0114,30.24,open,,,,v3
+2026-12-07T17:03:20Z,7404091,1103837,other,"Next Claude Sonnet (5.6+) released by December 14, 2026?",2026-12-15T04:59:00Z,3023,0.34,0.37,0.63,0.6614,0.0114,30.24,won,30.24,10.24,2026-12-15T07:03:10Z,v3
 2026-12-07T19:03:17Z,7660124,1523640,crypto,"Will the price of Ethereum be above $1,500 on December 14?",2026-12-14T17:00:00Z,0,,0.39,0.61,0.6423,0.0023,31.1379,won,31.1379,11.1379,2026-12-14T18:02:48Z,v2
 2026-12-07T19:03:17Z,7660144,1523642,crypto,"Will the price of Bitcoin be above $46,000 on December 14?",2026-12-14T17:00:00Z,0,,0.6,0.4,0.4325,0.0025,46.248,lost,0.0,-20.0,2026-12-14T18:02:48Z,v2
 2026-12-07T19:03:19Z,7660189,1523646,crypto,Will the price of XRP be above $0.60 on December 14?,2026-12-14T17:00:00Z,0,,0.503,0.497,0.0666,0.0006,300.2262,lost,0.0,-20.0,2026-12-14T18:02:48Z,v2
