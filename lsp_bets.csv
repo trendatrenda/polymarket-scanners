@@ -234,7 +234,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-08T00:03:23Z,7515054,1491719,other,Will Team Yandex win DreamLeague Season 30?,2026-12-15T04:59:00Z,11,0.5,0.405,0.595,0.6318,0.0118,31.6566,won,31.6566,11.6566,2026-12-14T00:51:03Z,v2
 2026-12-08T04:04:11Z,7660161,1523643,crypto,Will the price of Solana be between $50 and $60 on December 14?,2026-12-14T17:00:00Z,0,,0.46,0.54,0.5824,0.0024,34.3385,lost,0.0,-20.0,2026-12-14T18:02:49Z,v2
 2026-12-08T04:04:11Z,7660170,1523644,crypto,Will the price of Solana be above $60 on December 14?,2026-12-14T17:00:00Z,0,,0.45,0.55,0.5824,0.0024,34.3385,won,34.3385,14.3385,2026-12-14T18:02:49Z,v2
-2026-12-08T05:02:54Z,6977284,1367910,other,Will Koumba Diallo come in third-place on The Voice season 30?,2026-12-15T04:59:00Z,2218,0.18,0.435,0.565,0.5954,0.0024,33.5901,open,,,,v2
+2026-12-08T05:02:54Z,6977284,1367910,other,Will Koumba Diallo come in third-place on The Voice season 30?,2026-12-15T04:59:00Z,2218,0.18,0.435,0.565,0.5954,0.0024,33.5901,won,33.5901,13.5901,2026-12-15T06:02:35Z,v2
 2026-12-08T12:02:49Z,7001733,1375540,economy,Will South Korea's SA Unemployment Rate increase between October and November 2026?,2026-12-16T00:00:00Z,9777,0.46,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v2
 2026-12-08T12:02:49Z,7001733,1375540,economy,Will South Korea's SA Unemployment Rate increase between October and November 2026?,2026-12-16T00:00:00Z,9777,0.46,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v3
 2026-12-08T15:03:06Z,7550191,1498304,other,Will MrBeast Gaming's next video get between 62 and 68 million views on week 1?,2026-12-15T04:59:00Z,261,0.201,0.5155,0.4845,0.5245,0.0025,38.1319,won,38.1319,18.1319,2026-12-12T20:03:29Z,v2
