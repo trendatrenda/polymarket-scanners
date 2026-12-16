@@ -251,12 +251,12 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-08T19:03:07Z,7681663,1529430,crypto,Will the price of XRP be above $0.80 on December 15?,2026-12-15T17:00:00Z,0,,0.48,0.52,0.5525,0.0025,36.2007,won,36.2007,16.2007,2026-12-15T18:02:43Z,v2
 2026-12-08T22:03:11Z,7643237,1519089,other,"Will ""Last Christmas - Wham!"" be the Billboard Hot 100 #2 song for the week of December 19?",2026-12-15T23:59:00Z,541,0.64,0.505,0.495,0.5425,0.0025,36.8674,lost,0.0,-20.0,2026-12-14T21:03:13Z,v2
 2026-12-09T07:03:20Z,7657899,1523140,politics,Will Trump insult a G20 world leader during the G20?,2026-12-16T04:59:00Z,1460,0.3,0.32,0.68,0.7051,0.0021,28.3664,open,,,,v2
-2026-12-09T18:02:35Z,7705655,1534916,crypto,"Will the price of Ethereum be above $1,500 on December 16?",2026-12-16T17:00:00Z,0,,0.49,0.51,0.5425,0.0025,36.8674,open,,,,v2
-2026-12-09T18:02:35Z,7705690,1534920,crypto,"Will the price of Bitcoin be above $50,000 on December 16?",2026-12-16T17:00:00Z,0,,0.565,0.435,0.4625,0.0025,43.2447,open,,,,v2
-2026-12-09T18:02:35Z,7705720,1534921,crypto,Will the price of Solana be between $50 and $60 on December 16?,2026-12-16T17:00:00Z,0,,0.375,0.625,0.6622,0.0022,30.2003,open,,,,v2
-2026-12-09T18:02:36Z,7705734,1534922,crypto,Will the price of Solana be above $60 on December 16?,2026-12-16T17:00:00Z,0,,0.6,0.4,0.4224,0.0024,47.3444,open,,,,v2
-2026-12-09T18:02:36Z,7705752,1534923,crypto,Will the price of XRP be between $0.70 and $0.80 on December 16?,2026-12-16T17:00:00Z,0,,0.37,0.63,0.6722,0.0022,29.7526,open,,,,v2
-2026-12-09T18:02:36Z,7705764,1534924,crypto,Will the price of XRP be above $0.80 on December 16?,2026-12-16T17:00:00Z,0,,0.515,0.485,0.5225,0.0025,38.2778,open,,,,v2
+2026-12-09T18:02:35Z,7705655,1534916,crypto,"Will the price of Ethereum be above $1,500 on December 16?",2026-12-16T17:00:00Z,0,,0.49,0.51,0.5425,0.0025,36.8674,won,36.8674,16.8674,2026-12-16T17:57:50Z,v2
+2026-12-09T18:02:35Z,7705690,1534920,crypto,"Will the price of Bitcoin be above $50,000 on December 16?",2026-12-16T17:00:00Z,0,,0.565,0.435,0.4625,0.0025,43.2447,won,43.2447,23.2447,2026-12-16T17:57:51Z,v2
+2026-12-09T18:02:35Z,7705720,1534921,crypto,Will the price of Solana be between $50 and $60 on December 16?,2026-12-16T17:00:00Z,0,,0.375,0.625,0.6622,0.0022,30.2003,lost,0.0,-20.0,2026-12-16T17:57:51Z,v2
+2026-12-09T18:02:36Z,7705734,1534922,crypto,Will the price of Solana be above $60 on December 16?,2026-12-16T17:00:00Z,0,,0.6,0.4,0.4224,0.0024,47.3444,won,47.3444,27.3444,2026-12-16T17:57:51Z,v2
+2026-12-09T18:02:36Z,7705752,1534923,crypto,Will the price of XRP be between $0.70 and $0.80 on December 16?,2026-12-16T17:00:00Z,0,,0.37,0.63,0.6722,0.0022,29.7526,lost,0.0,-20.0,2026-12-16T17:57:51Z,v2
+2026-12-09T18:02:36Z,7705764,1534924,crypto,Will the price of XRP be above $0.80 on December 16?,2026-12-16T17:00:00Z,0,,0.515,0.485,0.5225,0.0025,38.2778,won,38.2778,18.2778,2026-12-16T17:57:52Z,v2
 2026-12-10T12:02:38Z,5785092,1201178,economy,Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the December meeting,2026-12-18T00:00:00Z,14805,0.35,0.3455,0.6545,0.6861,0.0022,29.1481,open,,,,v2
 2026-12-10T12:02:38Z,5785092,1201178,economy,Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the December meeting,2026-12-18T00:00:00Z,14805,0.35,0.3455,0.6545,0.6861,0.0022,29.1481,open,,,,v3
 2026-12-10T17:03:44Z,7659722,1523576,politics,"Will Howard Lutnick say ""Trump"" 10+ times during his Senate hearing?",2026-12-18T04:59:00Z,345,0.45,0.41,0.59,0.6124,0.0024,32.6595,open,,,,v2
@@ -337,3 +337,9 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-16T03:04:34Z,5730959,1194191,other,Will General Mills Q2 organic net sales growth be between -1.5% and 0%?,2026-12-23T14:30:00Z,19468,0.32,0.335,0.665,0.6909,0.0109,28.9486,open,,,,v2
 2026-12-16T12:02:57Z,7751769,1546268,economy,Will Mexico’s November unemployment rate be less than or equal to 2.8%?,2026-12-24T00:00:00Z,4957,0.44,0.43,0.57,0.5824,0.0024,34.3385,open,,,,v2
 2026-12-16T12:02:57Z,7751769,1546268,economy,Will Mexico’s November unemployment rate be less than or equal to 2.8%?,2026-12-24T00:00:00Z,4957,0.44,0.43,0.57,0.5824,0.0024,34.3385,open,,,,v3
+2026-12-16T17:58:13Z,7866366,1572326,crypto,"Will the price of Ethereum be above $1,300 on December 23?",2026-12-23T17:00:00Z,0,,0.525,0.475,0.5001,0.0025,39.995,open,,,,v2
+2026-12-16T17:58:14Z,7866386,1572328,crypto,"Will the price of Ethereum be between $1,300 and $1,400 on December 23?",2026-12-23T17:00:00Z,0,,0.3,0.7,0.7419,0.0019,26.9569,open,,,,v2
+2026-12-16T17:58:14Z,7866404,1572330,crypto,Will the price of Solana be between $40 and $50 on December 23?,2026-12-23T17:00:00Z,39,0.26,0.3,0.7,0.732,0.002,27.3235,open,,,,v2
+2026-12-16T17:58:14Z,7866416,1572331,crypto,Will the price of Solana be above $55 on December 23?,2026-12-23T17:00:00Z,471,,0.37,0.63,0.6622,0.0022,30.2003,open,,,,v2
+2026-12-16T17:58:14Z,7866426,1572332,crypto,Will the price of XRP be between $0.60 and $0.70 on December 23?,2026-12-23T17:00:00Z,0,,0.375,0.625,0.6523,0.0023,30.6619,open,,,,v2
+2026-12-16T17:58:14Z,7866458,1572340,crypto,Will the price of XRP be above $0.70 on December 23?,2026-12-23T17:00:00Z,0,,0.59,0.41,0.4486,0.0025,44.5872,open,,,,v2
