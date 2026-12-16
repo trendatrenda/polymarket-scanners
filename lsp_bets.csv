@@ -334,3 +334,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-16T02:02:53Z,7359669,1460858,other,Will Core PCE YoY be 3.3% in November?,2026-12-23T13:30:00Z,2998,0.51,0.505,0.495,0.5125,0.0025,39.0245,open,,,,v2
 2026-12-16T02:02:54Z,7359708,1460879,other,Will PCE MoM be 0.1% in November?,2026-12-23T13:30:00Z,27,0.46,0.38,0.62,0.6622,0.0022,30.2003,open,,,,v2
 2026-12-16T02:02:54Z,7359595,1460857,other,Will Core PCE MoM be 0.2% in November?,2026-12-23T13:30:00Z,11111,0.6,0.6,0.4,0.4233,0.0024,47.2491,open,,,,v3
+2026-12-16T03:04:34Z,5730959,1194191,other,Will General Mills Q2 organic net sales growth be between -1.5% and 0%?,2026-12-23T14:30:00Z,19468,0.32,0.335,0.665,0.6909,0.0109,28.9486,open,,,,v2
