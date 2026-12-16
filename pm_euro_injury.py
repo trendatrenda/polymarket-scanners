@@ -258,7 +258,7 @@ def report(eb, paper, label="#37b", cost_file=COST, players=()):
     skip = [b for b in done if b["decision"] != "BET"]
     by = {(b["cid"], b["team"]): b for b in paper}
     pnl37 = sum(f(by[(b["cid"], b["team"])]["pnl"]) for b in done if (b["cid"], b["team"]) in by)
-    print(f"\n{label} INJURY CHECK   checked {len(eb)} of #37's bets   settled {len(done)}")
+    print(f"\n{label} INJURY CHECK{' (RETIRED 16 Dec)' if label in RETIRED else ''}   checked {len(eb)} of #37's bets   settled {len(done)}")
     if done:
         skip_pnl = sum(f(by[(b["cid"], b["team"])]["pnl"]) for b in skip if (b["cid"], b["team"]) in by)
         print(f"  same games: #37 ${pnl37:+.2f}   {label} ${sum(f(b['pnl']) for b in took):+.2f}")
@@ -271,6 +271,8 @@ def report(eb, paper, label="#37b", cost_file=COST, players=()):
     print(f"  injury-check cost this month: ${month_cost(cost_file):.2f} (cap ${MONTH_CAP:.0f})")
 
 
+RETIRED = {"#37c"}   # 16 Dec: 2 technical failures + a costly false alarm from a LAST-SEASON injury
+                     # report (Jokubaitis "out", played 20 min; skipped a +$154 win). #37b kept.
 VARIANTS = [  # label, bets file, cost file, sites, searches, prompt
     ("#37b", BETS, COST, SITES, 2, "B"),
     ("#37c", HERE / "ec_bets.csv", HERE / "ec_cost.csv", SITES_C, 3, "C"),
@@ -282,6 +284,8 @@ def run_variant(label, bets_file, cost_file, sites, uses, kind, paper, players, 
     done = {(b["cid"], b["team"]) for b in eb}
     todo = [b for b in paper if (b["cid"], b["team"]) not in done and b["status"] == "open"
             and int(f(b["ko"])) > time.time()]
+    if label in RETIRED:
+        todo = []                          # retired: old checks still settle and report, no new ones
     for b in todo:
         home, away = [s.strip() for s in b["game"].split(" vs. ")] if " vs. " in b["game"] else (b["team"], "")
         opp_poly = away if same_team(b["team"], home) >= same_team(b["team"], away) else home
