@@ -235,8 +235,8 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-08T04:04:11Z,7660161,1523643,crypto,Will the price of Solana be between $50 and $60 on December 14?,2026-12-14T17:00:00Z,0,,0.46,0.54,0.5824,0.0024,34.3385,lost,0.0,-20.0,2026-12-14T18:02:49Z,v2
 2026-12-08T04:04:11Z,7660170,1523644,crypto,Will the price of Solana be above $60 on December 14?,2026-12-14T17:00:00Z,0,,0.45,0.55,0.5824,0.0024,34.3385,won,34.3385,14.3385,2026-12-14T18:02:49Z,v2
 2026-12-08T05:02:54Z,6977284,1367910,other,Will Koumba Diallo come in third-place on The Voice season 30?,2026-12-15T04:59:00Z,2218,0.18,0.435,0.565,0.5954,0.0024,33.5901,won,33.5901,13.5901,2026-12-15T06:02:35Z,v2
-2026-12-08T12:02:49Z,7001733,1375540,economy,Will South Korea's SA Unemployment Rate increase between October and November 2026?,2026-12-16T00:00:00Z,9777,0.46,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v2
-2026-12-08T12:02:49Z,7001733,1375540,economy,Will South Korea's SA Unemployment Rate increase between October and November 2026?,2026-12-16T00:00:00Z,9777,0.46,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v3
+2026-12-08T12:02:49Z,7001733,1375540,economy,Will South Korea's SA Unemployment Rate increase between October and November 2026?,2026-12-16T00:00:00Z,9777,0.46,0.45,0.55,0.5625,0.0025,35.5578,lost,0.0,-20.0,2026-12-16T02:02:41Z,v2
+2026-12-08T12:02:49Z,7001733,1375540,economy,Will South Korea's SA Unemployment Rate increase between October and November 2026?,2026-12-16T00:00:00Z,9777,0.46,0.45,0.55,0.5625,0.0025,35.5578,lost,0.0,-20.0,2026-12-16T02:02:41Z,v3
 2026-12-08T15:03:06Z,7550191,1498304,other,Will MrBeast Gaming's next video get between 62 and 68 million views on week 1?,2026-12-15T04:59:00Z,261,0.201,0.5155,0.4845,0.5245,0.0025,38.1319,won,38.1319,18.1319,2026-12-12T20:03:29Z,v2
 2026-12-08T17:03:42Z,7373971,1373261,world,"Russia x Ukraine prisoner exchange by December 15, 2026?",2026-12-16T04:59:00Z,6367,0.55,0.565,0.435,0.45,0.0,44.4444,lost,0.0,-20.0,2026-12-15T18:02:42Z,v2
 2026-12-08T17:03:42Z,7374009,1373158,world,"Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",2026-12-16T04:59:00Z,25681,0.37,0.42,0.58,0.6,0.0,33.3333,lost,0.0,-20.0,2026-12-15T15:03:15Z,v2
@@ -330,3 +330,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-15T20:03:23Z,7503886,1486517,world,"US x Iran effective ceasefire continues through December 22, 2026?",2026-12-23T04:59:00Z,73006,0.6,0.59,0.41,0.42,0.0,47.619,open,,,,v3
 2026-12-16T01:03:48Z,7735539,1541855,economy,Will Canada's GDP growth rate MoM in October 2026 be between 0.0% and 0.1%?,2026-12-23T12:30:00Z,1738,0.37,0.355,0.645,0.6656,0.0022,30.0459,open,,,,v2
 2026-12-16T01:03:48Z,7735539,1541855,economy,Will Canada's GDP growth rate MoM in October 2026 be between 0.0% and 0.1%?,2026-12-23T12:30:00Z,1738,0.37,0.355,0.645,0.6656,0.0022,30.0459,open,,,,v3
+2026-12-16T02:02:53Z,7359595,1460857,other,Will Core PCE MoM be 0.2% in November?,2026-12-23T13:30:00Z,11111,0.6,0.6,0.4,0.4233,0.0024,47.2491,open,,,,v2
+2026-12-16T02:02:53Z,7359669,1460858,other,Will Core PCE YoY be 3.3% in November?,2026-12-23T13:30:00Z,2998,0.51,0.505,0.495,0.5125,0.0025,39.0245,open,,,,v2
+2026-12-16T02:02:54Z,7359708,1460879,other,Will PCE MoM be 0.1% in November?,2026-12-23T13:30:00Z,27,0.46,0.38,0.62,0.6622,0.0022,30.2003,open,,,,v2
+2026-12-16T02:02:54Z,7359595,1460857,other,Will Core PCE MoM be 0.2% in November?,2026-12-23T13:30:00Z,11111,0.6,0.6,0.4,0.4233,0.0024,47.2491,open,,,,v3
