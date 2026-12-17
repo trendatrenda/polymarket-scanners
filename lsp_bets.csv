@@ -349,3 +349,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-16T23:59:39Z,7872211,1574067,world,"Russia x Ukraine prisoner exchange by December 23, 2026?",2026-12-24T04:59:00Z,0,,0.31,0.69,0.7345,0.0,27.2297,open,,,,v2
 2026-12-16T23:59:39Z,7872197,1574057,world,"Will Russia and Ukraine hold any diplomatic meeting by December 23, 2026?",2026-12-24T04:59:00Z,0,,0.3,0.7,0.7309,0.0,27.3649,open,,,,v3
 2026-12-16T23:59:39Z,7872211,1574067,world,"Russia x Ukraine prisoner exchange by December 23, 2026?",2026-12-24T04:59:00Z,0,,0.31,0.69,0.7345,0.0,27.2297,open,,,,v3
+2026-12-17T12:03:16Z,7735653,1541883,economy,Will Japan’s November 2026 unemployment rate be 2.4%?,2026-12-25T00:00:00Z,1384,0.46,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v2
+2026-12-17T12:03:16Z,7735653,1541883,economy,Will Japan’s November 2026 unemployment rate be 2.4%?,2026-12-25T00:00:00Z,1384,0.46,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v3
