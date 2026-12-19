@@ -1,26 +1,32 @@
-#46 BSL PROBE   2026-12-19 14:04 UTC
+#46 BSL PROBE   2026-12-19 14:07 UTC
 === 1. POLYMARKET ===
 sports list entries: 497   matching Turkey/BSL: 3
    {'id': 25, 'sport': 'tur', 'name': 'Süper Lig', 'image': 'https://polymarket-upload.s3.us-east-2.amazonaws.com/league-icons/tur-ee9065df.png', 'resolution': 'https://tff.org/', 'ordering': 'home', 'tags': '1,100639,100350,102564', 'primaryTagId': 102564, 'series': '10292', 'createdAt': '2025-11-05T19:27:45.399303Z'}
    {'id': 166, 'sport': 'bkbsl', 'name': 'Basketbol Süper Ligi', 'image': 'https://polymarket-upload.s3.us-east-2.amazonaws.com/league-icons/bkbsl.png', 'resolution': 'https://www.tbl.org.tr/', 'ordering': 'home', 'tags': '1,100639,28,104347', 'primaryTagId': 104347, 'series': '11468', 'createdAt': '2026-04-01T07:30:57.246445Z'}
    {'id': 483, 'sport': 'tur2', 'name': 'Turkey 1. Lig', 'image': 'https://polymarket-upload.s3.us-east-2.amazonaws.com/league-icons/tur2.png', 'resolution': 'https://www.tff.org/', 'ordering': 'home', 'tags': '1,100639,100350,105736', 'primaryTagId': 105736, 'series': '12362', 'createdAt': '2026-07-22T15:32:40.21224Z'}
-events in those series: 2524   game events ('A vs. B'): 2524
-games per month: 2025-09: 40, 2025-10: 45, 2025-11: 29, 2025-12: 27, 2026-01: 66, 2026-02: 59, 2026-03: 106, 2026-04: 78, 2026-05: 72, 2026-06: 13, 2026-08: 540, 2026-09: 397, 2026-10: 517, 2026-11: 296, 2026-12: 239
-money traded on the main game market: median $155   top quarter $3,171   games with $5k+: 511 of 2524
-   old prices for 'Eyüpspor vs. Galatasaray SK': 0 hourly points in the 6 h before tip-off
-   old prices for 'Fatih Karagümrük SK vs. Kasımpaşa SK': 0 hourly points in the 6 h before tip-off
-   old prices for 'Samsunspor vs. Antalyaspor': 0 hourly points in the 6 h before tip-off
+using ONLY the basketball series: ['11468']   (run 1 also counted Turkish football by mistake)
+events in those series: 166   game events ('A vs. B'): 166
+games per month: 2026-04: 40, 2026-05: 17, 2026-06: 13, 2026-09: 16, 2026-10: 32, 2026-11: 24, 2026-12: 24
+money traded on the main game market: median $5,299   top quarter $11,384   games with $5k+: 85 of 166
+   old prices for 'Petkim Spor vs. Anadolu Efes' (2026-04-01): 0 hourly points in the 6 h before tip-off
+   old prices for 'Tofas vs. Trabzonspor' (2026-04-01): 0 hourly points in the 6 h before tip-off
+   old prices for 'Bursaspor vs. Turk Telekom' (2026-09-27): 0 hourly points in the 6 h before tip-off
+   old prices for 'Esenler Erokspor vs. Petkim Spor' (2026-09-27): 0 hourly points in the 6 h before tip-off
+   old prices for 'Besiktas vs. Denizli Basket' (2026-12-10): 0 hourly points in the 6 h before tip-off
+   old prices for 'Trabzonspor vs. Galatasaray' (2026-12-15): 0 hourly points in the 6 h before tip-off
 
 === 2. RESULTS WEBSITES ===
+basketball-reference score cells found: 524   sample: ['76', '90', '86', '93', '72', '77', '78', '80']
+   first table id: regular-season-games   'data-stat' names seen: ['box_score_text', 'date_game', 'home_pts', 'home_team_name', 'notes', 'overtimes', 'visitor_pts', 'visitor_team_name']
  200   260,587 chars  score-like    0  team names   25  https://beinsports.com.tr/lig/basketbol-super-ligi/fikstur
  200   114,963 chars  score-like   16  team names    8  https://beinsports.com.tr/lig/basketbol-super-ligi/fikstur/2025-2026
  200   580,628 chars  score-like    0  team names  169  https://beinsports.com.tr/lig/basketbol-super-ligi/puan-durumu
  200   114,963 chars  score-like   16  team names    8  https://beinsports.com.tr/lig/basketbol-super-ligi/ozet/2025-2026/12
  200   341,731 chars  score-like    0  team names  227  https://www.basketball-reference.com/international/turkey-super-league/2026-schedule.html
  200   345,227 chars  score-like    0  team names  232  https://www.basketball-reference.com/international/turkey-super-league/2025-schedule.html
- 200   140,636 chars  score-like   90  team names   62  https://www.eurobasket.com/Turkey/basketball-League-BSL-Games.aspx
+ 200   140,640 chars  score-like   90  team names   62  https://www.eurobasket.com/Turkey/basketball-League-BSL-Games.aspx
  403         0 chars  score-like    0  team names    0  https://www.tbf.org.tr/ligler/bsl-2025-2026/fikstur
  403         0 chars  score-like    0  team names    0  https://www.tbf.org.tr/ligler/bsl-2026-2027/fikstur
  403         0 chars  score-like    0  team names    0  https://www.proballers.com/basketball/league/86/turkey-bsl/schedule
 
-requests: {'calls': 58, 'failed': 3}
+requests: {'calls': 12, 'failed': 6}
