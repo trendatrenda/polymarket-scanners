@@ -381,3 +381,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-19T02:03:06Z,7913046,1584203,crypto,"Will Coinbase Global, Inc. (COIN) hit (HIGH) $102.50 Week of December 21 2026?",2026-12-25T21:00:00Z,0,,0.43,0.57,0.6159,0.012,32.4717,open,,,,v2
 2026-12-19T03:03:32Z,7912736,1584178,other,Will Alphabet Inc. (GOOGL) hit (HIGH) $290 Week of December 21 2026?,2026-12-25T21:00:00Z,0,,0.55,0.45,0.4945,0.0125,40.4424,open,,,,v2
 2026-12-19T03:03:36Z,7913018,1584201,other,Will SpaceX (SPCX) finish week of December 21 above $155?,2026-12-25T21:00:00Z,0,,0.48,0.52,0.5425,0.0125,36.8694,open,,,,v2
+2026-12-19T04:03:20Z,7912593,1584144,other,Will Apple (AAPL) hit (LOW) $336 Week of December 21 2026?,2026-12-25T21:00:00Z,0,,0.59,0.41,0.455,0.0123,43.953,open,,,,v2
+2026-12-19T04:03:25Z,7912981,1584198,other,Will Micron (MU) finish week of December 21 above $780?,2026-12-25T21:00:00Z,0,,0.515,0.485,0.5325,0.0125,37.5601,open,,,,v2
