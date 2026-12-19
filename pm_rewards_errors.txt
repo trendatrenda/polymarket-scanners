@@ -6989,3 +6989,7 @@
 
 2026-12-19 13:40:04 HTTP 500 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=0&end_date_min=2026-12-16T13%3A11%3A24Z&end_date_max=2026-12-19T13%3A11%3A24Z: {"type":"internal error","error":"internal server error"}
 
+2026-12-19 13:41:28 HTTP 404 for https://clob.polymarket.com/book?token_id=85285465440536912573460709049070048986001030672740458820798519691202268957337: {"error":"No orderbook exists for the requested token id"}
+
+2026-12-19 13:41:28 HTTP 404 for https://clob.polymarket.com/book?token_id=60196446994407284411220151074305776552106529350683670683153063310267159873974: {"error":"No orderbook exists for the requested token id"}
+
