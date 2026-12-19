@@ -377,3 +377,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-19T01:02:53Z,7912863,1584188,other,Will NVIDIA (NVDA) hit (HIGH) $148 Week of December 21 2026?,2026-12-25T21:00:00Z,35,,0.455,0.545,0.5823,0.0123,34.3492,open,,,,v2
 2026-12-19T01:02:57Z,7913062,1584204,other,"Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $77.50 Week of December 21 2026?",2026-12-25T21:00:00Z,0,,0.46,0.54,0.5142,0.0125,38.8937,open,,,,v2
 2026-12-19T01:02:58Z,7913107,1584207,other,Will SK hynix (SKHY) hit (LOW) $126 Week of December 21 2026?,2026-12-25T21:00:00Z,0,,0.535,0.465,0.5125,0.0125,39.0244,open,,,,v2
+2026-12-19T02:02:59Z,7912661,1584151,other,Will Amazon (AMZN) finish week of December 21 above $245?,2026-12-25T21:00:00Z,0,,0.5,0.5,0.4589,0.0124,43.5855,open,,,,v2
+2026-12-19T02:03:06Z,7913046,1584203,crypto,"Will Coinbase Global, Inc. (COIN) hit (HIGH) $102.50 Week of December 21 2026?",2026-12-25T21:00:00Z,0,,0.43,0.57,0.6159,0.012,32.4717,open,,,,v2
