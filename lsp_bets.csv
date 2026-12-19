@@ -384,3 +384,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-19T04:03:20Z,7912593,1584144,other,Will Apple (AAPL) hit (LOW) $336 Week of December 21 2026?,2026-12-25T21:00:00Z,0,,0.59,0.41,0.455,0.0123,43.953,open,,,,v2
 2026-12-19T04:03:25Z,7912981,1584198,other,Will Micron (MU) finish week of December 21 above $780?,2026-12-25T21:00:00Z,0,,0.515,0.485,0.5325,0.0125,37.5601,open,,,,v2
 2026-12-19T05:02:51Z,7912629,1584149,other,Will Microsoft Corporation (MSFT) hit (HIGH) $465 Week of December 21 2026?,2026-12-25T21:00:00Z,35,,0.535,0.465,0.4825,0.0125,41.4546,open,,,,v2
+2026-12-19T06:02:48Z,7912805,1584183,other,Will Tesla (TSLA) finish week of December 21 above $400?,2026-12-25T21:00:00Z,0,,0.375,0.625,0.6701,0.0112,29.848,open,,,,v2
+2026-12-19T06:02:49Z,7912843,1584186,other,Will NVIDIA (NVDA) finish week of December 21 above $145?,2026-12-25T21:00:00Z,0,,0.31,0.69,0.7338,0.01,27.2552,open,,,,v2
