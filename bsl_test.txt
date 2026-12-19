@@ -1,0 +1,30 @@
+#46 BSL BACKTEST   2026-12-19 14:13 UTC
+=== 1. RESULTS (Basketball-Reference) ===
+  season 2020-21: 259 games
+  season 2021-22: 264 games
+  season 2022-23: 260 games
+  season 2023-24: 259 games
+  season 2024-25: 266 games
+  season 2025-26: 262 games
+  season 2026-27: 89 games
+  clubs: 37   names merged (sponsor changes): Anadolu Efes = Anadolu Efes S.K.; Arel Üniversitesi Büyükçekmece = Büyükçekmece Basketbol, ONVO Büyükçekmece; Bahçeşehir Koleji = Bahçeşehir Koleji S.K.; Beşiktaş J.K. = Beşiktaş; Bursaspor Yörsan = Bursaspor; Darüşşafaka Tekfen = Darüşşafaka, Darüşşafaka Lassa; Fenerbahçe Beko = Fenerbahçe S.K., Fenerbahçe Tarfin; Galatasaray = Galatasaray Nef, Galatasaray MCT Technic, Galatasaray S.K.; Pınar Karşıyaka = Karşıyaka; Semt77 Yalovaspor = Yalovaspor Basketbol; Trabzonspor = Trabzonspor B.K.; Türk Telekom = Türk Telekom B.K.; Yukatel Merkezefendi Basket = Yukatel Merkezefendi
+=== 2. POLYMARKET ===
+  Polymarket BSL games (finished, clean result): 159   pre-game price: {'trade': 118, 'no trades': 41}
+=== 3. MATCH + BETS ===
+  matched to a result: 135 of 159   not matched: 24   e.g. ['Cayirova vs. Petkim Spor (0.50)', 'Korfez Basket vs. Cayirova (0.50)', 'Cayirova vs. Esenler Erokspor (0.50)', 'Denizli Basket vs. Cayirova (0.50)']
+  games not bet: {'no edge': 29, 'no pre-game trade': 23, 'few games': 36}
+=== 4. ACCURACY (all games with both a prediction and a pre-game price) ===
+  games: 76   our Brier 0.2396   market Brier 0.2002   (lower = better)  -> the MARKET is better
+=== 5. BETS ===
+  ALL                                bets  47  won  13 (28%)  avg price 0.28  profit +2c $  -19.80  +4c $ -103.41  per bet -2.1%
+  first half (older)                 bets  23  won   5 (22%)  avg price 0.24  profit +2c $  -30.89  +4c $  -73.26  per bet -6.7%
+  second half (newer)                bets  24  won   8 (33%)  avg price 0.33  profit +2c $   11.09  +4c $  -30.15  per bet +2.3%
+  games with Efes / Fenerbahce       bets  22  won   2 (9%)  avg price 0.25  profit +2c $ -222.82  +4c $ -250.64  per bet -50.6%
+  other games                        bets  25  won  11 (44%)  avg price 0.32  profit +2c $  203.02  +4c $  147.24  per bet +40.6%
+  favourites (price >= 0.5)          bets   6  won   3 (50%)  avg price 0.57  profit +2c $  -22.19  +4c $  -25.31  per bet -18.5%
+  underdogs (price < 0.5)            bets  41  won  10 (24%)  avg price 0.24  profit +2c $    2.39  +4c $  -78.10  per bet +0.3%
+  luck test (resampled by game day, 90% range of total profit at +2c): $-430 to $454   (range crosses 0 = could be luck)
+=== 6. VERDICT (locked rules) ===
+  profit +2c > 0: NO   profit +4c > 0: NO   as accurate as market: NO
+  -> FAIL
+  (47 bets; run took 0.8 min)

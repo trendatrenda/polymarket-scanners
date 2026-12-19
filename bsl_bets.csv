@@ -1,0 +1,48 @@
+day,game,team,q,price,fee_rate,won,el,volume
+2026-12-13,Besiktas vs. Denizli Basket,Denizli Basket,0.284,0.16000000000000003,0.05,False,False,7298.42
+2026-12-13,Bursaspor vs. Esenler Erokspor,Bursaspor,0.603,0.46,0.05,True,False,5299.44
+2026-12-12,Galatasaray vs. Anadolu Efes,Galatasaray,0.69,0.51,0.05,False,True,11379.12
+2026-12-12,Karsiyaka vs. Korfez Basket,Karsiyaka,0.739,0.63,0.05,False,False,4162.27
+2026-12-12,Bandirma Bordo vs. Fenerbahce,Bandirma Bordo,0.385,0.16,0.05,False,True,8847.61
+2026-12-07,Bandirma Bordo vs. Besiktas,Bandirma Bordo,0.613,0.26,0.05,False,False,15605.97
+2026-12-06,Anadolu Efes vs. Turk Telekom,Turk Telekom,0.433,0.27,0.05,False,True,5156.07
+2026-12-05,Denizli Basket vs. Bursaspor,Denizli Basket,0.697,0.61,0.05,True,False,2038.52
+2026-12-05,Esenler Erokspor vs. Karsiyaka,Karsiyaka,0.457,0.29000000000000004,0.05,True,False,9820.34
+2026-11-22,Trabzonspor vs. Anadolu Efes,Trabzonspor,0.448,0.3395,0.05,False,True,13140.27
+2026-11-21,Turk Telekom vs. Tofas,Turk Telekom,0.734,0.64,0.05,True,False,9916.32
+2026-11-15,Besiktas vs. Bursaspor,Bursaspor,0.219,0.10999999999999999,0.05,False,False,3348.13
+2026-11-14,Tofas vs. Trabzonspor,Trabzonspor,0.394,0.22999999999999998,0.05,False,False,10868.49
+2026-11-09,Karsiyaka vs. Besiktas,Karsiyaka,0.581,0.24,0.05,True,False,41199.17
+2026-11-07,Bursaspor vs. Fenerbahce,Bursaspor,0.374,0.215,0.05,False,True,43617.03
+2026-11-02,Petkim Spor vs. Anadolu Efes,Petkim Spor,0.5,0.37,0.05,False,True,3141.85
+2026-11-01,Bursaspor vs. Karsiyaka,Bursaspor,0.613,0.52,0.05,False,False,7338.75
+2026-10-25,Karsiyaka vs. Fenerbahce,Karsiyaka,0.658,0.2094,0.05,False,True,14167.47
+2026-10-24,Bahcesehir Koleji vs. Besiktas,Bahcesehir Koleji,0.832,0.51,0.05,True,False,5491.89
+2026-10-18,Fenerbahce vs. Petkim Spor,Petkim Spor,0.232,0.08999999999999997,0.05,True,True,3347.84
+2026-10-18,Besiktas vs. Galatasaray,Galatasaray,0.423,0.27,0.05,False,False,3758.38
+2026-10-17,Bursaspor vs. Bahcesehir Koleji,Bursaspor,0.528,0.2,0.05,False,False,3495.46
+2026-10-11,Turk Telekom vs. Besiktas,Turk Telekom,0.688,0.46,0.05,True,False,6654.11
+2026-10-10,Bahcesehir Koleji vs. Karsiyaka,Karsiyaka,0.236,0.10999999999999999,0.05,False,False,4498.31
+2026-10-05,Besiktas vs. Trabzonspor,Trabzonspor,0.369,0.24,0.05,False,False,19455.74
+2026-10-03,Bursaspor vs. Turk Telekom,Bursaspor,0.701,0.29,0.05,False,False,2102.51
+2026-10-02,Karsiyaka vs. Galatasaray,Karsiyaka,0.65,0.29,0.05,True,False,8786.88
+2026-06-17,Besiktas vs. Fenerbahce,Besiktas,0.373,0.29,0.03,False,True,15922.2
+2026-06-15,Fenerbahce vs. Besiktas,Besiktas,0.371,0.25,0.03,False,True,24523.01
+2026-06-07,Anadolu Efes vs. Fenerbahce,Anadolu Efes,0.588,0.45,0.03,False,True,32025.06
+2026-06-05,Anadolu Efes vs. Fenerbahce,Anadolu Efes,0.548,0.45,0.03,True,True,31559.49
+2026-06-03,Fenerbahce vs. Anadolu Efes,Anadolu Efes,0.388,0.24,0.03,False,True,20150.46
+2026-06-01,Fenerbahce vs. Anadolu Efes,Anadolu Efes,0.377,0.25,0.03,False,True,52705.32
+2026-05-29,Turk Telekom vs. Anadolu Efes,Turk Telekom,0.496,0.36,0.03,False,True,40763.56
+2026-05-27,Fenerbahce vs. Esenler Erokspor,Esenler Erokspor,0.3,0.16000000000000003,0.03,False,True,15059.02
+2026-05-29,Esenler Erokspor vs. Fenerbahce,Esenler Erokspor,0.417,0.17,0.03,False,True,9937.24
+2026-05-26,Bahcesehir Koleji vs. Trabzonspor,Trabzonspor,0.411,0.30000000000000004,0.03,False,False,18578.12
+2026-05-10,Manisa BB vs. Turk Telekom,Manisa BB,0.374,0.28,0.03,True,False,2736.44
+2026-05-10,Karsiyaka vs. Bursaspor,Bursaspor,0.364,0.24,0.03,False,False,10399.12
+2026-05-10,Merkezefendi vs. Esenler Erokspor,Merkezefendi,0.456,0.3,0.03,False,False,4728.18
+2026-05-10,Tofas vs. Petkim Spor,Tofas,0.681,0.22,0.03,True,False,8185.6
+2026-05-08,Anadolu Efes vs. Buyukcekmece,Buyukcekmece,0.15,0.050000000000000044,0.03,False,True,3242.4
+2026-05-02,Mersin BSB vs. Anadolu Efes,Mersin BSB,0.312,0.12,0.03,False,True,6567.93
+2026-04-25,Anadolu Efes vs. Turk Telekom,Turk Telekom,0.467,0.27,0.03,False,True,6002.25
+2026-04-24,Manisa BB vs. Fenerbahce,Manisa BB,0.272,0.17,0.03,False,True,3518.11
+2026-04-18,Mersin BSB vs. Bursaspor,Bursaspor,0.26,0.08999999999999997,0.03,True,False,1530.08
+2026-04-04,Fenerbahce vs. Merkezefendi,Merkezefendi,0.131,0.02959999999999996,0.03,False,True,5770.07

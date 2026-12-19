@@ -1,0 +1,1660 @@
+season,date,home,away,hp,ap
+2021,2020-09-26,Frutti Extra Bursaspor,Beşiktaş Icrypex,89,73
+2021,2020-09-26,Galatasaray,Anadolu Efes,56,80
+2021,2020-09-26,Fenerbahçe Beko,OGM Ormanspor,105,72
+2021,2020-09-27,HDI Sigorta Afyon Belediye,Gaziantep Basketbol,78,70
+2021,2020-09-27,Bahçeşehir Koleji,Tofaş,84,73
+2021,2020-09-27,Arel Üniversitesi Büyükçekmece,Petkim Spor,86,83
+2021,2020-09-27,Pınar Karşıyaka,Lokman Hekim Fethiye Belediyespor,92,55
+2021,2020-10-03,Darüşşafaka Tekfen,Bahçeşehir Koleji,91,95
+2021,2020-10-03,Lokman Hekim Fethiye Belediyespor,Frutti Extra Bursaspor,75,89
+2021,2020-10-03,Gaziantep Basketbol,Pınar Karşıyaka,59,55
+2021,2020-10-03,Tofaş,Arel Üniversitesi Büyükçekmece,94,85
+2021,2020-10-04,Anadolu Efes,Türk Telekom,83,78
+2021,2020-10-04,Beşiktaş Icrypex,Fenerbahçe Beko,74,83
+2021,2020-10-04,OGM Ormanspor,Galatasaray,82,90
+2021,2020-10-04,Petkim Spor,HDI Sigorta Afyon Belediye,78,81
+2021,2020-10-07,Türk Telekom,Darüşşafaka Tekfen,79,69
+2021,2020-10-10,Arel Üniversitesi Büyükçekmece,Darüşşafaka Tekfen,88,85
+2021,2020-10-10,Galatasaray,Beşiktaş Icrypex,97,89
+2021,2020-10-10,Pınar Karşıyaka,Petkim Spor,97,80
+2021,2020-10-10,OGM Ormanspor,Anadolu Efes,76,115
+2021,2020-10-11,HDI Sigorta Afyon Belediye,Tofaş,75,89
+2021,2020-10-11,Bahçeşehir Koleji,Türk Telekom,88,97
+2021,2020-10-11,Frutti Extra Bursaspor,Gaziantep Basketbol,78,90
+2021,2020-10-11,Fenerbahçe Beko,Lokman Hekim Fethiye Belediyespor,113,74
+2021,2020-10-17,Darüşşafaka Tekfen,HDI Sigorta Afyon Belediye,102,77
+2021,2020-10-17,Lokman Hekim Fethiye Belediyespor,Galatasaray,91,82
+2021,2020-10-17,Petkim Spor,Frutti Extra Bursaspor,108,80
+2021,2020-10-17,Tofaş,Pınar Karşıyaka,78,88
+2021,2020-10-18,Anadolu Efes,Bahçeşehir Koleji,89,66
+2021,2020-10-18,Beşiktaş Icrypex,OGM Ormanspor,85,91
+2021,2020-10-18,Gaziantep Basketbol,Fenerbahçe Beko,59,65
+2021,2020-10-18,Türk Telekom,Arel Üniversitesi Büyükçekmece,95,89
+2021,2020-10-24,HDI Sigorta Afyon Belediye,Türk Telekom,84,89
+2021,2020-10-24,Frutti Extra Bursaspor,Tofaş,83,70
+2021,2020-10-24,Arel Üniversitesi Büyükçekmece,Bahçeşehir Koleji,66,92
+2021,2020-10-24,Pınar Karşıyaka,Darüşşafaka Tekfen,89,78
+2021,2020-10-25,Galatasaray,Gaziantep Basketbol,86,90
+2021,2020-10-25,OGM Ormanspor,Lokman Hekim Fethiye Belediyespor,77,66
+2021,2020-10-25,Fenerbahçe Beko,Petkim Spor,93,70
+2021,2020-10-26,Beşiktaş Icrypex,Anadolu Efes,74,81
+2021,2020-10-31,Bahçeşehir Koleji,HDI Sigorta Afyon Belediye,70,76
+2021,2020-10-31,Darüşşafaka Tekfen,Frutti Extra Bursaspor,78,75
+2021,2020-10-31,Petkim Spor,Galatasaray,83,64
+2021,2020-10-31,Tofaş,Fenerbahçe Beko,103,104
+2021,2020-11-01,Anadolu Efes,Arel Üniversitesi Büyükçekmece,98,79
+2021,2020-11-01,Lokman Hekim Fethiye Belediyespor,Beşiktaş Icrypex,87,83
+2021,2020-11-01,Gaziantep Basketbol,OGM Ormanspor,76,87
+2021,2020-11-01,Türk Telekom,Pınar Karşıyaka,81,61
+2021,2020-11-07,Frutti Extra Bursaspor,Türk Telekom,107,108
+2021,2020-11-07,Lokman Hekim Fethiye Belediyespor,Anadolu Efes,84,90
+2021,2020-11-07,OGM Ormanspor,Petkim Spor,90,106
+2021,2020-11-08,HDI Sigorta Afyon Belediye,Arel Üniversitesi Büyükçekmece,79,74
+2021,2020-11-08,Beşiktaş Icrypex,Gaziantep Basketbol,84,81
+2021,2020-11-08,Galatasaray,Tofaş,79,91
+2021,2020-11-08,Fenerbahçe Beko,Darüşşafaka Tekfen,90,79
+2021,2020-11-14,Bahçeşehir Koleji,Frutti Extra Bursaspor,101,71
+2021,2020-11-14,Darüşşafaka Tekfen,Galatasaray,91,82
+2021,2020-11-14,Tofaş,OGM Ormanspor,99,82
+2021,2020-11-14,Türk Telekom,Fenerbahçe Beko,81,82
+2021,2020-11-15,Anadolu Efes,HDI Sigorta Afyon Belediye,86,67
+2021,2020-11-15,Petkim Spor,Beşiktaş Icrypex,82,72
+2021,2020-11-21,Lokman Hekim Fethiye Belediyespor,Petkim Spor,75,74
+2021,2020-11-21,Galatasaray,Türk Telekom,94,89
+2021,2020-11-21,Pınar Karşıyaka,HDI Sigorta Afyon Belediye,96,82
+2021,2020-11-21,OGM Ormanspor,Darüşşafaka Tekfen,64,80
+2021,2020-11-22,Beşiktaş Icrypex,Tofaş,94,85
+2021,2020-11-22,Fenerbahçe Beko,Bahçeşehir Koleji,70,56
+2021,2020-12-01,Anadolu Efes,Pınar Karşıyaka,74,61
+2021,2020-12-01,Arel Üniversitesi Büyükçekmece,Fenerbahçe Beko,93,91
+2021,2020-12-01,Petkim Spor,Gaziantep Basketbol,67,66
+2021,2020-12-02,HDI Sigorta Afyon Belediye,Frutti Extra Bursaspor,76,70
+2021,2020-12-02,Bahçeşehir Koleji,Galatasaray,78,95
+2021,2020-12-02,Darüşşafaka Tekfen,Beşiktaş Icrypex,82,86
+2021,2020-12-02,Tofaş,Lokman Hekim Fethiye Belediyespor,110,81
+2021,2020-12-02,Türk Telekom,OGM Ormanspor,83,64
+2021,2020-12-04,Pınar Karşıyaka,Bahçeşehir Koleji,82,79
+2021,2020-12-05,Beşiktaş Icrypex,Türk Telekom,94,60
+2021,2020-12-05,Lokman Hekim Fethiye Belediyespor,Darüşşafaka Tekfen,54,78
+2021,2020-12-05,Galatasaray,Arel Üniversitesi Büyükçekmece,87,91
+2021,2020-12-05,Gaziantep Basketbol,Tofaş,68,67
+2021,2020-12-06,Frutti Extra Bursaspor,Pınar Karşıyaka,81,94
+2021,2020-12-06,OGM Ormanspor,Bahçeşehir Koleji,80,68
+2021,2020-12-06,Petkim Spor,Anadolu Efes,71,75
+2021,2020-12-06,Fenerbahçe Beko,HDI Sigorta Afyon Belediye,94,74
+2021,2020-12-12,HDI Sigorta Afyon Belediye,Galatasaray,97,80
+2021,2020-12-12,Bahçeşehir Koleji,Beşiktaş Icrypex,76,86
+2021,2020-12-12,Pınar Karşıyaka,Fenerbahçe Beko,83,79
+2021,2020-12-13,Arel Üniversitesi Büyükçekmece,OGM Ormanspor,89,82
+2021,2020-12-13,Darüşşafaka Tekfen,Gaziantep Basketbol,82,75
+2021,2020-12-13,Türk Telekom,Lokman Hekim Fethiye Belediyespor,87,75
+2021,2020-12-16,Arel Üniversitesi Büyükçekmece,Pınar Karşıyaka,77,90
+2021,2020-12-16,Gaziantep Basketbol,Lokman Hekim Fethiye Belediyespor,84,64
+2021,2020-12-19,Galatasaray,Pınar Karşıyaka,74,86
+2021,2020-12-19,Gaziantep Basketbol,Türk Telekom,70,66
+2021,2020-12-19,Tofaş,Anadolu Efes,78,92
+2021,2020-12-20,Beşiktaş Icrypex,Arel Üniversitesi Büyükçekmece,84,77
+2021,2020-12-20,Lokman Hekim Fethiye Belediyespor,Bahçeşehir Koleji,76,105
+2021,2020-12-20,OGM Ormanspor,HDI Sigorta Afyon Belediye,85,101
+2021,2020-12-20,Fenerbahçe Beko,Frutti Extra Bursaspor,90,54
+2021,2020-12-26,Anadolu Efes,Fenerbahçe Beko,85,72
+2021,2020-12-26,Bahçeşehir Koleji,Gaziantep Basketbol,76,83
+2021,2020-12-26,Arel Üniversitesi Büyükçekmece,Lokman Hekim Fethiye Belediyespor,66,59
+2021,2020-12-27,HDI Sigorta Afyon Belediye,Beşiktaş Icrypex,73,96
+2021,2020-12-27,Frutti Extra Bursaspor,Galatasaray,73,92
+2021,2020-12-27,Darüşşafaka Tekfen,Tofaş,72,85
+2021,2020-12-27,Pınar Karşıyaka,OGM Ormanspor,86,57
+2021,2020-12-27,Türk Telekom,Petkim Spor,89,71
+2021,2021-01-02,Beşiktaş Icrypex,Pınar Karşıyaka,72,84
+2021,2021-01-02,Darüşşafaka Tekfen,Anadolu Efes,70,81
+2021,2021-01-02,Galatasaray,Fenerbahçe Beko,73,87
+2021,2021-01-02,Gaziantep Basketbol,Arel Üniversitesi Büyükçekmece,65,66
+2021,2021-01-02,Tofaş,Türk Telekom,78,64
+2021,2021-01-03,Lokman Hekim Fethiye Belediyespor,HDI Sigorta Afyon Belediye,100,89
+2021,2021-01-03,OGM Ormanspor,Frutti Extra Bursaspor,84,80
+2021,2021-01-03,Petkim Spor,Bahçeşehir Koleji,72,77
+2021,2021-01-05,Gaziantep Basketbol,Anadolu Efes,60,68
+2021,2021-01-07,Frutti Extra Bursaspor,Arel Üniversitesi Büyükçekmece,89,81
+2021,2021-01-09,Beşiktaş Icrypex,Frutti Extra Bursaspor,69,84
+2021,2021-01-09,Lokman Hekim Fethiye Belediyespor,Pınar Karşıyaka,78,86
+2021,2021-01-09,OGM Ormanspor,Fenerbahçe Beko,63,72
+2021,2021-01-09,Tofaş,Bahçeşehir Koleji,87,80
+2021,2021-01-10,Anadolu Efes,Galatasaray,90,80
+2021,2021-01-10,Darüşşafaka Tekfen,Türk Telekom,84,72
+2021,2021-01-10,Gaziantep Basketbol,HDI Sigorta Afyon Belediye,84,88
+2021,2021-01-10,Petkim Spor,Arel Üniversitesi Büyükçekmece,98,77
+2021,2021-01-15,Frutti Extra Bursaspor,Lokman Hekim Fethiye Belediyespor,89,84
+2021,2021-01-16,HDI Sigorta Afyon Belediye,Petkim Spor,94,76
+2021,2021-01-16,Arel Üniversitesi Büyükçekmece,Tofaş,75,88
+2021,2021-01-16,Galatasaray,OGM Ormanspor,89,87
+2021,2021-01-17,Bahçeşehir Koleji,Darüşşafaka Tekfen,76,85
+2021,2021-01-17,Pınar Karşıyaka,Gaziantep Basketbol,72,65
+2021,2021-01-17,Türk Telekom,Anadolu Efes,84,86
+2021,2021-01-17,Fenerbahçe Beko,Beşiktaş Icrypex,83,92
+2021,2021-01-19,Anadolu Efes,Frutti Extra Bursaspor,91,58
+2021,2021-01-23,Anadolu Efes,OGM Ormanspor,95,75
+2021,2021-01-23,Beşiktaş Icrypex,Galatasaray,82,64
+2021,2021-01-23,Darüşşafaka Tekfen,Arel Üniversitesi Büyükçekmece,85,82
+2021,2021-01-23,Türk Telekom,Bahçeşehir Koleji,101,88
+2021,2021-01-24,Lokman Hekim Fethiye Belediyespor,Fenerbahçe Beko,86,93
+2021,2021-01-24,Gaziantep Basketbol,Frutti Extra Bursaspor,77,70
+2021,2021-01-24,Petkim Spor,Pınar Karşıyaka,75,85
+2021,2021-01-24,Tofaş,HDI Sigorta Afyon Belediye,83,85
+2021,2021-01-27,Tofaş,Petkim Spor,88,80
+2021,2021-01-30,HDI Sigorta Afyon Belediye,Darüşşafaka Tekfen,80,79
+2021,2021-01-30,Frutti Extra Bursaspor,Petkim Spor,95,89
+2021,2021-01-30,Galatasaray,Lokman Hekim Fethiye Belediyespor,71,68
+2021,2021-01-31,Bahçeşehir Koleji,Anadolu Efes,76,100
+2021,2021-01-31,Arel Üniversitesi Büyükçekmece,Türk Telekom,75,86
+2021,2021-01-31,Pınar Karşıyaka,Tofaş,90,71
+2021,2021-01-31,Fenerbahçe Beko,Gaziantep Basketbol,97,102
+2021,2021-02-01,OGM Ormanspor,Beşiktaş Icrypex,68,92
+2021,2021-02-03,Petkim Spor,Darüşşafaka Tekfen,78,70
+2021,2021-02-06,Bahçeşehir Koleji,Arel Üniversitesi Büyükçekmece,83,74
+2021,2021-02-06,Darüşşafaka Tekfen,Pınar Karşıyaka,86,77
+2021,2021-02-06,Gaziantep Basketbol,Galatasaray,68,61
+2021,2021-02-06,Türk Telekom,HDI Sigorta Afyon Belediye,89,86
+2021,2021-02-07,Anadolu Efes,Beşiktaş Icrypex,84,80
+2021,2021-02-07,Lokman Hekim Fethiye Belediyespor,OGM Ormanspor,98,89
+2021,2021-02-07,Petkim Spor,Fenerbahçe Beko,67,80
+2021,2021-02-07,Tofaş,Frutti Extra Bursaspor,84,77
+2021,2021-02-09,HDI Sigorta Afyon Belediye,Bahçeşehir Koleji,77,89
+2021,2021-02-09,Arel Üniversitesi Büyükçekmece,Anadolu Efes,83,94
+2021,2021-02-09,Pınar Karşıyaka,Türk Telekom,80,69
+2021,2021-02-10,Beşiktaş Icrypex,Lokman Hekim Fethiye Belediyespor,76,65
+2021,2021-02-10,Frutti Extra Bursaspor,Darüşşafaka Tekfen,68,70
+2021,2021-02-10,Galatasaray,Petkim Spor,65,89
+2021,2021-02-10,Fenerbahçe Beko,Tofaş,81,84
+2021,2021-02-11,OGM Ormanspor,Gaziantep Basketbol,81,82
+2021,2021-02-27,Bahçeşehir Koleji,Pınar Karşıyaka,83,96
+2021,2021-02-27,Petkim Spor,OGM Ormanspor,83,76
+2021,2021-02-27,Tofaş,Galatasaray,98,89
+2021,2021-02-27,Türk Telekom,Frutti Extra Bursaspor,83,82
+2021,2021-02-28,Anadolu Efes,Lokman Hekim Fethiye Belediyespor,101,85
+2021,2021-02-28,Arel Üniversitesi Büyükçekmece,HDI Sigorta Afyon Belediye,95,83
+2021,2021-02-28,Darüşşafaka Tekfen,Fenerbahçe Beko,64,66
+2021,2021-02-28,Gaziantep Basketbol,Beşiktaş Icrypex,77,84
+2021,2021-03-06,Beşiktaş Icrypex,Petkim Spor,96,94
+2021,2021-03-06,Galatasaray,Darüşşafaka Tekfen,87,98
+2021,2021-03-06,Pınar Karşıyaka,Arel Üniversitesi Büyükçekmece,117,82
+2021,2021-03-06,OGM Ormanspor,Tofaş,77,76
+2021,2021-03-07,HDI Sigorta Afyon Belediye,Anadolu Efes,103,85
+2021,2021-03-07,Frutti Extra Bursaspor,Bahçeşehir Koleji,67,64
+2021,2021-03-07,Lokman Hekim Fethiye Belediyespor,Gaziantep Basketbol,60,90
+2021,2021-03-07,Fenerbahçe Beko,Türk Telekom,99,77
+2021,2021-03-13,HDI Sigorta Afyon Belediye,Pınar Karşıyaka,69,75
+2021,2021-03-13,Darüşşafaka Tekfen,OGM Ormanspor,90,68
+2021,2021-03-13,Petkim Spor,Lokman Hekim Fethiye Belediyespor,69,79
+2021,2021-03-13,Tofaş,Beşiktaş Icrypex,89,86
+2021,2021-03-14,Anadolu Efes,Gaziantep Basketbol,102,63
+2021,2021-03-14,Bahçeşehir Koleji,Fenerbahçe Beko,61,78
+2021,2021-03-14,Arel Üniversitesi Büyükçekmece,Frutti Extra Bursaspor,68,73
+2021,2021-03-14,Türk Telekom,Galatasaray,81,77
+2021,2021-03-20,Beşiktaş Icrypex,Darüşşafaka Tekfen,98,93
+2021,2021-03-20,Lokman Hekim Fethiye Belediyespor,Tofaş,76,101
+2021,2021-03-20,Galatasaray,Bahçeşehir Koleji,101,90
+2021,2021-03-20,OGM Ormanspor,Türk Telekom,90,97
+2021,2021-03-21,Frutti Extra Bursaspor,HDI Sigorta Afyon Belediye,81,75
+2021,2021-03-21,Gaziantep Basketbol,Petkim Spor,76,64
+2021,2021-03-21,Pınar Karşıyaka,Anadolu Efes,89,98
+2021,2021-03-21,Fenerbahçe Beko,Arel Üniversitesi Büyükçekmece,81,70
+2021,2021-03-27,Anadolu Efes,Petkim Spor,87,80
+2021,2021-03-27,Bahçeşehir Koleji,OGM Ormanspor,92,65
+2021,2021-03-27,Pınar Karşıyaka,Frutti Extra Bursaspor,84,85
+2021,2021-03-27,Tofaş,Gaziantep Basketbol,84,72
+2021,2021-03-28,HDI Sigorta Afyon Belediye,Fenerbahçe Beko,87,97
+2021,2021-03-28,Arel Üniversitesi Büyükçekmece,Galatasaray,105,101
+2021,2021-03-28,Darüşşafaka Tekfen,Lokman Hekim Fethiye Belediyespor,96,81
+2021,2021-03-28,Türk Telekom,Beşiktaş Icrypex,85,94
+2021,2021-04-03,Lokman Hekim Fethiye Belediyespor,Türk Telekom,82,81
+2021,2021-04-03,Gaziantep Basketbol,Darüşşafaka Tekfen,76,82
+2021,2021-04-03,OGM Ormanspor,Arel Üniversitesi Büyükçekmece,74,85
+2021,2021-04-04,Frutti Extra Bursaspor,Anadolu Efes,76,95
+2021,2021-04-04,Galatasaray,HDI Sigorta Afyon Belediye,110,70
+2021,2021-04-04,Fenerbahçe Beko,Pınar Karşıyaka,117,59
+2021,2021-04-10,Bahçeşehir Koleji,Lokman Hekim Fethiye Belediyespor,99,71
+2021,2021-04-10,Pınar Karşıyaka,Galatasaray,92,94
+2021,2021-04-11,Frutti Extra Bursaspor,Fenerbahçe Beko,82,77
+2021,2021-04-11,Türk Telekom,Gaziantep Basketbol,84,66
+2021,2021-04-12,Anadolu Efes,Tofaş,87,85
+2021,2021-04-15,Beşiktaş Icrypex,Bahçeşehir Koleji,83,77
+2021,2021-04-15,Petkim Spor,Tofaş,62,83
+2021,2021-04-17,Lokman Hekim Fethiye Belediyespor,Arel Üniversitesi Büyükçekmece,83,70
+2021,2021-04-17,Galatasaray,Frutti Extra Bursaspor,106,93
+2021,2021-04-18,Petkim Spor,Türk Telekom,65,71
+2021,2021-04-18,Tofaş,Darüşşafaka Tekfen,101,89
+2021,2021-04-21,Arel Üniversitesi Büyükçekmece,Beşiktaş Icrypex,89,104
+2021,2021-04-21,Darüşşafaka Tekfen,Petkim Spor,99,78
+2021,2021-04-24,Frutti Extra Bursaspor,OGM Ormanspor,104,89
+2021,2021-04-24,Arel Üniversitesi Büyükçekmece,Gaziantep Basketbol,71,90
+2021,2021-04-25,Türk Telekom,Tofaş,87,95
+2021,2021-04-27,HDI Sigorta Afyon Belediye,OGM Ormanspor,91,114
+2021,2021-04-30,Beşiktaş Icrypex,HDI Sigorta Afyon Belediye,104,75
+2021,2021-04-30,OGM Ormanspor,Pınar Karşıyaka,61,101
+2021,2021-05-04,Fenerbahçe Beko,Galatasaray,104,79
+2021,2021-05-07,Gaziantep Basketbol,Bahçeşehir Koleji,88,77
+2021,2021-05-07,Fenerbahçe Beko,Anadolu Efes,84,88
+2021,2021-05-09,Anadolu Efes,Darüşşafaka Tekfen,84,74
+2021,2021-05-10,HDI Sigorta Afyon Belediye,Lokman Hekim Fethiye Belediyespor,83,93
+2021,2021-05-10,Bahçeşehir Koleji,Petkim Spor,85,91
+2021,2021-05-11,Pınar Karşıyaka,Beşiktaş Icrypex,80,81
+2021,2021-05-13,Pınar Karşıyaka,Türk Telekom,82,79
+2021,2021-05-13,Fenerbahçe Beko,Darüşşafaka Tekfen,103,91
+2021,2021-05-14,Anadolu Efes,Gaziantep Basketbol,96,73
+2021,2021-05-14,Tofaş,Beşiktaş Icrypex,90,92
+2021,2021-05-15,Darüşşafaka Tekfen,Fenerbahçe Beko,79,98
+2021,2021-05-15,Türk Telekom,Pınar Karşıyaka,76,70
+2021,2021-05-16,Beşiktaş Icrypex,Tofaş,82,79
+2021,2021-05-16,Gaziantep Basketbol,Anadolu Efes,67,83
+2021,2021-05-17,Pınar Karşıyaka,Türk Telekom,96,71
+2021,2021-05-19,Anadolu Efes,Beşiktaş Icrypex,96,77
+2021,2021-05-20,Fenerbahçe Beko,Pınar Karşıyaka,83,79
+2021,2021-05-21,Anadolu Efes,Beşiktaş Icrypex,104,86
+2021,2021-05-22,Fenerbahçe Beko,Pınar Karşıyaka,71,80
+2021,2021-05-23,Beşiktaş Icrypex,Anadolu Efes,66,96
+2021,2021-05-24,Pınar Karşıyaka,Fenerbahçe Beko,62,67
+2021,2021-05-26,Pınar Karşıyaka,Fenerbahçe Beko,76,78
+2021,2021-06-03,Anadolu Efes,Fenerbahçe Beko,111,71
+2021,2021-06-05,Anadolu Efes,Fenerbahçe Beko,95,73
+2021,2021-06-07,Fenerbahçe Beko,Anadolu Efes,66,93
+2022,2021-09-25,Anadolu Efes,Yukatel Merkezefendi Basket,94,93
+2022,2021-09-25,Frutti Extra Bursaspor,Semt77 Yalovaspor,86,85
+2022,2021-09-25,Gaziantep Basketbol,HDI Sigorta Afyon Belediye,85,86
+2022,2021-09-25,Türk Telekom,Tofaş,72,74
+2022,2021-09-26,Bahçeşehir Koleji,Beşiktaş Icrypex,86,77
+2022,2021-09-26,Arel Üniversitesi Büyükçekmece,Galatasaray,87,95
+2022,2021-09-26,Darüşşafaka Tekfen,Fenerbahçe Beko,65,75
+2022,2021-09-26,Petkim Spor,Pınar Karşıyaka,59,92
+2022,2021-10-02,Beşiktaş Icrypex,Anadolu Efes,55,101
+2022,2021-10-02,Galatasaray,Darüşşafaka Tekfen,101,107
+2022,2021-10-02,Pınar Karşıyaka,Bahçeşehir Koleji,90,81
+2022,2021-10-02,Tofaş,Arel Üniversitesi Büyükçekmece,98,87
+2022,2021-10-03,HDI Sigorta Afyon Belediye,Türk Telekom,61,80
+2022,2021-10-03,Yukatel Merkezefendi Basket,Frutti Extra Bursaspor,74,71
+2022,2021-10-03,Fenerbahçe Beko,Petkim Spor,71,63
+2022,2021-10-03,Semt77 Yalovaspor,Gaziantep Basketbol,89,93
+2022,2021-10-09,Bahçeşehir Koleji,Fenerbahçe Beko,78,79
+2022,2021-10-09,Frutti Extra Bursaspor,Beşiktaş Icrypex,73,76
+2022,2021-10-09,Darüşşafaka Tekfen,Tofaş,94,78
+2022,2021-10-09,Petkim Spor,Galatasaray,81,95
+2022,2021-10-10,Anadolu Efes,Pınar Karşıyaka,78,77
+2022,2021-10-10,Arel Üniversitesi Büyükçekmece,Türk Telekom,81,71
+2022,2021-10-10,Gaziantep Basketbol,Yukatel Merkezefendi Basket,82,49
+2022,2021-10-10,Semt77 Yalovaspor,HDI Sigorta Afyon Belediye,63,51
+2022,2021-10-16,Beşiktaş Icrypex,Gaziantep Basketbol,68,70
+2022,2021-10-16,Galatasaray,Bahçeşehir Koleji,78,85
+2022,2021-10-16,Pınar Karşıyaka,Frutti Extra Bursaspor,76,62
+2022,2021-10-16,Türk Telekom,Darüşşafaka Tekfen,59,46
+2022,2021-10-17,HDI Sigorta Afyon Belediye,Arel Üniversitesi Büyükçekmece,76,66
+2022,2021-10-17,Yukatel Merkezefendi Basket,Semt77 Yalovaspor,73,87
+2022,2021-10-17,Tofaş,Petkim Spor,97,83
+2022,2021-10-18,Fenerbahçe Beko,Anadolu Efes,90,68
+2022,2021-10-23,Anadolu Efes,Galatasaray,85,92
+2022,2021-10-23,Bahçeşehir Koleji,Tofaş,73,84
+2022,2021-10-23,Frutti Extra Bursaspor,Fenerbahçe Beko,84,73
+2022,2021-10-23,Gaziantep Basketbol,Pınar Karşıyaka,67,76
+2022,2021-10-24,Yukatel Merkezefendi Basket,HDI Sigorta Afyon Belediye,87,79
+2022,2021-10-24,Petkim Spor,Türk Telekom,71,59
+2022,2021-10-24,Semt77 Yalovaspor,Beşiktaş Icrypex,68,74
+2022,2021-10-30,Beşiktaş Icrypex,Yukatel Merkezefendi Basket,74,62
+2022,2021-10-30,Arel Üniversitesi Büyükçekmece,Petkim Spor,81,66
+2022,2021-10-30,Galatasaray,Frutti Extra Bursaspor,99,84
+2022,2021-10-30,Türk Telekom,Bahçeşehir Koleji,74,75
+2022,2021-10-31,Pınar Karşıyaka,Semt77 Yalovaspor,79,73
+2022,2021-10-31,Tofaş,Anadolu Efes,94,107
+2022,2021-10-31,Fenerbahçe Beko,Gaziantep Basketbol,102,80
+2022,2021-11-06,Beşiktaş Icrypex,HDI Sigorta Afyon Belediye,68,48
+2022,2021-11-06,Frutti Extra Bursaspor,Tofaş,87,75
+2022,2021-11-06,Yukatel Merkezefendi Basket,Pınar Karşıyaka,73,81
+2022,2021-11-06,Gaziantep Basketbol,Galatasaray,74,66
+2022,2021-11-07,Anadolu Efes,Türk Telekom,79,66
+2022,2021-11-07,Bahçeşehir Koleji,Arel Üniversitesi Büyükçekmece,87,91
+2022,2021-11-07,Petkim Spor,Darüşşafaka Tekfen,57,76
+2022,2021-11-07,Semt77 Yalovaspor,Fenerbahçe Beko,60,86
+2022,2021-11-10,Darüşşafaka Tekfen,Arel Üniversitesi Büyükçekmece,86,69
+2022,2021-11-13,HDI Sigorta Afyon Belediye,Petkim Spor,91,70
+2022,2021-11-13,Arel Üniversitesi Büyükçekmece,Anadolu Efes,71,96
+2022,2021-11-13,Darüşşafaka Tekfen,Bahçeşehir Koleji,68,66
+2022,2021-11-13,Türk Telekom,Frutti Extra Bursaspor,83,82
+2022,2021-11-14,Galatasaray,Semt77 Yalovaspor,100,73
+2022,2021-11-14,Pınar Karşıyaka,Beşiktaş Icrypex,67,79
+2022,2021-11-14,Tofaş,Gaziantep Basketbol,70,89
+2022,2021-11-14,Fenerbahçe Beko,Yukatel Merkezefendi Basket,85,77
+2022,2021-11-20,Frutti Extra Bursaspor,Arel Üniversitesi Büyükçekmece,85,83
+2022,2021-11-20,Yukatel Merkezefendi Basket,Galatasaray,73,89
+2022,2021-11-20,Gaziantep Basketbol,Türk Telekom,83,72
+2022,2021-11-20,Semt77 Yalovaspor,Tofaş,77,79
+2022,2021-11-21,Anadolu Efes,Darüşşafaka Tekfen,84,76
+2022,2021-11-21,Bahçeşehir Koleji,Petkim Spor,94,69
+2022,2021-11-21,Beşiktaş Icrypex,Fenerbahçe Beko,74,82
+2022,2021-11-21,Pınar Karşıyaka,HDI Sigorta Afyon Belediye,90,76
+2022,2021-11-30,Darüşşafaka Tekfen,Frutti Extra Bursaspor,79,75
+2022,2021-11-30,Galatasaray,Beşiktaş Icrypex,90,73
+2022,2021-11-30,Petkim Spor,Anadolu Efes,82,92
+2022,2021-11-30,Fenerbahçe Beko,Pınar Karşıyaka,91,69
+2022,2021-12-01,HDI Sigorta Afyon Belediye,Bahçeşehir Koleji,82,102
+2022,2021-12-01,Arel Üniversitesi Büyükçekmece,Gaziantep Basketbol,89,93
+2022,2021-12-01,Tofaş,Yukatel Merkezefendi Basket,97,77
+2022,2021-12-01,Türk Telekom,Semt77 Yalovaspor,68,80
+2022,2021-12-03,Pınar Karşıyaka,Galatasaray,73,67
+2022,2021-12-04,Beşiktaş Icrypex,Tofaş,82,83
+2022,2021-12-04,Frutti Extra Bursaspor,Petkim Spor,81,75
+2022,2021-12-04,Gaziantep Basketbol,Darüşşafaka Tekfen,69,71
+2022,2021-12-04,Türk Telekom,Yukatel Merkezefendi Basket,94,72
+2022,2021-12-05,Anadolu Efes,Bahçeşehir Koleji,95,88
+2022,2021-12-05,Fenerbahçe Beko,HDI Sigorta Afyon Belediye,100,51
+2022,2021-12-05,Semt77 Yalovaspor,Arel Üniversitesi Büyükçekmece,80,68
+2022,2021-12-11,HDI Sigorta Afyon Belediye,Anadolu Efes,83,140
+2022,2021-12-11,Darüşşafaka Tekfen,Semt77 Yalovaspor,74,62
+2022,2021-12-11,Galatasaray,Fenerbahçe Beko,76,86
+2022,2021-12-11,Türk Telekom,Beşiktaş Icrypex,54,64
+2022,2021-12-12,Bahçeşehir Koleji,Frutti Extra Bursaspor,101,80
+2022,2021-12-12,Arel Üniversitesi Büyükçekmece,Yukatel Merkezefendi Basket,85,90
+2022,2021-12-12,Petkim Spor,Gaziantep Basketbol,80,84
+2022,2021-12-12,Tofaş,Pınar Karşıyaka,69,71
+2022,2021-12-18,Beşiktaş Icrypex,Arel Üniversitesi Büyükçekmece,86,67
+2022,2021-12-18,Yukatel Merkezefendi Basket,Darüşşafaka Tekfen,74,69
+2022,2021-12-18,Galatasaray,HDI Sigorta Afyon Belediye,124,82
+2022,2021-12-18,Pınar Karşıyaka,Türk Telekom,71,76
+2022,2021-12-19,Frutti Extra Bursaspor,Anadolu Efes,79,83
+2022,2021-12-19,Gaziantep Basketbol,Bahçeşehir Koleji,69,76
+2022,2021-12-19,Fenerbahçe Beko,Tofaş,82,72
+2022,2021-12-19,Semt77 Yalovaspor,Petkim Spor,65,92
+2022,2021-12-25,HDI Sigorta Afyon Belediye,Frutti Extra Bursaspor,55,108
+2022,2021-12-25,Anadolu Efes,Gaziantep Basketbol,83,93
+2022,2021-12-25,Darüşşafaka Tekfen,Beşiktaş Icrypex,76,73
+2022,2021-12-25,Türk Telekom,Fenerbahçe Beko,63,72
+2022,2021-12-26,Bahçeşehir Koleji,Semt77 Yalovaspor,102,79
+2022,2021-12-26,Petkim Spor,Yukatel Merkezefendi Basket,70,89
+2022,2021-12-26,Tofaş,Galatasaray,77,88
+2022,2021-12-29,HDI Sigorta Afyon Belediye,Darüşşafaka Tekfen,64,115
+2022,2022-01-01,Pınar Karşıyaka,Darüşşafaka Tekfen,79,82
+2022,2022-01-02,Galatasaray,Türk Telekom,88,71
+2022,2022-01-02,Gaziantep Basketbol,Frutti Extra Bursaspor,67,75
+2022,2022-01-02,Tofaş,HDI Sigorta Afyon Belediye,145,55
+2022,2022-01-05,Arel Üniversitesi Büyükçekmece,Pınar Karşıyaka,78,92
+2022,2022-01-08,HDI Sigorta Afyon Belediye,Gaziantep Basketbol,63,100
+2022,2022-01-08,Pınar Karşıyaka,Petkim Spor,91,79
+2022,2022-01-08,Tofaş,Türk Telekom,95,93
+2022,2022-01-08,Fenerbahçe Beko,Darüşşafaka Tekfen,61,79
+2022,2022-01-09,Beşiktaş Icrypex,Bahçeşehir Koleji,82,69
+2022,2022-01-09,Galatasaray,Arel Üniversitesi Büyükçekmece,98,78
+2022,2022-01-15,Bahçeşehir Koleji,Pınar Karşıyaka,104,99
+2022,2022-01-15,Frutti Extra Bursaspor,Yukatel Merkezefendi Basket,90,67
+2022,2022-01-15,Arel Üniversitesi Büyükçekmece,Tofaş,87,89
+2022,2022-01-15,Darüşşafaka Tekfen,Galatasaray,83,82
+2022,2022-01-16,Anadolu Efes,Beşiktaş Icrypex,87,72
+2022,2022-01-16,Gaziantep Basketbol,Semt77 Yalovaspor,81,54
+2022,2022-01-16,Petkim Spor,Fenerbahçe Beko,95,90
+2022,2022-01-16,Türk Telekom,HDI Sigorta Afyon Belediye,135,85
+2022,2022-01-18,Fenerbahçe Beko,Arel Üniversitesi Büyükçekmece,90,65
+2022,2022-01-18,Semt77 Yalovaspor,Anadolu Efes,69,88
+2022,2022-01-19,Yukatel Merkezefendi Basket,Bahçeşehir Koleji,89,113
+2022,2022-01-22,HDI Sigorta Afyon Belediye,Semt77 Yalovaspor,73,106
+2022,2022-01-22,Yukatel Merkezefendi Basket,Gaziantep Basketbol,64,80
+2022,2022-01-22,Galatasaray,Petkim Spor,96,73
+2022,2022-01-23,Pınar Karşıyaka,Anadolu Efes,78,73
+2022,2022-01-23,Tofaş,Darüşşafaka Tekfen,81,65
+2022,2022-01-23,Türk Telekom,Arel Üniversitesi Büyükçekmece,86,62
+2022,2022-01-23,Fenerbahçe Beko,Bahçeşehir Koleji,84,73
+2022,2022-01-29,Bahçeşehir Koleji,Galatasaray,94,88
+2022,2022-01-29,Darüşşafaka Tekfen,Türk Telekom,66,75
+2022,2022-01-29,Petkim Spor,Tofaş,83,91
+2022,2022-01-30,Anadolu Efes,Fenerbahçe Beko,91,71
+2022,2022-01-30,Arel Üniversitesi Büyükçekmece,HDI Sigorta Afyon Belediye,88,76
+2022,2022-01-30,Gaziantep Basketbol,Beşiktaş Icrypex,82,77
+2022,2022-01-30,Semt77 Yalovaspor,Yukatel Merkezefendi Basket,82,76
+2022,2022-02-02,Beşiktaş Icrypex,Petkim Spor,94,73
+2022,2022-02-05,HDI Sigorta Afyon Belediye,Yukatel Merkezefendi Basket,92,83
+2022,2022-02-05,Arel Üniversitesi Büyükçekmece,Darüşşafaka Tekfen,67,92
+2022,2022-02-05,Pınar Karşıyaka,Gaziantep Basketbol,84,76
+2022,2022-02-05,Tofaş,Bahçeşehir Koleji,78,96
+2022,2022-02-06,Beşiktaş Icrypex,Semt77 Yalovaspor,94,85
+2022,2022-02-06,Galatasaray,Anadolu Efes,91,103
+2022,2022-02-06,Türk Telekom,Petkim Spor,75,70
+2022,2022-02-06,Fenerbahçe Beko,Frutti Extra Bursaspor,99,96
+2022,2022-02-12,Bahçeşehir Koleji,Türk Telekom,69,86
+2022,2022-02-12,Frutti Extra Bursaspor,Galatasaray,99,78
+2022,2022-02-12,Darüşşafaka Tekfen,HDI Sigorta Afyon Belediye,79,73
+2022,2022-02-12,Semt77 Yalovaspor,Pınar Karşıyaka,80,87
+2022,2022-02-13,Anadolu Efes,Tofaş,84,77
+2022,2022-02-13,Yukatel Merkezefendi Basket,Beşiktaş Icrypex,76,71
+2022,2022-02-13,Gaziantep Basketbol,Fenerbahçe Beko,70,86
+2022,2022-02-13,Petkim Spor,Arel Üniversitesi Büyükçekmece,72,74
+2022,2022-02-16,Semt77 Yalovaspor,Frutti Extra Bursaspor,65,81
+2022,2022-02-19,Beşiktaş Icrypex,Frutti Extra Bursaspor,86,80
+2022,2022-03-05,HDI Sigorta Afyon Belediye,Beşiktaş Icrypex,66,86
+2022,2022-03-05,Arel Üniversitesi Büyükçekmece,Bahçeşehir Koleji,81,95
+2022,2022-03-05,Darüşşafaka Tekfen,Petkim Spor,101,86
+2022,2022-03-05,Galatasaray,Gaziantep Basketbol,75,74
+2022,2022-03-06,Pınar Karşıyaka,Yukatel Merkezefendi Basket,83,85
+2022,2022-03-06,Tofaş,Frutti Extra Bursaspor,83,90
+2022,2022-03-06,Türk Telekom,Anadolu Efes,84,99
+2022,2022-03-06,Fenerbahçe Beko,Semt77 Yalovaspor,89,63
+2022,2022-03-11,Yukatel Merkezefendi Basket,Fenerbahçe Beko,76,82
+2022,2022-03-16,Beşiktaş Icrypex,Pınar Karşıyaka,77,71
+2022,2022-03-19,Darüşşafaka Tekfen,Anadolu Efes,85,81
+2022,2022-03-19,Tofaş,Semt77 Yalovaspor,75,66
+2022,2022-03-19,Türk Telekom,Gaziantep Basketbol,65,66
+2022,2022-03-19,Fenerbahçe Beko,Beşiktaş Icrypex,90,81
+2022,2022-03-20,HDI Sigorta Afyon Belediye,Pınar Karşıyaka,67,94
+2022,2022-03-20,Galatasaray,Yukatel Merkezefendi Basket,63,76
+2022,2022-03-20,Petkim Spor,Bahçeşehir Koleji,79,70
+2022,2022-03-21,Arel Üniversitesi Büyükçekmece,Frutti Extra Bursaspor,70,91
+2022,2022-03-24,Petkim Spor,HDI Sigorta Afyon Belediye,109,87
+2022,2022-03-26,Frutti Extra Bursaspor,Darüşşafaka Tekfen,83,81
+2022,2022-03-26,Yukatel Merkezefendi Basket,Tofaş,66,98
+2022,2022-03-26,Gaziantep Basketbol,Arel Üniversitesi Büyükçekmece,80,72
+2022,2022-03-26,Semt77 Yalovaspor,Türk Telekom,72,68
+2022,2022-03-27,Anadolu Efes,Petkim Spor,97,83
+2022,2022-03-27,Bahçeşehir Koleji,HDI Sigorta Afyon Belediye,105,77
+2022,2022-03-27,Beşiktaş Icrypex,Galatasaray,62,74
+2022,2022-03-27,Pınar Karşıyaka,Fenerbahçe Beko,74,72
+2022,2022-03-29,Anadolu Efes,Arel Üniversitesi Büyükçekmece,89,90
+2022,2022-03-30,Gaziantep Basketbol,Tofaş,108,92
+2022,2022-04-01,HDI Sigorta Afyon Belediye,Fenerbahçe Beko,61,99
+2022,2022-04-02,Darüşşafaka Tekfen,Gaziantep Basketbol,71,76
+2022,2022-04-02,Yukatel Merkezefendi Basket,Türk Telekom,96,100
+2022,2022-04-02,Petkim Spor,Frutti Extra Bursaspor,70,68
+2022,2022-04-02,Tofaş,Beşiktaş Icrypex,81,80
+2022,2022-04-03,Bahçeşehir Koleji,Anadolu Efes,83,102
+2022,2022-04-03,Arel Üniversitesi Büyükçekmece,Semt77 Yalovaspor,92,90
+2022,2022-04-03,Galatasaray,Pınar Karşıyaka,84,78
+2022,2022-04-06,Semt77 Yalovaspor,Galatasaray,69,73
+2022,2022-04-09,Frutti Extra Bursaspor,Bahçeşehir Koleji,80,78
+2022,2022-04-09,Yukatel Merkezefendi Basket,Arel Üniversitesi Büyükçekmece,90,109
+2022,2022-04-09,Pınar Karşıyaka,Tofaş,79,78
+2022,2022-04-09,Semt77 Yalovaspor,Darüşşafaka Tekfen,59,82
+2022,2022-04-10,Anadolu Efes,HDI Sigorta Afyon Belediye,90,68
+2022,2022-04-10,Beşiktaş Icrypex,Türk Telekom,73,67
+2022,2022-04-10,Gaziantep Basketbol,Petkim Spor,89,85
+2022,2022-04-11,Fenerbahçe Beko,Galatasaray,70,76
+2022,2022-04-13,Bahçeşehir Koleji,Darüşşafaka Tekfen,82,73
+2022,2022-04-13,Frutti Extra Bursaspor,Pınar Karşıyaka,84,77
+2022,2022-04-13,Yukatel Merkezefendi Basket,Anadolu Efes,65,80
+2022,2022-04-16,Anadolu Efes,Frutti Extra Bursaspor,88,85
+2022,2022-04-16,Bahçeşehir Koleji,Gaziantep Basketbol,82,74
+2022,2022-04-16,Arel Üniversitesi Büyükçekmece,Beşiktaş Icrypex,93,87
+2022,2022-04-16,Tofaş,Fenerbahçe Beko,78,82
+2022,2022-04-16,Türk Telekom,Pınar Karşıyaka,72,71
+2022,2022-04-17,HDI Sigorta Afyon Belediye,Galatasaray,61,95
+2022,2022-04-17,Darüşşafaka Tekfen,Yukatel Merkezefendi Basket,76,62
+2022,2022-04-17,Petkim Spor,Semt77 Yalovaspor,81,80
+2022,2022-04-23,Beşiktaş Icrypex,Darüşşafaka Tekfen,81,75
+2022,2022-04-23,Pınar Karşıyaka,Arel Üniversitesi Büyükçekmece,70,78
+2022,2022-04-23,Fenerbahçe Beko,Türk Telekom,92,63
+2022,2022-04-24,Frutti Extra Bursaspor,HDI Sigorta Afyon Belediye,94,59
+2022,2022-04-24,Yukatel Merkezefendi Basket,Petkim Spor,78,93
+2022,2022-04-24,Galatasaray,Tofaş,90,89
+2022,2022-04-30,Frutti Extra Bursaspor,Türk Telekom,101,65
+2022,2022-05-01,Gaziantep Basketbol,Anadolu Efes,78,69
+2022,2022-05-01,Semt77 Yalovaspor,Bahçeşehir Koleji,77,84
+2022,2022-05-06,HDI Sigorta Afyon Belediye,Tofaş,57,115
+2022,2022-05-06,Anadolu Efes,Semt77 Yalovaspor,93,87
+2022,2022-05-06,Bahçeşehir Koleji,Yukatel Merkezefendi Basket,101,95
+2022,2022-05-06,Petkim Spor,Beşiktaş Icrypex,87,80
+2022,2022-05-07,Frutti Extra Bursaspor,Gaziantep Basketbol,85,82
+2022,2022-05-07,Arel Üniversitesi Büyükçekmece,Fenerbahçe Beko,88,96
+2022,2022-05-07,Darüşşafaka Tekfen,Pınar Karşıyaka,80,84
+2022,2022-05-07,Türk Telekom,Galatasaray,67,97
+2022,2022-05-11,Anadolu Efes,Pınar Karşıyaka,90,66
+2022,2022-05-13,Pınar Karşıyaka,Anadolu Efes,79,73
+2022,2022-05-14,Galatasaray,Bahçeşehir Koleji,91,76
+2022,2022-05-14,Gaziantep Basketbol,Darüşşafaka Tekfen,82,85
+2022,2022-05-15,Fenerbahçe Beko,Frutti Extra Bursaspor,100,87
+2022,2022-05-16,Bahçeşehir Koleji,Galatasaray,94,98
+2022,2022-05-16,Darüşşafaka Tekfen,Gaziantep Basketbol,66,91
+2022,2022-05-17,Frutti Extra Bursaspor,Fenerbahçe Beko,97,77
+2022,2022-05-18,Gaziantep Basketbol,Darüşşafaka Tekfen,73,82
+2022,2022-05-19,Fenerbahçe Beko,Frutti Extra Bursaspor,93,81
+2022,2022-05-24,Anadolu Efes,Pınar Karşıyaka,83,68
+2022,2022-05-24,Fenerbahçe Beko,Darüşşafaka Tekfen,94,69
+2022,2022-05-26,Fenerbahçe Beko,Darüşşafaka Tekfen,81,82
+2022,2022-05-27,Anadolu Efes,Galatasaray,70,105
+2022,2022-05-28,Darüşşafaka Tekfen,Fenerbahçe Beko,69,73
+2022,2022-05-29,Anadolu Efes,Galatasaray,91,77
+2022,2022-05-30,Darüşşafaka Tekfen,Fenerbahçe Beko,65,91
+2022,2022-05-31,Galatasaray,Anadolu Efes,64,71
+2022,2022-06-02,Galatasaray,Anadolu Efes,86,81
+2022,2022-06-04,Anadolu Efes,Galatasaray,104,77
+2022,2022-06-07,Fenerbahçe Beko,Anadolu Efes,85,76
+2022,2022-06-09,Fenerbahçe Beko,Anadolu Efes,93,78
+2022,2022-06-11,Anadolu Efes,Fenerbahçe Beko,103,92
+2022,2022-06-13,Anadolu Efes,Fenerbahçe Beko,80,92
+2023,2022-09-30,Türk Telekom,Darüşşafaka Tekfen,90,87
+2023,2022-10-01,Yukatel Merkezefendi Basket,Petkim Spor,70,79
+2023,2022-10-01,Pınar Karşıyaka,Manisa BB,79,76
+2023,2022-10-01,Tofaş,Arel Üniversitesi Büyükçekmece,92,53
+2023,2022-10-02,Anadolu Efes,Galatasaray,77,68
+2023,2022-10-02,Gaziantep Basketbol,Frutti Extra Bursaspor,50,69
+2023,2022-10-02,Fenerbahçe Beko,Bahçeşehir Koleji,78,72
+2023,2022-10-03,Beşiktaş Emlakjet,AYOS Konyaspor,82,90
+2023,2022-10-07,Manisa BB,Beşiktaş Emlakjet,73,66
+2023,2022-10-08,Frutti Extra Bursaspor,Türk Telekom,79,63
+2023,2022-10-08,Galatasaray,Pınar Karşıyaka,70,72
+2023,2022-10-08,AYOS Konyaspor,Tofaş,80,66
+2023,2022-10-09,Bahçeşehir Koleji,Gaziantep Basketbol,78,73
+2023,2022-10-09,Darüşşafaka Tekfen,Yukatel Merkezefendi Basket,93,80
+2023,2022-10-09,Petkim Spor,Anadolu Efes,79,89
+2023,2022-10-10,Arel Üniversitesi Büyükçekmece,Fenerbahçe Beko,80,85
+2023,2022-10-14,Türk Telekom,Bahçeşehir Koleji,87,68
+2023,2022-10-15,Beşiktaş Emlakjet,Pınar Karşıyaka,81,92
+2023,2022-10-15,Yukatel Merkezefendi Basket,Frutti Extra Bursaspor,56,68
+2023,2022-10-15,Tofaş,Manisa BB,90,69
+2023,2022-10-16,Anadolu Efes,Darüşşafaka Tekfen,88,78
+2023,2022-10-16,Gaziantep Basketbol,Arel Üniversitesi Büyükçekmece,79,61
+2023,2022-10-16,Fenerbahçe Beko,AYOS Konyaspor,85,71
+2023,2022-10-17,Petkim Spor,Galatasaray,66,84
+2023,2022-10-21,Pınar Karşıyaka,Tofaş,72,83
+2023,2022-10-22,Bahçeşehir Koleji,Yukatel Merkezefendi Basket,79,78
+2023,2022-10-22,Arel Üniversitesi Büyükçekmece,Türk Telekom,92,100
+2023,2022-10-22,Galatasaray,Beşiktaş Emlakjet,67,74
+2023,2022-10-22,Manisa BB,Fenerbahçe Beko,58,93
+2023,2022-10-23,Frutti Extra Bursaspor,Anadolu Efes,88,86
+2023,2022-10-23,Darüşşafaka Tekfen,Petkim Spor,75,94
+2023,2022-10-23,AYOS Konyaspor,Gaziantep Basketbol,78,76
+2023,2022-10-28,Yukatel Merkezefendi Basket,Arel Üniversitesi Büyükçekmece,77,76
+2023,2022-10-29,Gaziantep Basketbol,Manisa BB,87,73
+2023,2022-10-29,Tofaş,Beşiktaş Emlakjet,80,72
+2023,2022-10-29,Türk Telekom,AYOS Konyaspor,99,93
+2023,2022-10-30,Anadolu Efes,Bahçeşehir Koleji,97,68
+2023,2022-10-30,Darüşşafaka Tekfen,Galatasaray,68,66
+2023,2022-10-30,Petkim Spor,Frutti Extra Bursaspor,80,72
+2023,2022-10-31,Fenerbahçe Beko,Pınar Karşıyaka,100,88
+2023,2022-11-04,Galatasaray,Tofaş,90,76
+2023,2022-11-05,Bahçeşehir Koleji,Petkim Spor,71,61
+2023,2022-11-05,AYOS Konyaspor,Yukatel Merkezefendi Basket,91,92
+2023,2022-11-05,Manisa BB,Türk Telekom,50,77
+2023,2022-11-18,Darüşşafaka Tekfen,Bahçeşehir Koleji,76,69
+2023,2022-11-19,Anadolu Efes,AYOS Konyaspor,88,83
+2023,2022-11-19,Frutti Extra Bursaspor,Galatasaray,88,93
+2023,2022-11-19,Türk Telekom,Pınar Karşıyaka,92,83
+2023,2022-11-20,Gaziantep Basketbol,Beşiktaş Emlakjet,76,82
+2023,2022-11-20,Petkim Spor,Arel Üniversitesi Büyükçekmece,79,75
+2023,2022-11-20,Fenerbahçe Beko,Tofaş,82,68
+2023,2022-11-21,Yukatel Merkezefendi Basket,Manisa BB,95,79
+2023,2022-11-25,Arel Üniversitesi Büyükçekmece,Darüşşafaka Tekfen,70,83
+2023,2022-11-26,Bahçeşehir Koleji,Frutti Extra Bursaspor,69,74
+2023,2022-11-26,Beşiktaş Emlakjet,Türk Telekom,75,91
+2023,2022-11-26,Pınar Karşıyaka,Yukatel Merkezefendi Basket,92,76
+2023,2022-11-27,Galatasaray,Fenerbahçe Beko,91,97
+2023,2022-11-27,AYOS Konyaspor,Petkim Spor,89,84
+2023,2022-11-27,Manisa BB,Anadolu Efes,74,95
+2023,2022-11-27,Tofaş,Gaziantep Basketbol,78,88
+2023,2022-11-29,Beşiktaş Emlakjet,Fenerbahçe Beko,72,81
+2023,2022-12-03,Bahçeşehir Koleji,Galatasaray,79,86
+2023,2022-12-03,Frutti Extra Bursaspor,Arel Üniversitesi Büyükçekmece,91,103
+2023,2022-12-03,Yukatel Merkezefendi Basket,Beşiktaş Emlakjet,75,74
+2023,2022-12-03,Türk Telekom,Tofaş,89,77
+2023,2022-12-04,Anadolu Efes,Pınar Karşıyaka,111,112
+2023,2022-12-04,Darüşşafaka Tekfen,AYOS Konyaspor,72,70
+2023,2022-12-04,Gaziantep Basketbol,Fenerbahçe Beko,68,76
+2023,2022-12-05,Petkim Spor,Manisa BB,84,90
+2023,2022-12-06,Arel Üniversitesi Büyükçekmece,Anadolu Efes,83,76
+2023,2022-12-09,Manisa BB,Darüşşafaka Tekfen,73,92
+2023,2022-12-10,Arel Üniversitesi Büyükçekmece,Bahçeşehir Koleji,69,67
+2023,2022-12-10,Pınar Karşıyaka,Petkim Spor,96,75
+2023,2022-12-10,AYOS Konyaspor,Frutti Extra Bursaspor,87,99
+2023,2022-12-11,Beşiktaş Emlakjet,Anadolu Efes,86,99
+2023,2022-12-11,Galatasaray,Gaziantep Basketbol,77,54
+2023,2022-12-11,Fenerbahçe Beko,Türk Telekom,75,82
+2023,2022-12-12,Tofaş,Yukatel Merkezefendi Basket,90,79
+2023,2022-12-16,Frutti Extra Bursaspor,Manisa BB,96,85
+2023,2022-12-17,Bahçeşehir Koleji,AYOS Konyaspor,90,77
+2023,2022-12-17,Arel Üniversitesi Büyükçekmece,Galatasaray,63,67
+2023,2022-12-17,Darüşşafaka Tekfen,Pınar Karşıyaka,71,87
+2023,2022-12-18,Anadolu Efes,Tofaş,84,76
+2023,2022-12-18,Yukatel Merkezefendi Basket,Fenerbahçe Beko,80,77
+2023,2022-12-18,Petkim Spor,Beşiktaş Emlakjet,97,83
+2023,2022-12-18,Türk Telekom,Gaziantep Basketbol,90,75
+2023,2022-12-24,Beşiktaş Emlakjet,Darüşşafaka Tekfen,98,84
+2023,2022-12-24,Galatasaray,Türk Telekom,106,100
+2023,2022-12-24,Gaziantep Basketbol,Yukatel Merkezefendi Basket,80,78
+2023,2022-12-24,Pınar Karşıyaka,Frutti Extra Bursaspor,81,80
+2023,2022-12-25,AYOS Konyaspor,Arel Üniversitesi Büyükçekmece,75,85
+2023,2022-12-25,Manisa BB,Bahçeşehir Koleji,81,89
+2023,2022-12-25,Tofaş,Petkim Spor,78,65
+2023,2022-12-26,Fenerbahçe Beko,Anadolu Efes,93,90
+2023,2022-12-27,Pınar Karşıyaka,Gaziantep Basketbol,96,91
+2023,2022-12-28,Frutti Extra Bursaspor,Darüşşafaka Tekfen,97,71
+2023,2022-12-30,Arel Üniversitesi Büyükçekmece,Manisa BB,69,78
+2023,2022-12-30,Yukatel Merkezefendi Basket,Türk Telekom,78,68
+2023,2022-12-31,Anadolu Efes,Gaziantep Basketbol,77,73
+2023,2022-12-31,Bahçeşehir Koleji,Pınar Karşıyaka,78,73
+2023,2022-12-31,Darüşşafaka Tekfen,Tofaş,88,82
+2023,2022-12-31,AYOS Konyaspor,Galatasaray,76,73
+2023,2023-01-02,Frutti Extra Bursaspor,Beşiktaş Emlakjet,88,74
+2023,2023-01-02,Petkim Spor,Fenerbahçe Beko,71,76
+2023,2023-01-06,Manisa BB,AYOS Konyaspor,79,80
+2023,2023-01-07,Beşiktaş Emlakjet,Bahçeşehir Koleji,67,71
+2023,2023-01-07,Tofaş,Frutti Extra Bursaspor,82,83
+2023,2023-01-07,Fenerbahçe Beko,Darüşşafaka Tekfen,95,82
+2023,2023-01-08,Gaziantep Basketbol,Petkim Spor,86,55
+2023,2023-01-08,Pınar Karşıyaka,Arel Üniversitesi Büyükçekmece,104,102
+2023,2023-01-08,Türk Telekom,Anadolu Efes,85,70
+2023,2023-01-09,Galatasaray,Yukatel Merkezefendi Basket,83,100
+2023,2023-01-13,Arel Üniversitesi Büyükçekmece,Beşiktaş Emlakjet,82,69
+2023,2023-01-14,Bahçeşehir Koleji,Tofaş,89,84
+2023,2023-01-14,AYOS Konyaspor,Pınar Karşıyaka,71,82
+2023,2023-01-14,Petkim Spor,Türk Telekom,70,89
+2023,2023-01-15,Frutti Extra Bursaspor,Fenerbahçe Beko,84,100
+2023,2023-01-15,Darüşşafaka Tekfen,Gaziantep Basketbol,78,74
+2023,2023-01-15,Manisa BB,Galatasaray,85,72
+2023,2023-01-16,Anadolu Efes,Yukatel Merkezefendi Basket,96,77
+2023,2023-01-21,Darüşşafaka Tekfen,Türk Telekom,79,97
+2023,2023-01-21,AYOS Konyaspor,Beşiktaş Emlakjet,60,77
+2023,2023-01-21,Manisa BB,Pınar Karşıyaka,80,76
+2023,2023-01-22,Bahçeşehir Koleji,Fenerbahçe Beko,87,93
+2023,2023-01-22,Frutti Extra Bursaspor,Gaziantep Basketbol,85,82
+2023,2023-01-22,Arel Üniversitesi Büyükçekmece,Tofaş,94,81
+2023,2023-01-22,Galatasaray,Anadolu Efes,70,80
+2023,2023-01-23,Petkim Spor,Yukatel Merkezefendi Basket,94,87
+2023,2023-01-27,Tofaş,AYOS Konyaspor,79,76
+2023,2023-01-28,Gaziantep Basketbol,Bahçeşehir Koleji,69,60
+2023,2023-01-28,Pınar Karşıyaka,Galatasaray,103,91
+2023,2023-01-28,Türk Telekom,Frutti Extra Bursaspor,84,63
+2023,2023-01-28,Fenerbahçe Beko,Arel Üniversitesi Büyükçekmece,82,69
+2023,2023-01-29,Anadolu Efes,Petkim Spor,90,64
+2023,2023-01-29,Beşiktaş Emlakjet,Manisa BB,73,76
+2023,2023-01-29,Yukatel Merkezefendi Basket,Darüşşafaka Tekfen,97,94
+2023,2023-02-04,Bahçeşehir Koleji,Türk Telekom,72,77
+2023,2023-02-04,Galatasaray,Petkim Spor,74,82
+2023,2023-02-04,Pınar Karşıyaka,Beşiktaş Emlakjet,94,90
+2023,2023-02-04,Manisa BB,Tofaş,82,76
+2023,2023-02-05,Frutti Extra Bursaspor,Yukatel Merkezefendi Basket,95,73
+2023,2023-02-05,Arel Üniversitesi Büyükçekmece,Gaziantep Basketbol,71,68
+2023,2023-02-05,Darüşşafaka Tekfen,Anadolu Efes,80,83
+2023,2023-02-05,AYOS Konyaspor,Fenerbahçe Beko,61,62
+2023,2023-03-03,Türk Telekom,Arel Üniversitesi Büyükçekmece,82,66
+2023,2023-03-04,Beşiktaş Emlakjet,Galatasaray,85,78
+2023,2023-03-04,Yukatel Merkezefendi Basket,Bahçeşehir Koleji,80,76
+2023,2023-03-04,Gaziantep Basketbol,AYOS Konyaspor,85,81
+2023,2023-03-04,Petkim Spor,Darüşşafaka Tekfen,85,88
+2023,2023-03-05,Anadolu Efes,Frutti Extra Bursaspor,82,63
+2023,2023-03-05,Tofaş,Pınar Karşıyaka,81,86
+2023,2023-03-05,Fenerbahçe Beko,Manisa BB,92,78
+2023,2023-03-10,AYOS Konyaspor,Türk Telekom,75,84
+2023,2023-03-11,Beşiktaş Emlakjet,Tofaş,105,85
+2023,2023-03-11,Frutti Extra Bursaspor,Petkim Spor,92,85
+2023,2023-03-11,Manisa BB,Gaziantep Basketbol,69,65
+2023,2023-03-12,Bahçeşehir Koleji,Anadolu Efes,62,73
+2023,2023-03-12,Arel Üniversitesi Büyükçekmece,Yukatel Merkezefendi Basket,89,81
+2023,2023-03-12,Galatasaray,Darüşşafaka Tekfen,71,65
+2023,2023-03-13,Pınar Karşıyaka,Fenerbahçe Beko,102,98
+2023,2023-03-17,Yukatel Merkezefendi Basket,AYOS Konyaspor,91,84
+2023,2023-03-18,Gaziantep Basketbol,Pınar Karşıyaka,77,84
+2023,2023-03-18,Petkim Spor,Bahçeşehir Koleji,77,69
+2023,2023-03-18,Tofaş,Galatasaray,81,83
+2023,2023-03-18,Fenerbahçe Beko,Beşiktaş Emlakjet,95,80
+2023,2023-03-19,Anadolu Efes,Arel Üniversitesi Büyükçekmece,97,98
+2023,2023-03-19,Darüşşafaka Tekfen,Frutti Extra Bursaspor,98,92
+2023,2023-03-19,Türk Telekom,Manisa BB,98,84
+2023,2023-03-25,Beşiktaş Emlakjet,Gaziantep Basketbol,107,74
+2023,2023-03-25,Galatasaray,Frutti Extra Bursaspor,91,80
+2023,2023-03-25,AYOS Konyaspor,Anadolu Efes,83,99
+2023,2023-03-25,Manisa BB,Yukatel Merkezefendi Basket,90,75
+2023,2023-03-26,Arel Üniversitesi Büyükçekmece,Petkim Spor,89,73
+2023,2023-03-26,Pınar Karşıyaka,Türk Telekom,77,85
+2023,2023-03-26,Tofaş,Fenerbahçe Beko,94,89
+2023,2023-03-27,Bahçeşehir Koleji,Darüşşafaka Tekfen,79,84
+2023,2023-04-01,Frutti Extra Bursaspor,Bahçeşehir Koleji,81,87
+2023,2023-04-01,Yukatel Merkezefendi Basket,Pınar Karşıyaka,101,109
+2023,2023-04-01,Türk Telekom,Beşiktaş Emlakjet,79,67
+2023,2023-04-02,Anadolu Efes,Manisa BB,78,69
+2023,2023-04-02,Gaziantep Basketbol,Tofaş,77,83
+2023,2023-04-02,Petkim Spor,AYOS Konyaspor,96,85
+2023,2023-04-03,Darüşşafaka Tekfen,Arel Üniversitesi Büyükçekmece,92,81
+2023,2023-04-03,Fenerbahçe Beko,Galatasaray,86,64
+2023,2023-04-07,Arel Üniversitesi Büyükçekmece,Frutti Extra Bursaspor,85,87
+2023,2023-04-08,Beşiktaş Emlakjet,Yukatel Merkezefendi Basket,70,59
+2023,2023-04-08,AYOS Konyaspor,Darüşşafaka Tekfen,83,73
+2023,2023-04-08,Tofaş,Türk Telekom,91,94
+2023,2023-04-09,Galatasaray,Bahçeşehir Koleji,94,90
+2023,2023-04-09,Pınar Karşıyaka,Anadolu Efes,98,83
+2023,2023-04-09,Manisa BB,Petkim Spor,86,78
+2023,2023-04-09,Fenerbahçe Beko,Gaziantep Basketbol,100,50
+2023,2023-04-15,Bahçeşehir Koleji,Arel Üniversitesi Büyükçekmece,92,77
+2023,2023-04-15,Gaziantep Basketbol,Galatasaray,96,78
+2023,2023-04-15,Petkim Spor,Pınar Karşıyaka,90,85
+2023,2023-04-16,Frutti Extra Bursaspor,AYOS Konyaspor,74,63
+2023,2023-04-16,Darüşşafaka Tekfen,Manisa BB,95,84
+2023,2023-04-16,Yukatel Merkezefendi Basket,Tofaş,88,95
+2023,2023-04-16,Türk Telekom,Fenerbahçe Beko,83,72
+2023,2023-04-17,Anadolu Efes,Beşiktaş Emlakjet,104,88
+2023,2023-04-21,Fenerbahçe Beko,Yukatel Merkezefendi Basket,79,72
+2023,2023-04-22,Galatasaray,Arel Üniversitesi Büyükçekmece,82,92
+2023,2023-04-22,Gaziantep Basketbol,Türk Telekom,77,76
+2023,2023-04-22,Manisa BB,Frutti Extra Bursaspor,82,87
+2023,2023-04-22,Tofaş,Anadolu Efes,66,63
+2023,2023-04-23,Beşiktaş Emlakjet,Petkim Spor,84,85
+2023,2023-04-23,Pınar Karşıyaka,Darüşşafaka Tekfen,101,76
+2023,2023-04-23,AYOS Konyaspor,Bahçeşehir Koleji,72,77
+2023,2023-04-29,Arel Üniversitesi Büyükçekmece,AYOS Konyaspor,92,77
+2023,2023-04-29,Yukatel Merkezefendi Basket,Gaziantep Basketbol,95,91
+2023,2023-04-29,Petkim Spor,Tofaş,85,95
+2023,2023-04-30,Frutti Extra Bursaspor,Pınar Karşıyaka,106,99
+2023,2023-04-30,Darüşşafaka Tekfen,Beşiktaş Emlakjet,100,93
+2023,2023-05-01,Bahçeşehir Koleji,Manisa BB,89,85
+2023,2023-05-05,Gaziantep Basketbol,Anadolu Efes,82,106
+2023,2023-05-06,Galatasaray,AYOS Konyaspor,100,88
+2023,2023-05-06,Pınar Karşıyaka,Bahçeşehir Koleji,86,82
+2023,2023-05-06,Tofaş,Darüşşafaka Tekfen,94,93
+2023,2023-05-07,Beşiktaş Emlakjet,Frutti Extra Bursaspor,93,87
+2023,2023-05-07,Manisa BB,Arel Üniversitesi Büyükçekmece,87,74
+2023,2023-05-07,Türk Telekom,Yukatel Merkezefendi Basket,82,71
+2023,2023-05-10,Türk Telekom,Galatasaray,106,91
+2023,2023-05-12,Frutti Extra Bursaspor,Tofaş,77,92
+2023,2023-05-12,Arel Üniversitesi Büyükçekmece,Pınar Karşıyaka,85,72
+2023,2023-05-13,Anadolu Efes,Türk Telekom,102,87
+2023,2023-05-13,Bahçeşehir Koleji,Beşiktaş Emlakjet,86,83
+2023,2023-05-13,Darüşşafaka Tekfen,Fenerbahçe Beko,73,79
+2023,2023-05-13,Yukatel Merkezefendi Basket,Galatasaray,53,78
+2023,2023-05-13,AYOS Konyaspor,Manisa BB,87,91
+2023,2023-05-13,Petkim Spor,Gaziantep Basketbol,80,79
+2023,2023-05-16,Anadolu Efes,Fenerbahçe Beko,96,91
+2023,2023-05-18,Fenerbahçe Beko,Petkim Spor,101,96
+2023,2023-05-19,Pınar Karşıyaka,AYOS Konyaspor,95,89
+2023,2023-05-20,Beşiktaş Emlakjet,Arel Üniversitesi Büyükçekmece,107,69
+2023,2023-05-20,Galatasaray,Manisa BB,84,79
+2023,2023-05-20,Gaziantep Basketbol,Darüşşafaka Tekfen,95,99
+2023,2023-05-20,Tofaş,Bahçeşehir Koleji,92,79
+2023,2023-05-21,Yukatel Merkezefendi Basket,Anadolu Efes,71,94
+2023,2023-05-21,Türk Telekom,Petkim Spor,115,66
+2023,2023-05-22,Fenerbahçe Beko,Frutti Extra Bursaspor,84,82
+2023,2023-05-26,Pınar Karşıyaka,Frutti Extra Bursaspor,91,83
+2023,2023-05-26,Türk Telekom,Galatasaray,94,85
+2023,2023-05-27,Anadolu Efes,Darüşşafaka Tekfen,104,94
+2023,2023-05-27,Fenerbahçe Beko,Tofaş,93,78
+2023,2023-05-30,Frutti Extra Bursaspor,Pınar Karşıyaka,76,92
+2023,2023-05-30,Galatasaray,Türk Telekom,86,71
+2023,2023-05-31,Darüşşafaka Tekfen,Anadolu Efes,84,86
+2023,2023-05-31,Tofaş,Fenerbahçe Beko,87,98
+2023,2023-06-01,Türk Telekom,Galatasaray,91,77
+2023,2023-06-03,Fenerbahçe Beko,Anadolu Efes,108,66
+2023,2023-06-04,Türk Telekom,Pınar Karşıyaka,98,94
+2023,2023-06-05,Fenerbahçe Beko,Anadolu Efes,90,92
+2023,2023-06-06,Türk Telekom,Pınar Karşıyaka,81,92
+2023,2023-06-07,Anadolu Efes,Fenerbahçe Beko,97,91
+2023,2023-06-08,Pınar Karşıyaka,Türk Telekom,84,81
+2023,2023-06-09,Anadolu Efes,Fenerbahçe Beko,87,78
+2023,2023-06-10,Pınar Karşıyaka,Türk Telekom,94,90
+2023,2023-06-13,Anadolu Efes,Pınar Karşıyaka,82,78
+2023,2023-06-15,Anadolu Efes,Pınar Karşıyaka,85,68
+2023,2023-06-17,Pınar Karşıyaka,Anadolu Efes,74,83
+2024,2023-09-29,Manisa BB,Bahçeşehir Koleji,90,88
+2024,2023-09-30,Anadolu Efes,Arel Üniversitesi Büyükçekmece,89,78
+2024,2023-09-30,Yukatel Merkezefendi Basket,Galatasaray,77,93
+2024,2023-09-30,Tofaş,Reeder Samsunspor,104,91
+2024,2023-09-30,Türk Telekom,Bursaspor İnfo Yatırım,72,68
+2024,2023-10-01,Petkim Spor,Pınar Karşıyaka,81,69
+2024,2023-10-01,Darüşşafaka Tekfen,Beşiktaş Emlakjet,64,61
+2024,2023-10-01,Fenerbahçe Beko,Çağdaş Bodrumspor,95,58
+2024,2023-10-06,Reeder Samsunspor,Yukatel Merkezefendi Basket,95,85
+2024,2023-10-07,Bahçeşehir Koleji,Petkim Spor,91,80
+2024,2023-10-07,Bursaspor İnfo Yatırım,Darüşşafaka Tekfen,68,64
+2024,2023-10-07,Arel Üniversitesi Büyükçekmece,Türk Telekom,84,83
+2024,2023-10-08,Beşiktaş Emlakjet,Tofaş,69,54
+2024,2023-10-08,Çağdaş Bodrumspor,Anadolu Efes,75,87
+2024,2023-10-08,Galatasaray,Manisa BB,85,81
+2024,2023-10-09,Pınar Karşıyaka,Fenerbahçe Beko,84,79
+2024,2023-10-13,Yukatel Merkezefendi Basket,Tofaş,93,97
+2024,2023-10-14,Anadolu Efes,Pınar Karşıyaka,101,85
+2024,2023-10-14,Bursaspor İnfo Yatırım,Beşiktaş Emlakjet,82,76
+2024,2023-10-14,Darüşşafaka Tekfen,Arel Üniversitesi Büyükçekmece,84,80
+2024,2023-10-14,Manisa BB,Reeder Samsunspor,90,60
+2024,2023-10-15,Petkim Spor,Galatasaray,76,74
+2024,2023-10-15,Türk Telekom,Çağdaş Bodrumspor,73,60
+2024,2023-10-15,Fenerbahçe Beko,Bahçeşehir Koleji,113,98
+2024,2023-10-20,Reeder Samsunspor,Petkim Spor,67,81
+2024,2023-10-21,Beşiktaş Emlakjet,Yukatel Merkezefendi Basket,79,58
+2024,2023-10-21,Çağdaş Bodrumspor,Darüşşafaka Tekfen,89,73
+2024,2023-10-21,Pınar Karşıyaka,Türk Telekom,100,80
+2024,2023-10-22,Bahçeşehir Koleji,Anadolu Efes,80,87
+2024,2023-10-22,Arel Üniversitesi Büyükçekmece,Bursaspor İnfo Yatırım,75,70
+2024,2023-10-22,Galatasaray,Fenerbahçe Beko,62,74
+2024,2023-10-22,Tofaş,Manisa BB,77,89
+2024,2023-10-28,Arel Üniversitesi Büyükçekmece,Beşiktaş Emlakjet,70,86
+2024,2023-10-28,Darüşşafaka Tekfen,Pınar Karşıyaka,83,78
+2024,2023-10-28,Petkim Spor,Tofaş,107,100
+2024,2023-10-28,Türk Telekom,Bahçeşehir Koleji,92,95
+2024,2023-10-29,Anadolu Efes,Galatasaray,76,95
+2024,2023-10-29,Manisa BB,Yukatel Merkezefendi Basket,93,76
+2024,2023-10-29,Fenerbahçe Beko,Reeder Samsunspor,83,53
+2024,2023-10-29,Bursaspor İnfo Yatırım,Çağdaş Bodrumspor,83,69
+2024,2023-11-04,Bahçeşehir Koleji,Darüşşafaka Tekfen,86,93
+2024,2023-11-04,Beşiktaş Emlakjet,Manisa BB,76,73
+2024,2023-11-04,Çağdaş Bodrumspor,Arel Üniversitesi Büyükçekmece,83,79
+2024,2023-11-05,Galatasaray,Türk Telekom,75,76
+2024,2023-11-05,Pınar Karşıyaka,Bursaspor İnfo Yatırım,95,75
+2024,2023-11-05,Reeder Samsunspor,Anadolu Efes,73,93
+2024,2023-11-05,Tofaş,Fenerbahçe Beko,86,95
+2024,2023-11-06,Yukatel Merkezefendi Basket,Petkim Spor,63,61
+2024,2023-11-10,Arel Üniversitesi Büyükçekmece,Pınar Karşıyaka,75,93
+2024,2023-11-11,Anadolu Efes,Tofaş,85,75
+2024,2023-11-11,Darüşşafaka Tekfen,Galatasaray,75,72
+2024,2023-11-11,Türk Telekom,Reeder Samsunspor,89,69
+2024,2023-11-11,Fenerbahçe Beko,Yukatel Merkezefendi Basket,90,64
+2024,2023-11-12,Çağdaş Bodrumspor,Beşiktaş Emlakjet,82,90
+2024,2023-11-12,Bursaspor İnfo Yatırım,Bahçeşehir Koleji,104,91
+2024,2023-11-12,Petkim Spor,Manisa BB,94,74
+2024,2023-11-17,Galatasaray,Bursaspor İnfo Yatırım,80,82
+2024,2023-11-18,Beşiktaş Emlakjet,Petkim Spor,66,62
+2024,2023-11-18,Reeder Samsunspor,Darüşşafaka Tekfen,90,98
+2024,2023-11-18,Tofaş,Türk Telekom,79,62
+2024,2023-11-19,Bahçeşehir Koleji,Arel Üniversitesi Büyükçekmece,98,90
+2024,2023-11-19,Yukatel Merkezefendi Basket,Anadolu Efes,64,79
+2024,2023-11-19,Manisa BB,Fenerbahçe Beko,69,82
+2024,2023-11-20,Pınar Karşıyaka,Çağdaş Bodrumspor,90,82
+2024,2023-11-25,Çağdaş Bodrumspor,Bahçeşehir Koleji,74,80
+2024,2023-11-25,Arel Üniversitesi Büyükçekmece,Galatasaray,61,70
+2024,2023-11-25,Pınar Karşıyaka,Beşiktaş Emlakjet,94,85
+2024,2023-11-25,Türk Telekom,Yukatel Merkezefendi Basket,112,89
+2024,2023-11-26,Bursaspor İnfo Yatırım,Reeder Samsunspor,78,74
+2024,2023-11-26,Darüşşafaka Tekfen,Tofaş,76,82
+2024,2023-11-26,Fenerbahçe Beko,Petkim Spor,96,85
+2024,2023-11-27,Anadolu Efes,Manisa BB,99,79
+2024,2023-12-01,Bahçeşehir Koleji,Pınar Karşıyaka,85,93
+2024,2023-12-02,Beşiktaş Emlakjet,Fenerbahçe Beko,68,64
+2024,2023-12-02,Yukatel Merkezefendi Basket,Darüşşafaka Tekfen,83,81
+2024,2023-12-02,Manisa BB,Türk Telekom,81,67
+2024,2023-12-02,Reeder Samsunspor,Arel Üniversitesi Büyükçekmece,67,71
+2024,2023-12-03,Galatasaray,Çağdaş Bodrumspor,77,87
+2024,2023-12-03,Petkim Spor,Anadolu Efes,92,101
+2024,2023-12-03,Tofaş,Bursaspor İnfo Yatırım,91,85
+2024,2023-12-08,Çağdaş Bodrumspor,Reeder Samsunspor,71,83
+2024,2023-12-09,Beşiktaş Emlakjet,Bahçeşehir Koleji,95,94
+2024,2023-12-09,Arel Üniversitesi Büyükçekmece,Tofaş,84,82
+2024,2023-12-09,Pınar Karşıyaka,Galatasaray,98,76
+2024,2023-12-10,Darüşşafaka Tekfen,Manisa BB,87,89
+2024,2023-12-10,Bursaspor İnfo Yatırım,Yukatel Merkezefendi Basket,85,87
+2024,2023-12-10,Türk Telekom,Petkim Spor,81,79
+2024,2023-12-11,Anadolu Efes,Fenerbahçe Beko,81,80
+2024,2023-12-15,Petkim Spor,Darüşşafaka Tekfen,112,78
+2024,2023-12-16,Beşiktaş Emlakjet,Anadolu Efes,85,77
+2024,2023-12-16,Reeder Samsunspor,Pınar Karşıyaka,80,82
+2024,2023-12-16,Tofaş,Çağdaş Bodrumspor,102,82
+2024,2023-12-17,Galatasaray,Bahçeşehir Koleji,86,92
+2024,2023-12-17,Manisa BB,Bursaspor İnfo Yatırım,98,95
+2024,2023-12-17,Fenerbahçe Beko,Türk Telekom,99,71
+2024,2023-12-18,Yukatel Merkezefendi Basket,Arel Üniversitesi Büyükçekmece,64,78
+2024,2023-12-23,Bahçeşehir Koleji,Reeder Samsunspor,98,69
+2024,2023-12-23,Çağdaş Bodrumspor,Yukatel Merkezefendi Basket,88,84
+2024,2023-12-23,Bursaspor İnfo Yatırım,Petkim Spor,94,84
+2024,2023-12-23,Arel Üniversitesi Büyükçekmece,Manisa BB,103,76
+2024,2023-12-24,Galatasaray,Beşiktaş Emlakjet,89,83
+2024,2023-12-24,Pınar Karşıyaka,Tofaş,98,71
+2024,2023-12-24,Türk Telekom,Anadolu Efes,69,71
+2024,2023-12-25,Darüşşafaka Tekfen,Fenerbahçe Beko,56,98
+2024,2023-12-29,Yukatel Merkezefendi Basket,Pınar Karşıyaka,107,94
+2024,2023-12-29,Manisa BB,Çağdaş Bodrumspor,65,79
+2024,2023-12-29,Reeder Samsunspor,Galatasaray,70,72
+2024,2023-12-29,Tofaş,Bahçeşehir Koleji,88,86
+2024,2023-12-30,Anadolu Efes,Darüşşafaka Tekfen,85,78
+2024,2023-12-30,Beşiktaş Emlakjet,Türk Telekom,77,66
+2024,2023-12-30,Petkim Spor,Arel Üniversitesi Büyükçekmece,99,95
+2024,2023-12-30,Fenerbahçe Beko,Bursaspor İnfo Yatırım,97,90
+2024,2024-01-05,Bahçeşehir Koleji,Yukatel Merkezefendi Basket,86,79
+2024,2024-01-06,Arel Üniversitesi Büyükçekmece,Fenerbahçe Beko,58,89
+2024,2024-01-06,Galatasaray,Tofaş,95,76
+2024,2024-01-06,Pınar Karşıyaka,Manisa BB,87,91
+2024,2024-01-06,Reeder Samsunspor,Beşiktaş Emlakjet,70,76
+2024,2024-01-07,Çağdaş Bodrumspor,Petkim Spor,62,80
+2024,2024-01-07,Bursaspor İnfo Yatırım,Anadolu Efes,73,83
+2024,2024-01-07,Darüşşafaka Tekfen,Türk Telekom,86,84
+2024,2024-01-13,Beşiktaş Emlakjet,Darüşşafaka Tekfen,88,72
+2024,2024-01-13,Pınar Karşıyaka,Petkim Spor,90,74
+2024,2024-01-13,Reeder Samsunspor,Tofaş,87,86
+2024,2024-01-14,Çağdaş Bodrumspor,Fenerbahçe Beko,92,93
+2024,2024-01-14,Bursaspor İnfo Yatırım,Türk Telekom,69,103
+2024,2024-01-14,Arel Üniversitesi Büyükçekmece,Anadolu Efes,70,79
+2024,2024-01-14,Galatasaray,Yukatel Merkezefendi Basket,87,102
+2024,2024-01-15,Bahçeşehir Koleji,Manisa BB,78,81
+2024,2024-01-20,Manisa BB,Galatasaray,80,83
+2024,2024-01-20,Petkim Spor,Bahçeşehir Koleji,76,61
+2024,2024-01-20,Tofaş,Beşiktaş Emlakjet,81,85
+2024,2024-01-21,Anadolu Efes,Çağdaş Bodrumspor,87,79
+2024,2024-01-21,Darüşşafaka Tekfen,Bursaspor İnfo Yatırım,94,85
+2024,2024-01-21,Türk Telekom,Arel Üniversitesi Büyükçekmece,71,74
+2024,2024-01-21,Fenerbahçe Beko,Pınar Karşıyaka,93,63
+2024,2024-01-22,Yukatel Merkezefendi Basket,Reeder Samsunspor,83,74
+2024,2024-01-27,Bahçeşehir Koleji,Fenerbahçe Beko,105,110
+2024,2024-01-27,Beşiktaş Emlakjet,Bursaspor İnfo Yatırım,88,59
+2024,2024-01-27,Galatasaray,Petkim Spor,90,88
+2024,2024-01-27,Reeder Samsunspor,Manisa BB,71,77
+2024,2024-01-28,Çağdaş Bodrumspor,Türk Telekom,79,88
+2024,2024-01-28,Pınar Karşıyaka,Anadolu Efes,99,81
+2024,2024-01-28,Tofaş,Yukatel Merkezefendi Basket,98,77
+2024,2024-01-29,Arel Üniversitesi Büyükçekmece,Darüşşafaka Tekfen,80,88
+2024,2024-02-03,Bursaspor İnfo Yatırım,Arel Üniversitesi Büyükçekmece,94,81
+2024,2024-02-03,Yukatel Merkezefendi Basket,Beşiktaş Emlakjet,73,83
+2024,2024-02-03,Türk Telekom,Pınar Karşıyaka,70,81
+2024,2024-02-04,Anadolu Efes,Bahçeşehir Koleji,91,82
+2024,2024-02-04,Manisa BB,Tofaş,91,89
+2024,2024-02-04,Petkim Spor,Reeder Samsunspor,93,83
+2024,2024-02-04,Fenerbahçe Beko,Galatasaray,90,74
+2024,2024-02-05,Darüşşafaka Tekfen,Çağdaş Bodrumspor,97,103
+2024,2024-02-10,Bahçeşehir Koleji,Türk Telekom,90,92
+2024,2024-02-10,Beşiktaş Emlakjet,Arel Üniversitesi Büyükçekmece,85,72
+2024,2024-02-10,Yukatel Merkezefendi Basket,Manisa BB,82,68
+2024,2024-02-10,Pınar Karşıyaka,Darüşşafaka Tekfen,86,98
+2024,2024-02-11,Galatasaray,Anadolu Efes,92,95
+2024,2024-02-11,Reeder Samsunspor,Fenerbahçe Beko,75,96
+2024,2024-02-11,Tofaş,Petkim Spor,84,71
+2024,2024-02-12,Çağdaş Bodrumspor,Bursaspor İnfo Yatırım,87,76
+2024,2024-03-01,Bursaspor İnfo Yatırım,Pınar Karşıyaka,68,102
+2024,2024-03-01,Darüşşafaka Tekfen,Bahçeşehir Koleji,68,75
+2024,2024-03-02,Arel Üniversitesi Büyükçekmece,Çağdaş Bodrumspor,108,71
+2024,2024-03-02,Manisa BB,Beşiktaş Emlakjet,78,70
+2024,2024-03-02,Türk Telekom,Galatasaray,90,92
+2024,2024-03-03,Anadolu Efes,Reeder Samsunspor,91,86
+2024,2024-03-03,Petkim Spor,Yukatel Merkezefendi Basket,89,81
+2024,2024-03-03,Fenerbahçe Beko,Tofaş,109,77
+2024,2024-03-09,Yukatel Merkezefendi Basket,Fenerbahçe Beko,68,93
+2024,2024-03-09,Galatasaray,Darüşşafaka Tekfen,95,78
+2024,2024-03-09,Manisa BB,Petkim Spor,90,106
+2024,2024-03-09,Reeder Samsunspor,Türk Telekom,55,75
+2024,2024-03-10,Bahçeşehir Koleji,Bursaspor İnfo Yatırım,67,80
+2024,2024-03-10,Beşiktaş Emlakjet,Çağdaş Bodrumspor,96,90
+2024,2024-03-10,Pınar Karşıyaka,Arel Üniversitesi Büyükçekmece,93,87
+2024,2024-03-10,Tofaş,Anadolu Efes,93,95
+2024,2024-03-15,Darüşşafaka Tekfen,Reeder Samsunspor,108,78
+2024,2024-03-16,Çağdaş Bodrumspor,Pınar Karşıyaka,97,98
+2024,2024-03-16,Türk Telekom,Tofaş,87,83
+2024,2024-03-16,Fenerbahçe Beko,Manisa BB,98,82
+2024,2024-03-17,Anadolu Efes,Yukatel Merkezefendi Basket,83,77
+2024,2024-03-17,Bursaspor İnfo Yatırım,Galatasaray,65,81
+2024,2024-03-17,Petkim Spor,Beşiktaş Emlakjet,58,70
+2024,2024-03-18,Arel Üniversitesi Büyükçekmece,Bahçeşehir Koleji,75,68
+2024,2024-03-22,Reeder Samsunspor,Bursaspor İnfo Yatırım,80,108
+2024,2024-03-23,Bahçeşehir Koleji,Çağdaş Bodrumspor,89,86
+2024,2024-03-23,Beşiktaş Emlakjet,Pınar Karşıyaka,115,66
+2024,2024-03-23,Yukatel Merkezefendi Basket,Türk Telekom,95,81
+2024,2024-03-24,Galatasaray,Arel Üniversitesi Büyükçekmece,96,101
+2024,2024-03-24,Manisa BB,Anadolu Efes,76,81
+2024,2024-03-24,Tofaş,Darüşşafaka Tekfen,83,90
+2024,2024-03-25,Petkim Spor,Fenerbahçe Beko,59,81
+2024,2024-03-29,Çağdaş Bodrumspor,Galatasaray,77,81
+2024,2024-03-29,Bursaspor İnfo Yatırım,Tofaş,89,95
+2024,2024-03-29,Arel Üniversitesi Büyükçekmece,Reeder Samsunspor,96,58
+2024,2024-03-30,Darüşşafaka Tekfen,Yukatel Merkezefendi Basket,86,88
+2024,2024-03-30,Pınar Karşıyaka,Bahçeşehir Koleji,92,76
+2024,2024-03-30,Türk Telekom,Manisa BB,79,83
+2024,2024-04-02,Anadolu Efes,Petkim Spor,98,73
+2024,2024-04-05,Reeder Samsunspor,Çağdaş Bodrumspor,61,100
+2024,2024-04-06,Bahçeşehir Koleji,Beşiktaş Emlakjet,96,93
+2024,2024-04-06,Yukatel Merkezefendi Basket,Bursaspor İnfo Yatırım,82,87
+2024,2024-04-06,Galatasaray,Pınar Karşıyaka,86,92
+2024,2024-04-07,Manisa BB,Darüşşafaka Tekfen,69,62
+2024,2024-04-07,Petkim Spor,Türk Telekom,96,94
+2024,2024-04-07,Tofaş,Arel Üniversitesi Büyükçekmece,73,94
+2024,2024-04-08,Fenerbahçe Beko,Anadolu Efes,80,90
+2024,2024-04-13,Bahçeşehir Koleji,Galatasaray,90,89
+2024,2024-04-13,Arel Üniversitesi Büyükçekmece,Yukatel Merkezefendi Basket,76,78
+2024,2024-04-13,Pınar Karşıyaka,Reeder Samsunspor,103,71
+2024,2024-04-14,Anadolu Efes,Beşiktaş Emlakjet,90,75
+2024,2024-04-14,Bursaspor İnfo Yatırım,Manisa BB,102,94
+2024,2024-04-15,Darüşşafaka Tekfen,Petkim Spor,72,83
+2024,2024-04-15,Türk Telekom,Fenerbahçe Beko,95,91
+2024,2024-04-18,Fenerbahçe Beko,Beşiktaş Emlakjet,87,66
+2024,2024-04-20,Yukatel Merkezefendi Basket,Çağdaş Bodrumspor,83,68
+2024,2024-04-20,Reeder Samsunspor,Bahçeşehir Koleji,69,105
+2024,2024-04-20,Fenerbahçe Beko,Darüşşafaka Tekfen,110,77
+2024,2024-04-21,Anadolu Efes,Türk Telekom,81,82
+2024,2024-04-21,Manisa BB,Arel Üniversitesi Büyükçekmece,94,93
+2024,2024-04-21,Petkim Spor,Bursaspor İnfo Yatırım,78,94
+2024,2024-04-21,Tofaş,Pınar Karşıyaka,111,91
+2024,2024-04-22,Beşiktaş Emlakjet,Galatasaray,76,77
+2024,2024-04-26,Galatasaray,Reeder Samsunspor,113,69
+2024,2024-04-27,Çağdaş Bodrumspor,Manisa BB,67,87
+2024,2024-04-27,Pınar Karşıyaka,Yukatel Merkezefendi Basket,97,73
+2024,2024-04-28,Bahçeşehir Koleji,Tofaş,85,90
+2024,2024-04-28,Arel Üniversitesi Büyükçekmece,Petkim Spor,96,94
+2024,2024-04-28,Türk Telekom,Beşiktaş Emlakjet,83,89
+2024,2024-04-29,Darüşşafaka Tekfen,Anadolu Efes,74,87
+2024,2024-05-01,Çağdaş Bodrumspor,Tofaş,78,80
+2024,2024-05-03,Beşiktaş Emlakjet,Reeder Samsunspor,111,55
+2024,2024-05-04,Manisa BB,Pınar Karşıyaka,80,98
+2024,2024-05-04,Petkim Spor,Çağdaş Bodrumspor,120,76
+2024,2024-05-04,Tofaş,Galatasaray,102,107
+2024,2024-05-05,Yukatel Merkezefendi Basket,Bahçeşehir Koleji,86,75
+2024,2024-05-05,Türk Telekom,Darüşşafaka Tekfen,90,71
+2024,2024-05-06,Anadolu Efes,Bursaspor İnfo Yatırım,90,98
+2024,2024-05-11,Bursaspor İnfo Yatırım,Fenerbahçe Beko,112,116
+2024,2024-05-13,Fenerbahçe Beko,Arel Üniversitesi Büyükçekmece,92,90
+2024,2024-05-15,Anadolu Efes,Türk Telekom,99,79
+2024,2024-05-15,Pınar Karşıyaka,Galatasaray,95,96
+2024,2024-05-16,Beşiktaş Emlakjet,Manisa BB,92,74
+2024,2024-05-16,Fenerbahçe Beko,Petkim Spor,102,72
+2024,2024-05-17,Galatasaray,Pınar Karşıyaka,87,90
+2024,2024-05-17,Türk Telekom,Anadolu Efes,78,86
+2024,2024-05-18,Manisa BB,Beşiktaş Emlakjet,74,83
+2024,2024-05-18,Petkim Spor,Fenerbahçe Beko,71,100
+2024,2024-05-19,Pınar Karşıyaka,Galatasaray,97,82
+2024,2024-05-29,Anadolu Efes,Pınar Karşıyaka,103,80
+2024,2024-05-30,Fenerbahçe Beko,Beşiktaş Emlakjet,96,88
+2024,2024-05-31,Anadolu Efes,Pınar Karşıyaka,82,68
+2024,2024-06-01,Fenerbahçe Beko,Beşiktaş Emlakjet,98,72
+2024,2024-06-02,Pınar Karşıyaka,Anadolu Efes,90,97
+2024,2024-06-03,Beşiktaş Emlakjet,Fenerbahçe Beko,77,86
+2024,2024-06-06,Anadolu Efes,Fenerbahçe Beko,74,85
+2024,2024-06-08,Anadolu Efes,Fenerbahçe Beko,70,101
+2024,2024-06-10,Fenerbahçe Beko,Anadolu Efes,81,82
+2024,2024-06-12,Fenerbahçe Beko,Anadolu Efes,80,72
+2025,2024-10-04,Yukatel Merkezefendi Basket,Mersin MSK,65,75
+2025,2024-10-05,Manisa BB,Bursaspor Yörsan,73,81
+2025,2024-10-05,Tofaş,Beşiktaş Fibabanka,99,95
+2025,2024-10-05,Türk Telekom,Galatasaray,72,70
+2025,2024-10-06,Anadolu Efes,Semt77 Yalovaspor,100,59
+2025,2024-10-06,Bahçeşehir Koleji,Pınar Karşıyaka,82,68
+2025,2024-10-06,Petkim Spor,Darüşşafaka Tekfen,108,85
+2025,2024-10-06,Fenerbahçe Beko,Arel Üniversitesi Büyükçekmece,97,85
+2025,2024-10-11,Beşiktaş Fibabanka,Bahçeşehir Koleji,82,78
+2025,2024-10-11,Pınar Karşıyaka,Yukatel Merkezefendi Basket,105,88
+2025,2024-10-12,Bursaspor Yörsan,Anadolu Efes,78,99
+2025,2024-10-12,Arel Üniversitesi Büyükçekmece,Türk Telekom,99,88
+2025,2024-10-12,Semt77 Yalovaspor,Fenerbahçe Beko,90,97
+2025,2024-10-13,Galatasaray,Tofaş,76,80
+2025,2024-10-13,Mersin MSK,Petkim Spor,67,57
+2025,2024-10-14,Darüşşafaka Tekfen,Manisa BB,94,86
+2025,2024-10-19,Yukatel Merkezefendi Basket,Beşiktaş Fibabanka,72,86
+2025,2024-10-19,Manisa BB,Petkim Spor,67,74
+2025,2024-10-19,Türk Telekom,Semt77 Yalovaspor,82,64
+2025,2024-10-20,Bahçeşehir Koleji,Galatasaray,80,86
+2025,2024-10-20,Pınar Karşıyaka,Mersin MSK,107,81
+2025,2024-10-20,Tofaş,Arel Üniversitesi Büyükçekmece,93,86
+2025,2024-10-20,Fenerbahçe Beko,Bursaspor Yörsan,95,78
+2025,2024-10-21,Anadolu Efes,Darüşşafaka Tekfen,95,72
+2025,2024-10-26,Bahçeşehir Koleji,Arel Üniversitesi Büyükçekmece,76,70
+2025,2024-10-26,Beşiktaş Fibabanka,Pınar Karşıyaka,89,82
+2025,2024-10-26,Petkim Spor,Anadolu Efes,79,85
+2025,2024-10-26,Semt77 Yalovaspor,Tofaş,65,77
+2025,2024-10-27,Bursaspor Yörsan,Türk Telekom,94,90
+2025,2024-10-27,Darüşşafaka Tekfen,Fenerbahçe Beko,87,97
+2025,2024-10-27,Galatasaray,Yukatel Merkezefendi Basket,84,78
+2025,2024-10-27,Mersin MSK,Manisa BB,97,88
+2025,2024-11-01,Bahçeşehir Koleji,Semt77 Yalovaspor,83,82
+2025,2024-11-02,Beşiktaş Fibabanka,Mersin MSK,72,66
+2025,2024-11-02,Pınar Karşıyaka,Galatasaray,94,81
+2025,2024-11-02,Türk Telekom,Darüşşafaka Tekfen,105,68
+2025,2024-11-03,Anadolu Efes,Manisa BB,85,73
+2025,2024-11-03,Yukatel Merkezefendi Basket,Arel Üniversitesi Büyükçekmece,80,75
+2025,2024-11-03,Tofaş,Bursaspor Yörsan,94,71
+2025,2024-11-03,Fenerbahçe Beko,Petkim Spor,66,75
+2025,2024-11-09,Arel Üniversitesi Büyükçekmece,Pınar Karşıyaka,75,82
+2025,2024-11-09,Darüşşafaka Tekfen,Tofaş,78,87
+2025,2024-11-09,Galatasaray,Beşiktaş Fibabanka,91,88
+2025,2024-11-09,Petkim Spor,Türk Telekom,68,75
+2025,2024-11-10,Bursaspor Yörsan,Bahçeşehir Koleji,92,80
+2025,2024-11-10,Manisa BB,Fenerbahçe Beko,82,90
+2025,2024-11-10,Mersin MSK,Anadolu Efes,76,94
+2025,2024-11-11,Semt77 Yalovaspor,Yukatel Merkezefendi Basket,90,76
+2025,2024-11-16,Beşiktaş Fibabanka,Arel Üniversitesi Büyükçekmece,95,84
+2025,2024-11-16,Galatasaray,Mersin MSK,101,82
+2025,2024-11-16,Pınar Karşıyaka,Semt77 Yalovaspor,104,81
+2025,2024-11-16,Türk Telekom,Manisa BB,80,85
+2025,2024-11-17,Bahçeşehir Koleji,Darüşşafaka Tekfen,84,73
+2025,2024-11-17,Yukatel Merkezefendi Basket,Bursaspor Yörsan,74,88
+2025,2024-11-17,Tofaş,Petkim Spor,107,99
+2025,2024-11-17,Fenerbahçe Beko,Anadolu Efes,86,72
+2025,2024-11-29,Manisa BB,Tofaş,106,109
+2025,2024-11-30,Bursaspor Yörsan,Pınar Karşıyaka,70,76
+2025,2024-11-30,Arel Üniversitesi Büyükçekmece,Galatasaray,65,76
+2025,2024-11-30,Petkim Spor,Bahçeşehir Koleji,88,92
+2025,2024-12-01,Anadolu Efes,Türk Telekom,86,81
+2025,2024-12-01,Mersin MSK,Fenerbahçe Beko,69,98
+2025,2024-12-01,Semt77 Yalovaspor,Beşiktaş Fibabanka,71,91
+2025,2024-12-02,Darüşşafaka Tekfen,Yukatel Merkezefendi Basket,88,68
+2025,2024-12-06,Pınar Karşıyaka,Darüşşafaka Tekfen,101,86
+2025,2024-12-07,Bahçeşehir Koleji,Manisa BB,86,71
+2025,2024-12-07,Arel Üniversitesi Büyükçekmece,Mersin MSK,96,97
+2025,2024-12-07,Yukatel Merkezefendi Basket,Petkim Spor,95,85
+2025,2024-12-08,Beşiktaş Fibabanka,Bursaspor Yörsan,86,95
+2025,2024-12-08,Tofaş,Anadolu Efes,77,70
+2025,2024-12-08,Türk Telekom,Fenerbahçe Beko,73,85
+2025,2024-12-09,Galatasaray,Semt77 Yalovaspor,79,69
+2025,2024-12-13,Bursaspor Yörsan,Galatasaray,82,105
+2025,2024-12-14,Mersin MSK,Türk Telekom,95,73
+2025,2024-12-14,Petkim Spor,Pınar Karşıyaka,83,82
+2025,2024-12-14,Fenerbahçe Beko,Tofaş,90,88
+2025,2024-12-15,Anadolu Efes,Bahçeşehir Koleji,93,80
+2025,2024-12-15,Darüşşafaka Tekfen,Beşiktaş Fibabanka,76,91
+2025,2024-12-15,Manisa BB,Yukatel Merkezefendi Basket,80,75
+2025,2024-12-16,Semt77 Yalovaspor,Arel Üniversitesi Büyükçekmece,65,85
+2025,2024-12-21,Beşiktaş Fibabanka,Petkim Spor,88,80
+2025,2024-12-21,Galatasaray,Darüşşafaka Tekfen,100,82
+2025,2024-12-21,Semt77 Yalovaspor,Mersin MSK,93,60
+2025,2024-12-22,Bahçeşehir Koleji,Fenerbahçe Beko,70,82
+2025,2024-12-22,Arel Üniversitesi Büyükçekmece,Bursaspor Yörsan,84,87
+2025,2024-12-22,Pınar Karşıyaka,Manisa BB,103,91
+2025,2024-12-22,Tofaş,Türk Telekom,93,82
+2025,2024-12-23,Yukatel Merkezefendi Basket,Anadolu Efes,63,96
+2025,2024-12-27,Türk Telekom,Bahçeşehir Koleji,59,79
+2025,2024-12-28,Darüşşafaka Tekfen,Arel Üniversitesi Büyükçekmece,82,85
+2025,2024-12-28,Mersin MSK,Tofaş,79,58
+2025,2024-12-29,Anadolu Efes,Pınar Karşıyaka,99,96
+2025,2024-12-29,Petkim Spor,Galatasaray,77,94
+2025,2024-12-29,Fenerbahçe Beko,Yukatel Merkezefendi Basket,91,72
+2025,2024-12-30,Bursaspor Yörsan,Semt77 Yalovaspor,104,93
+2025,2024-12-30,Manisa BB,Beşiktaş Fibabanka,94,88
+2025,2025-01-04,Bursaspor Yörsan,Mersin MSK,85,97
+2025,2025-01-04,Arel Üniversitesi Büyükçekmece,Petkim Spor,67,72
+2025,2025-01-04,Galatasaray,Manisa BB,115,105
+2025,2025-01-05,Beşiktaş Fibabanka,Anadolu Efes,87,70
+2025,2025-01-05,Yukatel Merkezefendi Basket,Türk Telekom,75,86
+2025,2025-01-05,Pınar Karşıyaka,Fenerbahçe Beko,90,101
+2025,2025-01-06,Bahçeşehir Koleji,Tofaş,85,78
+2025,2025-01-06,Semt77 Yalovaspor,Darüşşafaka Tekfen,75,70
+2025,2025-01-11,Manisa BB,Arel Üniversitesi Büyükçekmece,87,98
+2025,2025-01-11,Petkim Spor,Semt77 Yalovaspor,93,65
+2025,2025-01-11,Türk Telekom,Pınar Karşıyaka,95,73
+2025,2025-01-12,Anadolu Efes,Galatasaray,99,87
+2025,2025-01-12,Mersin MSK,Bahçeşehir Koleji,74,73
+2025,2025-01-12,Tofaş,Yukatel Merkezefendi Basket,91,80
+2025,2025-01-12,Fenerbahçe Beko,Beşiktaş Fibabanka,90,79
+2025,2025-01-13,Darüşşafaka Tekfen,Bursaspor Yörsan,85,81
+2025,2025-01-17,Semt77 Yalovaspor,Manisa BB,79,74
+2025,2025-01-18,Beşiktaş Fibabanka,Türk Telekom,96,88
+2025,2025-01-18,Bursaspor Yörsan,Petkim Spor,85,111
+2025,2025-01-18,Darüşşafaka Tekfen,Mersin MSK,89,81
+2025,2025-01-19,Yukatel Merkezefendi Basket,Bahçeşehir Koleji,72,78
+2025,2025-01-19,Pınar Karşıyaka,Tofaş,81,93
+2025,2025-01-19,Galatasaray,Fenerbahçe Beko,81,95
+2025,2025-01-20,Arel Üniversitesi Büyükçekmece,Anadolu Efes,91,89
+2025,2025-01-25,Beşiktaş Fibabanka,Tofaş,95,70
+2025,2025-01-25,Bursaspor Yörsan,Manisa BB,80,96
+2025,2025-01-25,Darüşşafaka Tekfen,Petkim Spor,83,64
+2025,2025-01-25,Pınar Karşıyaka,Bahçeşehir Koleji,65,80
+2025,2025-01-26,Arel Üniversitesi Büyükçekmece,Fenerbahçe Beko,73,78
+2025,2025-01-26,Galatasaray,Türk Telekom,73,78
+2025,2025-01-26,Mersin MSK,Yukatel Merkezefendi Basket,111,108
+2025,2025-01-27,Semt77 Yalovaspor,Anadolu Efes,83,110
+2025,2025-02-01,Bahçeşehir Koleji,Beşiktaş Fibabanka,85,90
+2025,2025-02-01,Petkim Spor,Mersin MSK,77,85
+2025,2025-02-01,Tofaş,Galatasaray,88,83
+2025,2025-02-01,Türk Telekom,Arel Üniversitesi Büyükçekmece,101,105
+2025,2025-02-02,Anadolu Efes,Bursaspor Yörsan,83,68
+2025,2025-02-02,Yukatel Merkezefendi Basket,Pınar Karşıyaka,95,71
+2025,2025-02-02,Manisa BB,Darüşşafaka Tekfen,86,96
+2025,2025-02-02,Fenerbahçe Beko,Semt77 Yalovaspor,100,94
+2025,2025-02-07,Mersin MSK,Pınar Karşıyaka,94,87
+2025,2025-02-08,Beşiktaş Fibabanka,Yukatel Merkezefendi Basket,102,77
+2025,2025-02-08,Bursaspor Yörsan,Fenerbahçe Beko,97,98
+2025,2025-02-08,Galatasaray,Bahçeşehir Koleji,87,84
+2025,2025-02-09,Arel Üniversitesi Büyükçekmece,Tofaş,88,83
+2025,2025-02-09,Darüşşafaka Tekfen,Anadolu Efes,67,83
+2025,2025-02-09,Semt77 Yalovaspor,Türk Telekom,93,96
+2025,2025-02-10,Petkim Spor,Manisa BB,80,89
+2025,2025-02-28,Pınar Karşıyaka,Beşiktaş Fibabanka,79,93
+2025,2025-02-28,Tofaş,Semt77 Yalovaspor,105,90
+2025,2025-03-01,Manisa BB,Mersin MSK,105,100
+2025,2025-03-01,Türk Telekom,Bursaspor Yörsan,76,93
+2025,2025-03-01,Fenerbahçe Beko,Darüşşafaka Tekfen,91,75
+2025,2025-03-02,Anadolu Efes,Petkim Spor,101,103
+2025,2025-03-02,Arel Üniversitesi Büyükçekmece,Bahçeşehir Koleji,102,93
+2025,2025-03-02,Yukatel Merkezefendi Basket,Galatasaray,98,96
+2025,2025-03-07,Semt77 Yalovaspor,Bahçeşehir Koleji,88,89
+2025,2025-03-08,Bursaspor Yörsan,Tofaş,98,93
+2025,2025-03-08,Darüşşafaka Tekfen,Türk Telekom,89,71
+2025,2025-03-08,Galatasaray,Pınar Karşıyaka,101,80
+2025,2025-03-09,Arel Üniversitesi Büyükçekmece,Yukatel Merkezefendi Basket,81,89
+2025,2025-03-09,Mersin MSK,Beşiktaş Fibabanka,93,99
+2025,2025-03-09,Petkim Spor,Fenerbahçe Beko,75,88
+2025,2025-03-10,Manisa BB,Anadolu Efes,72,83
+2025,2025-03-15,Beşiktaş Fibabanka,Galatasaray,92,77
+2025,2025-03-15,Pınar Karşıyaka,Arel Üniversitesi Büyükçekmece,83,94
+2025,2025-03-15,Fenerbahçe Beko,Manisa BB,77,73
+2025,2025-03-16,Bahçeşehir Koleji,Bursaspor Yörsan,92,67
+2025,2025-03-16,Yukatel Merkezefendi Basket,Semt77 Yalovaspor,99,93
+2025,2025-03-16,Tofaş,Darüşşafaka Tekfen,111,93
+2025,2025-03-16,Türk Telekom,Petkim Spor,85,75
+2025,2025-03-17,Anadolu Efes,Mersin MSK,102,83
+2025,2025-03-21,Darüşşafaka Tekfen,Bahçeşehir Koleji,84,88
+2025,2025-03-22,Arel Üniversitesi Büyükçekmece,Beşiktaş Fibabanka,88,89
+2025,2025-03-22,Manisa BB,Türk Telekom,87,89
+2025,2025-03-22,Mersin MSK,Galatasaray,89,73
+2025,2025-03-22,Petkim Spor,Tofaş,88,95
+2025,2025-03-23,Anadolu Efes,Fenerbahçe Beko,81,82
+2025,2025-03-23,Bursaspor Yörsan,Yukatel Merkezefendi Basket,98,90
+2025,2025-03-23,Semt77 Yalovaspor,Pınar Karşıyaka,78,75
+2025,2025-03-28,Beşiktaş Fibabanka,Semt77 Yalovaspor,103,82
+2025,2025-03-29,Yukatel Merkezefendi Basket,Darüşşafaka Tekfen,85,82
+2025,2025-03-29,Pınar Karşıyaka,Bursaspor Yörsan,82,78
+2025,2025-03-29,Tofaş,Manisa BB,98,106
+2025,2025-03-30,Galatasaray,Arel Üniversitesi Büyükçekmece,110,112
+2025,2025-03-30,Fenerbahçe Beko,Mersin MSK,101,93
+2025,2025-03-31,Türk Telekom,Anadolu Efes,90,100
+2025,2025-04-04,Darüşşafaka Tekfen,Pınar Karşıyaka,84,75
+2025,2025-04-05,Bursaspor Yörsan,Beşiktaş Fibabanka,91,121
+2025,2025-04-05,Manisa BB,Bahçeşehir Koleji,90,109
+2025,2025-04-05,Fenerbahçe Beko,Türk Telekom,94,85
+2025,2025-04-05,Semt77 Yalovaspor,Galatasaray,81,88
+2025,2025-04-06,Mersin MSK,Arel Üniversitesi Büyükçekmece,63,66
+2025,2025-04-06,Petkim Spor,Yukatel Merkezefendi Basket,82,78
+2025,2025-04-07,Anadolu Efes,Tofaş,97,72
+2025,2025-04-09,Bahçeşehir Koleji,Petkim Spor,77,75
+2025,2025-04-11,Beşiktaş Fibabanka,Darüşşafaka Tekfen,88,77
+2025,2025-04-12,Arel Üniversitesi Büyükçekmece,Semt77 Yalovaspor,89,91
+2025,2025-04-12,Galatasaray,Bursaspor Yörsan,95,89
+2025,2025-04-12,Türk Telekom,Mersin MSK,94,80
+2025,2025-04-13,Yukatel Merkezefendi Basket,Manisa BB,92,78
+2025,2025-04-13,Pınar Karşıyaka,Petkim Spor,93,90
+2025,2025-04-13,Tofaş,Fenerbahçe Beko,88,89
+2025,2025-04-14,Bahçeşehir Koleji,Anadolu Efes,82,85
+2025,2025-04-18,Anadolu Efes,Yukatel Merkezefendi Basket,97,100
+2025,2025-04-18,Fenerbahçe Beko,Bahçeşehir Koleji,95,80
+2025,2025-04-19,Bursaspor Yörsan,Arel Üniversitesi Büyükçekmece,68,89
+2025,2025-04-19,Darüşşafaka Tekfen,Galatasaray,94,87
+2025,2025-04-19,Manisa BB,Pınar Karşıyaka,100,79
+2025,2025-04-20,Mersin MSK,Semt77 Yalovaspor,78,73
+2025,2025-04-20,Petkim Spor,Beşiktaş Fibabanka,73,96
+2025,2025-04-21,Türk Telekom,Tofaş,86,72
+2025,2025-04-26,Bahçeşehir Koleji,Türk Telekom,79,74
+2025,2025-04-26,Beşiktaş Fibabanka,Manisa BB,82,80
+2025,2025-04-26,Arel Üniversitesi Büyükçekmece,Darüşşafaka Tekfen,89,86
+2025,2025-04-27,Galatasaray,Petkim Spor,81,86
+2025,2025-04-27,Tofaş,Mersin MSK,87,65
+2025,2025-04-27,Semt77 Yalovaspor,Bursaspor Yörsan,75,95
+2025,2025-05-02,Yukatel Merkezefendi Basket,Fenerbahçe Beko,79,63
+2025,2025-05-02,Manisa BB,Galatasaray,94,75
+2025,2025-05-03,Mersin MSK,Bursaspor Yörsan,89,82
+2025,2025-05-03,Petkim Spor,Arel Üniversitesi Büyükçekmece,83,82
+2025,2025-05-03,Tofaş,Bahçeşehir Koleji,75,86
+2025,2025-05-04,Darüşşafaka Tekfen,Semt77 Yalovaspor,77,84
+2025,2025-05-05,Türk Telekom,Yukatel Merkezefendi Basket,64,78
+2025,2025-05-06,Fenerbahçe Beko,Pınar Karşıyaka,78,67
+2025,2025-05-09,Bahçeşehir Koleji,Mersin MSK,59,60
+2025,2025-05-10,Beşiktaş Fibabanka,Fenerbahçe Beko,72,62
+2025,2025-05-10,Bursaspor Yörsan,Darüşşafaka Tekfen,98,82
+2025,2025-05-10,Arel Üniversitesi Büyükçekmece,Manisa BB,84,107
+2025,2025-05-11,Yukatel Merkezefendi Basket,Tofaş,92,94
+2025,2025-05-11,Pınar Karşıyaka,Türk Telekom,76,73
+2025,2025-05-11,Semt77 Yalovaspor,Petkim Spor,78,87
+2025,2025-05-14,Pınar Karşıyaka,Anadolu Efes,77,95
+2025,2025-05-16,Türk Telekom,Beşiktaş Fibabanka,93,75
+2025,2025-05-17,Anadolu Efes,Arel Üniversitesi Büyükçekmece,76,65
+2025,2025-05-17,Petkim Spor,Bursaspor Yörsan,86,95
+2025,2025-05-17,Tofaş,Pınar Karşıyaka,90,76
+2025,2025-05-17,Fenerbahçe Beko,Galatasaray,94,70
+2025,2025-05-18,Manisa BB,Semt77 Yalovaspor,107,89
+2025,2025-05-18,Mersin MSK,Darüşşafaka Tekfen,105,89
+2025,2025-05-19,Bahçeşehir Koleji,Yukatel Merkezefendi Basket,112,76
+2025,2025-05-20,Galatasaray,Anadolu Efes,53,87
+2025,2025-05-24,Anadolu Efes,Beşiktaş Fibabanka,90,87
+2025,2025-05-24,Bursaspor Yörsan,Türk Telekom,70,74
+2025,2025-05-24,Galatasaray,Arel Üniversitesi Büyükçekmece,94,90
+2025,2025-05-26,Arel Üniversitesi Büyükçekmece,Türk Telekom,73,84
+2025,2025-05-29,Tofaş,Bahçeşehir Koleji,94,80
+2025,2025-05-29,Fenerbahçe Beko,Türk Telekom,89,68
+2025,2025-05-30,Anadolu Efes,Mersin MSK,92,71
+2025,2025-05-30,Beşiktaş Fibabanka,Galatasaray,91,75
+2025,2025-05-31,Bahçeşehir Koleji,Tofaş,75,65
+2025,2025-05-31,Türk Telekom,Fenerbahçe Beko,85,77
+2025,2025-06-01,Galatasaray,Beşiktaş Fibabanka,85,107
+2025,2025-06-01,Mersin MSK,Anadolu Efes,81,84
+2025,2025-06-02,Tofaş,Bahçeşehir Koleji,92,96
+2025,2025-06-02,Fenerbahçe Beko,Türk Telekom,101,94
+2025,2025-06-05,Fenerbahçe Beko,Bahçeşehir Koleji,93,76
+2025,2025-06-06,Beşiktaş Fibabanka,Anadolu Efes,87,90
+2025,2025-06-07,Fenerbahçe Beko,Bahçeşehir Koleji,91,89
+2025,2025-06-08,Beşiktaş Fibabanka,Anadolu Efes,97,70
+2025,2025-06-09,Bahçeşehir Koleji,Fenerbahçe Beko,84,93
+2025,2025-06-10,Anadolu Efes,Beşiktaş Fibabanka,94,87
+2025,2025-06-12,Anadolu Efes,Beşiktaş Fibabanka,64,75
+2025,2025-06-14,Beşiktaş Fibabanka,Anadolu Efes,82,75
+2025,2025-06-17,Fenerbahçe Beko,Beşiktaş Fibabanka,94,76
+2025,2025-06-19,Fenerbahçe Beko,Beşiktaş Fibabanka,84,76
+2025,2025-06-21,Beşiktaş Fibabanka,Fenerbahçe Beko,98,77
+2025,2025-06-23,Beşiktaş Fibabanka,Fenerbahçe Beko,87,91
+2025,2025-06-25,Fenerbahçe Beko,Beşiktaş Fibabanka,84,68
+2026,2025-09-26,Anadolu Efes,Esenler Erokspor,90,76
+2026,2025-09-27,Bahçeşehir Koleji,Galatasaray,93,86
+2026,2025-09-27,Beşiktaş Gain,Türk Telekom,77,72
+2026,2025-09-27,Tofaş,Fenerbahçe Beko,80,78
+2026,2025-09-28,Glint Manisa,Mersin MSK,68,87
+2026,2025-09-28,Petkim Spor,Pınar Karşıyaka,85,73
+2026,2025-09-28,Trabzonspor,Arel Üniversitesi Büyükçekmece,94,76
+2026,2025-09-29,Yukatel Merkezefendi Basket,Bursaspor Yörsan,75,65
+2026,2025-10-03,Galatasaray,Tofaş,93,91
+2026,2025-10-04,Esenler Erokspor,Trabzonspor,67,72
+2026,2025-10-04,Mersin MSK,Beşiktaş Gain,86,99
+2026,2025-10-04,Türk Telekom,Bahçeşehir Koleji,98,102
+2026,2025-10-05,Bursaspor Yörsan,Anadolu Efes,73,93
+2026,2025-10-05,Arel Üniversitesi Büyükçekmece,Glint Manisa,69,89
+2026,2025-10-05,Pınar Karşıyaka,Yukatel Merkezefendi Basket,76,69
+2026,2025-10-06,Fenerbahçe Beko,Petkim Spor,105,83
+2026,2025-10-10,Beşiktaş Gain,Arel Üniversitesi Büyükçekmece,100,76
+2026,2025-10-11,Bahçeşehir Koleji,Mersin MSK,72,69
+2026,2025-10-11,Tofaş,Türk Telekom,85,73
+2026,2025-10-11,Trabzonspor,Bursaspor Yörsan,79,85
+2026,2025-10-12,Anadolu Efes,Yukatel Merkezefendi Basket,90,72
+2026,2025-10-12,Petkim Spor,Galatasaray,75,80
+2026,2025-10-12,Fenerbahçe Beko,Pınar Karşıyaka,87,73
+2026,2025-10-13,Glint Manisa,Esenler Erokspor,75,95
+2026,2025-10-17,Arel Üniversitesi Büyükçekmece,Bahçeşehir Koleji,81,96
+2026,2025-10-18,Bursaspor Yörsan,Glint Manisa,84,69
+2026,2025-10-18,Esenler Erokspor,Beşiktaş Gain,80,84
+2026,2025-10-18,Türk Telekom,Petkim Spor,85,61
+2026,2025-10-19,Yukatel Merkezefendi Basket,Trabzonspor,84,75
+2026,2025-10-19,Galatasaray,Fenerbahçe Beko,76,85
+2026,2025-10-19,Mersin MSK,Tofaş,84,80
+2026,2025-10-20,Pınar Karşıyaka,Anadolu Efes,87,101
+2026,2025-10-25,Bahçeşehir Koleji,Esenler Erokspor,65,83
+2026,2025-10-25,Beşiktaş Gain,Bursaspor Yörsan,88,70
+2026,2025-10-25,Glint Manisa,Yukatel Merkezefendi Basket,88,79
+2026,2025-10-25,Tofaş,Arel Üniversitesi Büyükçekmece,91,70
+2026,2025-10-26,Galatasaray,Pınar Karşıyaka,103,83
+2026,2025-10-26,Petkim Spor,Mersin MSK,90,86
+2026,2025-10-26,Trabzonspor,Anadolu Efes,74,81
+2026,2025-10-26,Fenerbahçe Beko,Türk Telekom,92,84
+2026,2025-10-31,Esenler Erokspor,Tofaş,92,70
+2026,2025-11-01,Bursaspor Yörsan,Bahçeşehir Koleji,75,77
+2026,2025-11-01,Yukatel Merkezefendi Basket,Beşiktaş Gain,77,95
+2026,2025-11-01,Türk Telekom,Galatasaray,83,81
+2026,2025-11-02,Arel Üniversitesi Büyükçekmece,Petkim Spor,85,89
+2026,2025-11-02,Pınar Karşıyaka,Trabzonspor,69,85
+2026,2025-11-02,Mersin MSK,Fenerbahçe Beko,78,87
+2026,2025-11-03,Anadolu Efes,Glint Manisa,104,72
+2026,2025-11-08,Bahçeşehir Koleji,Yukatel Merkezefendi Basket,85,67
+2026,2025-11-08,Tofaş,Bursaspor Yörsan,84,70
+2026,2025-11-08,Türk Telekom,Pınar Karşıyaka,111,59
+2026,2025-11-08,Fenerbahçe Beko,Arel Üniversitesi Büyükçekmece,91,87
+2026,2025-11-09,Beşiktaş Gain,Anadolu Efes,78,69
+2026,2025-11-09,Galatasaray,Mersin MSK,85,79
+2026,2025-11-09,Glint Manisa,Trabzonspor,82,93
+2026,2025-11-09,Petkim Spor,Esenler Erokspor,70,79
+2026,2025-11-14,Arel Üniversitesi Büyükçekmece,Galatasaray,81,84
+2026,2025-11-15,Bursaspor Yörsan,Petkim Spor,76,74
+2026,2025-11-15,Pınar Karşıyaka,Glint Manisa,69,80
+2026,2025-11-15,Mersin MSK,Türk Telekom,82,96
+2026,2025-11-16,Anadolu Efes,Bahçeşehir Koleji,75,78
+2026,2025-11-16,Yukatel Merkezefendi Basket,Tofaş,78,72
+2026,2025-11-16,Esenler Erokspor,Fenerbahçe Beko,80,94
+2026,2025-11-16,Trabzonspor,Beşiktaş Gain,84,98
+2026,2025-11-21,Mersin MSK,Pınar Karşıyaka,92,87
+2026,2025-11-22,Bahçeşehir Koleji,Trabzonspor,91,77
+2026,2025-11-22,Beşiktaş Gain,Glint Manisa,79,65
+2026,2025-11-22,Türk Telekom,Arel Üniversitesi Büyükçekmece,89,82
+2026,2025-11-23,Galatasaray,Esenler Erokspor,88,76
+2026,2025-11-23,Petkim Spor,Yukatel Merkezefendi Basket,73,81
+2026,2025-11-23,Tofaş,Anadolu Efes,86,79
+2026,2025-11-23,Fenerbahçe Beko,Bursaspor Yörsan,92,84
+2026,2025-12-05,Trabzonspor,Tofaş,92,87
+2026,2025-12-06,Bursaspor Yörsan,Galatasaray,91,87
+2026,2025-12-06,Arel Üniversitesi Büyükçekmece,Mersin MSK,88,77
+2026,2025-12-06,Glint Manisa,Bahçeşehir Koleji,70,77
+2026,2025-12-07,Anadolu Efes,Petkim Spor,92,96
+2026,2025-12-07,Yukatel Merkezefendi Basket,Fenerbahçe Beko,64,87
+2026,2025-12-07,Esenler Erokspor,Türk Telekom,61,67
+2026,2025-12-07,Pınar Karşıyaka,Beşiktaş Gain,73,86
+2026,2025-12-12,Galatasaray,Yukatel Merkezefendi Basket,98,89
+2026,2025-12-13,Bahçeşehir Koleji,Beşiktaş Gain,88,95
+2026,2025-12-13,Tofaş,Glint Manisa,80,62
+2026,2025-12-13,Türk Telekom,Bursaspor Yörsan,101,74
+2026,2025-12-14,Mersin MSK,Esenler Erokspor,83,88
+2026,2025-12-14,Petkim Spor,Trabzonspor,91,105
+2026,2025-12-14,Fenerbahçe Beko,Anadolu Efes,97,94
+2026,2025-12-15,Arel Üniversitesi Büyükçekmece,Pınar Karşıyaka,83,87
+2026,2025-12-20,Beşiktaş Gain,Tofaş,73,72
+2026,2025-12-20,Pınar Karşıyaka,Bahçeşehir Koleji,71,74
+2026,2025-12-20,Trabzonspor,Fenerbahçe Beko,99,73
+2026,2025-12-21,Anadolu Efes,Galatasaray,92,84
+2026,2025-12-21,Bursaspor Yörsan,Mersin MSK,99,88
+2026,2025-12-21,Yukatel Merkezefendi Basket,Türk Telekom,89,93
+2026,2025-12-21,Glint Manisa,Petkim Spor,101,104
+2026,2025-12-22,Esenler Erokspor,Arel Üniversitesi Büyükçekmece,86,65
+2026,2025-12-26,Tofaş,Bahçeşehir Koleji,92,82
+2026,2025-12-27,Galatasaray,Trabzonspor,89,101
+2026,2025-12-27,Mersin MSK,Yukatel Merkezefendi Basket,110,92
+2026,2025-12-27,Türk Telekom,Anadolu Efes,75,70
+2026,2025-12-27,Fenerbahçe Beko,Glint Manisa,93,79
+2026,2025-12-28,Arel Üniversitesi Büyükçekmece,Bursaspor Yörsan,91,88
+2026,2025-12-28,Esenler Erokspor,Pınar Karşıyaka,97,94
+2026,2025-12-28,Petkim Spor,Beşiktaş Gain,72,75
+2026,2026-01-02,Pınar Karşıyaka,Tofaş,107,101
+2026,2026-01-03,Bahçeşehir Koleji,Petkim Spor,100,60
+2026,2026-01-03,Bursaspor Yörsan,Esenler Erokspor,77,105
+2026,2026-01-03,Trabzonspor,Türk Telekom,92,84
+2026,2026-01-04,Anadolu Efes,Mersin MSK,93,80
+2026,2026-01-04,Beşiktaş Gain,Fenerbahçe Beko,87,101
+2026,2026-01-04,Yukatel Merkezefendi Basket,Arel Üniversitesi Büyükçekmece,104,97
+2026,2026-01-04,Glint Manisa,Galatasaray,86,75
+2026,2026-01-10,Bursaspor Yörsan,Pınar Karşıyaka,86,84
+2026,2026-01-10,Esenler Erokspor,Yukatel Merkezefendi Basket,82,76
+2026,2026-01-10,Galatasaray,Beşiktaş Gain,89,73
+2026,2026-01-10,Türk Telekom,Glint Manisa,86,74
+2026,2026-01-11,Mersin MSK,Trabzonspor,79,82
+2026,2026-01-11,Petkim Spor,Tofaş,76,82
+2026,2026-01-11,Fenerbahçe Beko,Bahçeşehir Koleji,89,58
+2026,2026-01-12,Arel Üniversitesi Büyükçekmece,Anadolu Efes,85,87
+2026,2026-01-16,Bursaspor Yörsan,Yukatel Merkezefendi Basket,103,107
+2026,2026-01-17,Arel Üniversitesi Büyükçekmece,Trabzonspor,78,88
+2026,2026-01-17,Esenler Erokspor,Anadolu Efes,90,79
+2026,2026-01-17,Galatasaray,Bahçeşehir Koleji,82,72
+2026,2026-01-18,Pınar Karşıyaka,Petkim Spor,103,91
+2026,2026-01-18,Mersin MSK,Glint Manisa,81,77
+2026,2026-01-18,Türk Telekom,Beşiktaş Gain,87,84
+2026,2026-01-18,Fenerbahçe Beko,Tofaş,90,82
+2026,2026-01-23,Glint Manisa,Arel Üniversitesi Büyükçekmece,79,71
+2026,2026-01-24,Bahçeşehir Koleji,Türk Telekom,82,73
+2026,2026-01-24,Beşiktaş Gain,Mersin MSK,84,59
+2026,2026-01-24,Tofaş,Galatasaray,78,91
+2026,2026-01-25,Anadolu Efes,Bursaspor Yörsan,95,80
+2026,2026-01-25,Petkim Spor,Fenerbahçe Beko,70,78
+2026,2026-01-25,Trabzonspor,Esenler Erokspor,90,73
+2026,2026-01-26,Yukatel Merkezefendi Basket,Pınar Karşıyaka,83,81
+2026,2026-01-30,Arel Üniversitesi Büyükçekmece,Beşiktaş Gain,62,79
+2026,2026-01-31,Pınar Karşıyaka,Fenerbahçe Beko,55,91
+2026,2026-01-31,Mersin MSK,Bahçeşehir Koleji,87,80
+2026,2026-01-31,Türk Telekom,Tofaş,95,78
+2026,2026-02-01,Yukatel Merkezefendi Basket,Anadolu Efes,87,80
+2026,2026-02-01,Esenler Erokspor,Glint Manisa,87,79
+2026,2026-02-01,Galatasaray,Petkim Spor,90,61
+2026,2026-02-02,Bursaspor Yörsan,Trabzonspor,75,83
+2026,2026-02-07,Bahçeşehir Koleji,Arel Üniversitesi Büyükçekmece,81,58
+2026,2026-02-07,Beşiktaş Gain,Esenler Erokspor,88,68
+2026,2026-02-07,Tofaş,Mersin MSK,83,88
+2026,2026-02-07,Trabzonspor,Yukatel Merkezefendi Basket,91,76
+2026,2026-02-08,Anadolu Efes,Pınar Karşıyaka,98,81
+2026,2026-02-08,Glint Manisa,Bursaspor Yörsan,94,76
+2026,2026-02-08,Petkim Spor,Türk Telekom,86,77
+2026,2026-02-08,Fenerbahçe Beko,Galatasaray,79,77
+2026,2026-02-13,Yukatel Merkezefendi Basket,Glint Manisa,77,93
+2026,2026-02-14,Bursaspor Yörsan,Beşiktaş Gain,61,88
+2026,2026-02-14,Arel Üniversitesi Büyükçekmece,Tofaş,81,91
+2026,2026-02-14,Esenler Erokspor,Bahçeşehir Koleji,60,72
+2026,2026-02-15,Anadolu Efes,Trabzonspor,99,87
+2026,2026-02-15,Pınar Karşıyaka,Galatasaray,72,82
+2026,2026-02-15,Mersin MSK,Petkim Spor,104,103
+2026,2026-02-15,Türk Telekom,Fenerbahçe Beko,76,88
+2026,2026-03-06,Beşiktaş Gain,Yukatel Merkezefendi Basket,99,74
+2026,2026-03-07,Bahçeşehir Koleji,Bursaspor Yörsan,100,61
+2026,2026-03-07,Galatasaray,Türk Telekom,90,93
+2026,2026-03-07,Petkim Spor,Arel Üniversitesi Büyükçekmece,95,104
+2026,2026-03-08,Tofaş,Esenler Erokspor,81,91
+2026,2026-03-08,Trabzonspor,Pınar Karşıyaka,89,79
+2026,2026-03-08,Fenerbahçe Beko,Mersin MSK,91,78
+2026,2026-03-09,Glint Manisa,Anadolu Efes,76,85
+2026,2026-03-13,Yukatel Merkezefendi Basket,Bahçeşehir Koleji,65,79
+2026,2026-03-14,Esenler Erokspor,Petkim Spor,74,57
+2026,2026-03-14,Pınar Karşıyaka,Türk Telekom,75,85
+2026,2026-03-14,Trabzonspor,Glint Manisa,96,92
+2026,2026-03-15,Anadolu Efes,Beşiktaş Gain,89,80
+2026,2026-03-15,Bursaspor Yörsan,Tofaş,113,115
+2026,2026-03-15,Arel Üniversitesi Büyükçekmece,Fenerbahçe Beko,85,91
+2026,2026-03-15,Mersin MSK,Galatasaray,114,76
+2026,2026-03-21,Bahçeşehir Koleji,Anadolu Efes,85,76
+2026,2026-03-21,Galatasaray,Arel Üniversitesi Büyükçekmece,98,94
+2026,2026-03-21,Tofaş,Yukatel Merkezefendi Basket,88,93
+2026,2026-03-22,Beşiktaş Gain,Trabzonspor,86,80
+2026,2026-03-22,Glint Manisa,Pınar Karşıyaka,92,78
+2026,2026-03-22,Türk Telekom,Mersin MSK,111,71
+2026,2026-03-22,Fenerbahçe Beko,Esenler Erokspor,88,94
+2026,2026-03-23,Petkim Spor,Bursaspor Yörsan,91,82
+2026,2026-03-27,Arel Üniversitesi Büyükçekmece,Türk Telekom,87,90
+2026,2026-03-27,Glint Manisa,Beşiktaş Gain,70,102
+2026,2026-03-27,Trabzonspor,Bahçeşehir Koleji,71,81
+2026,2026-03-28,Yukatel Merkezefendi Basket,Petkim Spor,92,80
+2026,2026-03-28,Esenler Erokspor,Galatasaray,85,86
+2026,2026-03-29,Anadolu Efes,Tofaş,92,82
+2026,2026-03-29,Bursaspor Yörsan,Fenerbahçe Beko,89,83
+2026,2026-03-29,Pınar Karşıyaka,Mersin MSK,92,87
+2026,2026-04-04,Mersin MSK,Arel Üniversitesi Büyükçekmece,87,94
+2026,2026-04-04,Tofaş,Trabzonspor,71,91
+2026,2026-04-04,Fenerbahçe Beko,Yukatel Merkezefendi Basket,82,69
+2026,2026-04-05,Galatasaray,Bursaspor Yörsan,92,70
+2026,2026-04-05,Petkim Spor,Anadolu Efes,60,85
+2026,2026-04-06,Bahçeşehir Koleji,Glint Manisa,112,105
+2026,2026-04-06,Beşiktaş Gain,Pınar Karşıyaka,92,86
+2026,2026-04-11,Beşiktaş Gain,Bahçeşehir Koleji,87,80
+2026,2026-04-11,Esenler Erokspor,Mersin MSK,88,78
+2026,2026-04-11,Pınar Karşıyaka,Arel Üniversitesi Büyükçekmece,96,87
+2026,2026-04-12,Bursaspor Yörsan,Türk Telekom,92,94
+2026,2026-04-12,Glint Manisa,Tofaş,100,96
+2026,2026-04-12,Trabzonspor,Petkim Spor,84,90
+2026,2026-04-13,Anadolu Efes,Fenerbahçe Beko,73,89
+2026,2026-04-15,Türk Telekom,Esenler Erokspor,93,84
+2026,2026-04-17,Tofaş,Beşiktaş Gain,84,98
+2026,2026-04-18,Bahçeşehir Koleji,Pınar Karşıyaka,74,88
+2026,2026-04-18,Mersin MSK,Bursaspor Yörsan,84,86
+2026,2026-04-18,Türk Telekom,Yukatel Merkezefendi Basket,91,82
+2026,2026-04-19,Arel Üniversitesi Büyükçekmece,Esenler Erokspor,67,79
+2026,2026-04-19,Petkim Spor,Glint Manisa,100,87
+2026,2026-04-19,Fenerbahçe Beko,Trabzonspor,93,90
+2026,2026-04-20,Galatasaray,Anadolu Efes,80,87
+2026,2026-04-23,Yukatel Merkezefendi Basket,Galatasaray,80,90
+2026,2026-04-24,Glint Manisa,Fenerbahçe Beko,78,82
+2026,2026-04-25,Anadolu Efes,Türk Telekom,101,91
+2026,2026-04-25,Bahçeşehir Koleji,Tofaş,78,76
+2026,2026-04-26,Bursaspor Yörsan,Arel Üniversitesi Büyükçekmece,91,72
+2026,2026-04-26,Pınar Karşıyaka,Esenler Erokspor,68,67
+2026,2026-04-26,Trabzonspor,Galatasaray,79,69
+2026,2026-04-27,Yukatel Merkezefendi Basket,Mersin MSK,101,93
+2026,2026-05-01,Petkim Spor,Bahçeşehir Koleji,76,95
+2026,2026-05-02,Esenler Erokspor,Bursaspor Yörsan,82,83
+2026,2026-05-02,Galatasaray,Glint Manisa,87,91
+2026,2026-05-02,Mersin MSK,Anadolu Efes,86,88
+2026,2026-05-03,Arel Üniversitesi Büyükçekmece,Yukatel Merkezefendi Basket,87,98
+2026,2026-05-03,Tofaş,Pınar Karşıyaka,87,78
+2026,2026-05-03,Türk Telekom,Trabzonspor,81,72
+2026,2026-05-05,Beşiktaş Gain,Petkim Spor,81,69
+2026,2026-05-08,Anadolu Efes,Arel Üniversitesi Büyükçekmece,113,79
+2026,2026-05-10,Beşiktaş Gain,Galatasaray,82,89
+2026,2026-05-10,Yukatel Merkezefendi Basket,Esenler Erokspor,69,70
+2026,2026-05-10,Pınar Karşıyaka,Bursaspor Yörsan,84,82
+2026,2026-05-10,Glint Manisa,Türk Telekom,83,75
+2026,2026-05-10,Tofaş,Petkim Spor,73,71
+2026,2026-05-10,Trabzonspor,Mersin MSK,90,80
+2026,2026-05-13,Fenerbahçe Beko,Beşiktaş Gain,72,85
+2026,2026-05-16,Bahçeşehir Koleji,Fenerbahçe Beko,86,96
+2026,2026-05-26,Bahçeşehir Koleji,Trabzonspor,91,65
+2026,2026-05-26,Beşiktaş J.K.,Galatasaray,108,83
+2026,2026-05-27,Anadolu Efes,Türk Telekom,86,75
+2026,2026-05-27,Fenerbahçe Beko,Esenler Erokspor,94,72
+2026,2026-05-28,Galatasaray,Beşiktaş J.K.,78,75
+2026,2026-05-28,Trabzonspor,Bahçeşehir Koleji,78,94
+2026,2026-05-29,Esenler Erokspor,Fenerbahçe Beko,73,96
+2026,2026-05-29,Türk Telekom,Anadolu Efes,70,77
+2026,2026-05-30,Beşiktaş J.K.,Galatasaray,71,68
+2026,2026-06-01,Fenerbahçe Beko,Anadolu Efes,60,59
+2026,2026-06-02,Beşiktaş J.K.,Bahçeşehir Koleji,82,79
+2026,2026-06-03,Fenerbahçe Beko,Anadolu Efes,73,72
+2026,2026-06-04,Beşiktaş J.K.,Bahçeşehir Koleji,79,101
+2026,2026-06-05,Anadolu Efes,Fenerbahçe Beko,102,93
+2026,2026-06-06,Bahçeşehir Koleji,Beşiktaş J.K.,98,95
+2026,2026-06-07,Anadolu Efes,Fenerbahçe Beko,93,102
+2026,2026-06-08,Bahçeşehir Koleji,Beşiktaş J.K.,71,73
+2026,2026-06-10,Beşiktaş J.K.,Bahçeşehir Koleji,80,71
+2026,2026-06-13,Fenerbahçe Beko,Beşiktaş J.K.,80,88
+2026,2026-06-15,Fenerbahçe Beko,Beşiktaş J.K.,93,68
+2026,2026-06-17,Beşiktaş J.K.,Fenerbahçe Beko,71,82
+2026,2026-06-19,Beşiktaş J.K.,Fenerbahçe Beko,75,77
+2027,2026-09-25,Tofaş,Pizzabulls Bordo Bandırma,90,89
+2027,2026-09-26,Galatasaray,Çayırova Belediyespor,102,79
+2027,2026-09-26,Petkim Spor,Yukatel Denizli Basket,85,81
+2027,2026-09-26,Türk Telekom,Pınar Karşıyaka,73,72
+2027,2026-09-27,Anadolu Efes,Beşiktaş J.K.,95,81
+2027,2026-09-27,Bahçeşehir Koleji,Fenerbahçe Beko,98,83
+2027,2026-09-27,Trabzonspor,Bursaspor Yörsan,82,76
+2027,2026-09-28,Biotekno Körfez Basket,Safiport Erokspor,88,79
+2027,2026-10-02,Pınar Karşıyaka,Galatasaray,78,71
+2027,2026-10-03,Bursaspor Yörsan,Türk Telekom,69,78
+2027,2026-10-03,Yukatel Denizli Basket,Tofaş,101,87
+2027,2026-10-03,Safiport Erokspor,Petkim Spor,96,87
+2027,2026-10-04,Pizzabulls Bordo Bandırma,Anadolu Efes,79,85
+2027,2026-10-04,Çayırova Belediyespor,Bahçeşehir Koleji,76,84
+2027,2026-10-04,Fenerbahçe Beko,Biotekno Körfez Basket,85,84
+2027,2026-10-05,Beşiktaş J.K.,Trabzonspor,90,81
+2027,2026-10-10,Bahçeşehir Koleji,Pınar Karşıyaka,92,82
+2027,2026-10-10,Çayırova Belediyespor,Fenerbahçe Beko,85,100
+2027,2026-10-10,Petkim Spor,Biotekno Körfez Basket,90,91
+2027,2026-10-10,Tofaş,Safiport Erokspor,79,87
+2027,2026-10-11,Anadolu Efes,Yukatel Denizli Basket,85,76
+2027,2026-10-11,Trabzonspor,Pizzabulls Bordo Bandırma,83,80
+2027,2026-10-11,Türk Telekom,Beşiktaş J.K.,88,63
+2027,2026-10-12,Galatasaray,Bursaspor Yörsan,88,93
+2027,2026-10-16,Pınar Karşıyaka,Çayırova Belediyespor,95,79
+2027,2026-10-17,Pizzabulls Bordo Bandırma,Türk Telekom,79,66
+2027,2026-10-17,Bursaspor Yörsan,Bahçeşehir Koleji,80,90
+2027,2026-10-17,Biotekno Körfez Basket,Tofaş,69,71
+2027,2026-10-18,Yukatel Denizli Basket,Trabzonspor,70,75
+2027,2026-10-18,Fenerbahçe Beko,Petkim Spor,77,82
+2027,2026-10-18,Beşiktaş J.K.,Galatasaray,83,80
+2027,2026-10-19,Safiport Erokspor,Anadolu Efes,73,70
+2027,2026-10-23,Çayırova Belediyespor,Bursaspor Yörsan,83,64
+2027,2026-10-24,Bahçeşehir Koleji,Beşiktaş J.K.,100,96
+2027,2026-10-24,Trabzonspor,Safiport Erokspor,90,93
+2027,2026-10-24,Türk Telekom,Yukatel Denizli Basket,97,76
+2027,2026-10-25,Anadolu Efes,Biotekno Körfez Basket,93,77
+2027,2026-10-25,Pınar Karşıyaka,Fenerbahçe Beko,72,97
+2027,2026-10-25,Galatasaray,Pizzabulls Bordo Bandırma,102,68
+2027,2026-10-25,Tofaş,Petkim Spor,72,74
+2027,2026-10-31,Pizzabulls Bordo Bandırma,Bahçeşehir Koleji,103,88
+2027,2026-10-31,Yukatel Denizli Basket,Galatasaray,74,87
+2027,2026-10-31,Biotekno Körfez Basket,Trabzonspor,83,89
+2027,2026-11-01,Bursaspor Yörsan,Pınar Karşıyaka,83,86
+2027,2026-11-01,Safiport Erokspor,Türk Telekom,71,89
+2027,2026-11-01,Fenerbahçe Beko,Tofaş,88,77
+2027,2026-11-02,Beşiktaş J.K.,Çayırova Belediyespor,93,76
+2027,2026-11-02,Petkim Spor,Anadolu Efes,77,87
+2027,2026-11-07,Bursaspor Yörsan,Fenerbahçe Beko,59,78
+2027,2026-11-07,Çayırova Belediyespor,Pizzabulls Bordo Bandırma,95,78
+2027,2026-11-07,Trabzonspor,Petkim Spor,81,91
+2027,2026-11-07,Türk Telekom,Biotekno Körfez Basket,94,82
+2027,2026-11-08,Anadolu Efes,Tofaş,87,93
+2027,2026-11-08,Bahçeşehir Koleji,Yukatel Denizli Basket,97,86
+2027,2026-11-08,Galatasaray,Safiport Erokspor,90,81
+2027,2026-11-09,Pınar Karşıyaka,Beşiktaş J.K.,84,83
+2027,2026-11-14,Pizzabulls Bordo Bandırma,Pınar Karşıyaka,83,75
+2027,2026-11-14,Biotekno Körfez Basket,Galatasaray,82,81
+2027,2026-11-14,Petkim Spor,Türk Telekom,88,84
+2027,2026-11-14,Tofaş,Trabzonspor,75,61
+2027,2026-11-15,Beşiktaş J.K.,Bursaspor Yörsan,76,71
+2027,2026-11-15,Yukatel Denizli Basket,Çayırova Belediyespor,101,98
+2027,2026-11-15,Safiport Erokspor,Bahçeşehir Koleji,57,93
+2027,2026-11-15,Fenerbahçe Beko,Anadolu Efes,77,75
+2027,2026-11-21,Bahçeşehir Koleji,Biotekno Körfez Basket,114,78
+2027,2026-11-21,Bursaspor Yörsan,Pizzabulls Bordo Bandırma,85,89
+2027,2026-11-21,Pınar Karşıyaka,Yukatel Denizli Basket,82,79
+2027,2026-11-21,Türk Telekom,Tofaş,95,78
+2027,2026-11-22,Beşiktaş J.K.,Fenerbahçe Beko,92,88
+2027,2026-11-22,Çayırova Belediyespor,Safiport Erokspor,85,78
+2027,2026-11-22,Galatasaray,Petkim Spor,81,64
+2027,2026-11-22,Trabzonspor,Anadolu Efes,70,77
+2027,2026-12-05,Yukatel Denizli Basket,Bursaspor Yörsan,96,94
+2027,2026-12-05,Safiport Erokspor,Pınar Karşıyaka,89,92
+2027,2026-12-05,Petkim Spor,Bahçeşehir Koleji,86,91
+2027,2026-12-05,Tofaş,Galatasaray,59,68
+2027,2026-12-06,Anadolu Efes,Türk Telekom,86,79
+2027,2026-12-06,Biotekno Körfez Basket,Çayırova Belediyespor,94,89
+2027,2026-12-06,Fenerbahçe Beko,Trabzonspor,105,74
+2027,2026-12-07,Pizzabulls Bordo Bandırma,Beşiktaş J.K.,80,87
+2027,2026-12-11,Çayırova Belediyespor,Petkim Spor,88,81
+2027,2026-12-12,Bahçeşehir Koleji,Tofaş,98,93
+2027,2026-12-12,Pizzabulls Bordo Bandırma,Fenerbahçe Beko,91,101
+2027,2026-12-12,Galatasaray,Anadolu Efes,63,84
+2027,2026-12-12,Pınar Karşıyaka,Biotekno Körfez Basket,66,79
+2027,2026-12-13,Beşiktaş J.K.,Yukatel Denizli Basket,76,71
+2027,2026-12-13,Bursaspor Yörsan,Safiport Erokspor,87,81
+2027,2026-12-13,Türk Telekom,Trabzonspor,99,82
+2027,2026-12-18,Trabzonspor,Galatasaray,80,78
