@@ -53,7 +53,8 @@ def polymarket():
     say(f"sports list entries: {len(sports)}   matching Turkey/BSL: {len(hits)}")
     for s in hits[:6]:
         say(f"   {s}")
-    series = [str(s.get("series")) for s in hits if s.get("series")]
+    series = [str(s.get("series")) for s in hits if s.get("series") and str(s.get("sport")) == "bkbsl"]
+    say(f"using ONLY the basketball series: {series}   (run 1 also counted Turkish football by mistake)")
     events = []
     for sid in series:
         for closed in ("true", "false"):
@@ -80,19 +81,23 @@ def polymarket():
     say(f"money traded on the main game market: median ${v[len(v) // 2]:,.0f}   "
         f"top quarter ${v[3 * len(v) // 4]:,.0f}   games with $5k+: {sum(x >= 5000 for x in v)} of {len(v)}")
     # old prices available? check 3 finished games, 3 hours before their end
-    done = [e for c, e in games if c == "true"][:3]
-    for e in done:
+    done = [e for c, e in games if c == "true"]
+    for e in done[:2] + done[len(done) // 2:len(done) // 2 + 2] + done[-2:]:
         mk = (e.get("markets") or [{}])[0]
         tok = [str(x) for x in rs.as_list(mk.get("clobTokenIds"))]
-        end = mk.get("gameStartTime") or mk.get("endDate")
-        try:
-            t = int(datetime.fromisoformat(str(end).replace("Z", "+00:00").replace(" ", "T")).timestamp())
-        except ValueError:
-            t = None
+        t = None
+        for raw in (mk.get("gameStartTime"), e.get("startTime"), mk.get("endDate"), e.get("endDate")):
+            txt = str(raw or "").strip().replace(" ", "T").replace("Z", "+00:00")
+            txt = re.sub(r"\+00$", "+00:00", txt)
+            try:
+                t = int(datetime.fromisoformat(txt).timestamp())
+                break
+            except ValueError:
+                continue
         h = rs.get_json(f"{CLOB}/prices-history", {"market": tok[0], "startTs": t - 6 * 3600, "endTs": t,
                                                    "fidelity": 60}) if tok and t else None
         n = len((h or {}).get("history") or []) if isinstance(h, dict) else 0
-        say(f"   old prices for '{e.get('title')}': {n} hourly points in the 6 h before tip-off")
+        say(f"   old prices for '{e.get('title')}' ({str(e.get('startDate'))[:10]}): {n} hourly points in the 6 h before tip-off")
 
 
 def results():
@@ -110,6 +115,13 @@ def results():
         "https://www.tbf.org.tr/ligler/bsl-2026-2027/fikstur",
         "https://www.proballers.com/basketball/league/86/turkey-bsl/schedule",
     ]
+    for u in ("https://www.basketball-reference.com/international/turkey-super-league/2026-schedule.html",):
+        st, txt = get_text(u)
+        rows = re.findall(r'data-stat="(?:visitor_pts|home_pts|pts|opp_pts)"[^>]*>(\d{2,3})<', txt)
+        say(f"basketball-reference score cells found: {len(rows)}   sample: {rows[:8]}")
+        tbl = re.search(r'<table[^>]*id="([^"]+)"', txt)
+        say(f"   first table id: {tbl.group(1) if tbl else None}   'data-stat' names seen: "
+            f"{sorted(set(re.findall(r'data-stat="([a-z_]+)"', txt)))[:25]}")
     for u in cands:
         st, txt = get_text(u)
         n = len([m for m in score.finditer(txt) if 50 <= int(m.group(1)) <= 140 and 50 <= int(m.group(2)) <= 140])
