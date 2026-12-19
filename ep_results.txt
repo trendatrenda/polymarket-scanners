@@ -1,0 +1,64 @@
+#44 EUROPE / BALKAN PROBE   run 2026-12-19 13:40 UTC
+events found: open now 674, finished in the last 180 days 5063
+
+group                                                        OPEN: events mkts  real-book  typical$       LAST 180 DAYS: events mkts  total$  typical$
+politics: France                                              179  1475    582           40          41   492    3,223,287     1,392
+politics: Netherlands / Belgium / Nordics / Baltics / Ireland     18   292     52            0          66  1182  122,543,569         0
+football: Netherlands / Portugal / Belgium                    116  1840    625            0        1173 16986   62,061,294         5
+football: Poland / Czech / Nordics                             10   194     12            0        1175 15706   39,060,765        10
+football: Turkey / Greece                                      32   640    229            0         504  7763   28,010,140         5
+politics: Germany / Austria                                    16   137     47          383          59   553   17,626,648         0
+politics: Serbia                                               13   158     50        1,554           9   109   17,467,147         0
+politics: Italy / Spain / Portugal                             39   360    121          202          90  2429    7,972,461         0
+football: Scotland / Austria / Switzerland                     45   867    308            0         463  6685    9,488,898         0
+politics: Poland / Czech / Slovakia                             7    15      7        7,005          29   832    1,167,035         0
+politics: Bulgaria                                              0     0      0            0           3    91    6,246,860         0
+politics: EU institutions                                      18    58     43        8,884           5    29    1,969,843    35,997
+basketball: Germany / France                                   22   100     31            0         199   808    3,503,932        71
+basketball: ABA / Balkans                                      34   477    159            0         385  4801    2,217,853         0
+politics: Hungary                                               1     2      2      226,358           3    41    1,144,752         0
+politics: Greece / Cyprus                                       4    98     22            0           0     0            0         0
+basketball: Spain ACB                                          10    47      7            0          82   214    1,399,199     1,434
+politics: Slovenia                                              0     0      0            0           1    35    1,365,584         0
+basketball: EuroCup / Champions League                         18    92      0            0         142   310    1,041,575     1,137
+basketball: Turkey BSL                                          8    43     14            0          74   227      941,624       622
+politics: Bosnia / Montenegro / Kosovo / Albania / N. Macedonia      4   128     13            0           7   232      255,317         0
+basketball: EuroLeague                                         11    46     14           16           6    18      383,302     6,027
+politics: Romania / Moldova                                     2     4      2       30,476           0     0            0         0
+football: Balkans                                              11   199      1            0          77   748      130,608         5
+volleyball                                                     28    78      7            0         206   499      115,531         0
+handball                                                       26    26      3            0         264   264        1,965         0
+basketball: Greece                                              1    20      0            0           0     0            0         0
+basketball: Italy                                               1    22      0            0           0     0            0         0
+
+examples per group:
+  basketball: ABA / Balkans: NK Rudeš vs. HNK Gorica ($12,726) | NK Rudeš vs. HNK Gorica - Halftime Result ($2,000) | NK Rudeš vs. HNK Gorica - Exact Score ($239)
+  basketball: EuroCup / Champions League: Nanterre vs. Trabzonspor ($0) | Sabah Baku vs. BC Rytas ($0) | Brose Bamberg vs. Peristeri ($0)
+  basketball: EuroLeague: Virtus Bologna vs. Real Madrid ($100) | FC Bayern Munchen vs. Olympiacos B.C. ($5) | ASVEL Lyon-Villeurbanne vs. Barcelona ($0)
+  basketball: Germany / France: Brose Bamberg vs. Phoenix Hagen ($328) | Chemnitz 99 vs. EWE Baskets Oldenburg ($1,031) | Wuerzburg vs. Mitteldeutscher BC ($156)
+  basketball: Greece: Greek Basket League: 2027 Champion ($0)
+  basketball: Italy: Lega Basket Serie A: 2027 Champion ($0)
+  basketball: Spain ACB: UCAM Murcia CB vs. Burgos ($95) | Unicaja vs. Joventut ($29) | Forca Lleida CE vs. CB Breogan Lugo ($478)
+  basketball: Turkey BSL: Korfez Basket vs. Bursaspor ($14,287) | Petkim Spor vs. Karsiyaka ($3,765) | Denizli Basket vs. Bandirma Bordo ($96)
+  football: Balkans: Slovenian PrvaLiga: 3rd Place Finish 2026-27 ($0) | Serbian SuperLiga: Teams relegated (2026-27) ($10,893) | Slovenian PrvaLiga: Teams relegated (2026-27) ($5,212)
+  football: Netherlands / Portugal / Belgium: FC Alverca vs. Gil Vicente FC ($2,060) | FC Alverca vs. Gil Vicente FC - Halftime Result ($0) | FC Alverca vs. Gil Vicente FC - Exact Score ($11,261)
+  football: Poland / Czech / Nordics: OBOS-ligaen (Norway): Team promoted to Norway Eliteserien (2 ($2,004) | Norway Eliteserien: Teams relegated (2026) ($14,848) | Chance Liga (Czechia): Team to qualify for the 2027-28 UEFA  ($59)
+  football: Scotland / Austria / Switzerland: Motherwell FC vs. Dundee FC ($282) | St Mirren FC vs. Falkirk FC ($287) | Hibernian FC vs. St Johnstone FC ($9)
+  football: Turkey / Greece: Rams Başakşehir FK vs. Erzurumspor FK ($17,004) | Rams Başakşehir FK vs. Erzurumspor FK - Halftime Result ($38) | Rams Başakşehir FK vs. Erzurumspor FK - Exact Score ($14,709)
+  handball: FRISCH AUF! Goppingen vs. HBW Balingen-Weilstetten ($0) | Rhein-Neckar Lowen vs. Fuchse Berlin ($0) | HC Hamburg vs. VfL Gummersbach ($0)
+  politics: Bosnia / Montenegro / Kosovo / Albania / N. Macedonia: Festivali i Këngës 65 Winner ($11,735) | Edi Rama out as Albania PM in 2026? ($349,365) | Which countries will make Eric Adams a citizen? ($5,052)
+  politics: Bulgaria: Bulgaria Presidential Election ($4,068,540) | Bulgaria Presidential Election First Round Winner ($175,591) | Bulgaria Presidential Election First Round: Margin of Victor ($2,002,730)
+  politics: EU institutions: NATO/EU troops fighting in Ukraine by...? ($490,305) | EU dissolves before 2027? ($200,957) | Any country withdraws from EU before 2027? ($193,056)
+  politics: France: Highest temperature in Paris on December 19? ($26,060) | Lowest temperature in Paris on December 19? ($3,931) | Macron out by...? ($2,265,962)
+  politics: Germany / Austria: Friedrich Merz out as Chancellor of Germany by...? ($3,364,144) | Will CDU/CSU–SPD German federal coalition break before 2027? ($98,481) | European military action against Iran by...? ($362,620)
+  politics: Greece / Cyprus: Greece x Turkey military engagement by...? ($1,270,260) | Greek snap election scheduled in 2026? ($31,415) | Next Prime Minister of Greece? ($63,788)
+  politics: Hungary: Viktor Orbán arrested by December 31? ($260,884) | Tamas Sulyok out as President of Hungary by...? ($881,187) | Next President of Hungary? ($95,899)
+  politics: Italy / Spain / Portugal: Meloni out as Prime Minister of Italy by...? ($183,108) | Vesuvius eruption with 1+ VEI in 2026? ($892) | José Luis Rodríguez Zapatero sentenced to prison? ($88,352)
+  politics: Netherlands / Belgium / Nordics / Baltics / Ireland: Will Trump acquire Greenland before 2027? ($36,288,811) | Will the U.S. invade Greenland in 2026? ($1,513,031) | US x Denmark Military clash before 2027? ($88,316)
+  politics: Poland / Czech / Slovakia: Will Russia invade a NATO country by...? ($5,767,964) | NATO downs another Russian drone by...? ($13,329) | Tusk out by December 31? ($56,848)
+  politics: Romania / Moldova: Romanian parliament dissolved by...? ($127,924) | Nicușor Dan out as President of Romania in 2026? ($30,476)
+  politics: Serbia: Serbia Presidential Election First Round: Saičić Vote Share? ($11,399) | Serbia Presidential Election: Outright winner in 1st round? ($1,006) | Serbia Presidential Election First Round: 1st Place ($49,715)
+  politics: Slovenia: Ljubljana Mayoral Election Winner ($1,365,584)
+  volleyball: Asterix AVO Beveren vs. Volley Mulhouse Alsace ($0) | Agil Volley Novara vs. Dresdner SC ($0) | KS Rzeszow vs. Volley Conegliano ($0)
+
+requests: {'calls': 2454, 'failed': 61}   time: 1815 s

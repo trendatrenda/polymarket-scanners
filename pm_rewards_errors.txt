@@ -6867,3 +6867,125 @@
 
 2026-12-19 13:02:15 HTTP 404 for https://clob.polymarket.com/book?token_id=60196446994407284411220151074305776552106529350683670683153063310267159873974: {"error":"No orderbook exists for the requested token id"}
 
+2026-12-19 13:10:16 HTTP 422 for https://gamma-api.polymarket.com/events?closed=false&active=true&limit=50&offset=2050&end_date_min=2026-12-17T13%3A09%3A49Z&end_date_max=2026-12-22T13%3A09%3A49Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:11:44 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-06-22T13%3A11%3A24Z&end_date_max=2026-06-25T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:12:06 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-06-25T13%3A11%3A24Z&end_date_max=2026-06-28T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:12:29 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-06-28T13%3A11%3A24Z&end_date_max=2026-07-01T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:12:50 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-07-01T13%3A11%3A24Z&end_date_max=2026-07-04T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:13:10 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-07-04T13%3A11%3A24Z&end_date_max=2026-07-07T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:13:34 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-07-07T13%3A11%3A24Z&end_date_max=2026-07-10T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:13:54 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-07-10T13%3A11%3A24Z&end_date_max=2026-07-13T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:14:16 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-07-13T13%3A11%3A24Z&end_date_max=2026-07-16T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:14:39 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-07-16T13%3A11%3A24Z&end_date_max=2026-07-19T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:15:01 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-07-19T13%3A11%3A24Z&end_date_max=2026-07-22T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:15:26 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-07-22T13%3A11%3A24Z&end_date_max=2026-07-25T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:15:53 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-07-25T13%3A11%3A24Z&end_date_max=2026-07-28T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:16:19 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-07-28T13%3A11%3A24Z&end_date_max=2026-07-31T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:16:45 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-07-31T13%3A11%3A24Z&end_date_max=2026-08-03T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:17:07 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-08-03T13%3A11%3A24Z&end_date_max=2026-08-06T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:17:39 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-08-06T13%3A11%3A24Z&end_date_max=2026-08-09T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:18:05 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-08-09T13%3A11%3A24Z&end_date_max=2026-08-12T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:18:29 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-08-12T13%3A11%3A24Z&end_date_max=2026-08-15T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:18:56 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-08-15T13%3A11%3A24Z&end_date_max=2026-08-18T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:19:21 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-08-18T13%3A11%3A24Z&end_date_max=2026-08-21T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:19:50 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-08-21T13%3A11%3A24Z&end_date_max=2026-08-24T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:20:17 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-08-24T13%3A11%3A24Z&end_date_max=2026-08-27T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:20:51 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-08-27T13%3A11%3A24Z&end_date_max=2026-08-30T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:21:18 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-08-30T13%3A11%3A24Z&end_date_max=2026-09-02T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:21:44 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-09-02T13%3A11%3A24Z&end_date_max=2026-09-05T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:22:21 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-09-05T13%3A11%3A24Z&end_date_max=2026-09-08T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:22:50 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-09-08T13%3A11%3A24Z&end_date_max=2026-09-11T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:23:30 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-09-11T13%3A11%3A24Z&end_date_max=2026-09-14T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:23:59 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-09-14T13%3A11%3A24Z&end_date_max=2026-09-17T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:24:40 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-09-17T13%3A11%3A24Z&end_date_max=2026-09-20T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:25:10 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-09-20T13%3A11%3A24Z&end_date_max=2026-09-23T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:25:38 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-09-23T13%3A11%3A24Z&end_date_max=2026-09-26T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:26:18 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-09-26T13%3A11%3A24Z&end_date_max=2026-09-29T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:26:54 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-09-29T13%3A11%3A24Z&end_date_max=2026-10-02T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:27:38 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-10-02T13%3A11%3A24Z&end_date_max=2026-10-05T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:28:08 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-10-05T13%3A11%3A24Z&end_date_max=2026-10-08T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:28:43 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-10-08T13%3A11%3A24Z&end_date_max=2026-10-11T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:29:20 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-10-11T13%3A11%3A24Z&end_date_max=2026-10-14T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:29:59 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-10-14T13%3A11%3A24Z&end_date_max=2026-10-17T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:30:07 HTTP 500 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=100&end_date_min=2026-10-17T13%3A11%3A24Z&end_date_max=2026-10-20T13%3A11%3A24Z: {"type":"internal error","error":"internal server error"}
+
+2026-12-19 13:30:40 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-10-20T13%3A11%3A24Z&end_date_max=2026-10-23T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:31:31 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-10-23T13%3A11%3A24Z&end_date_max=2026-10-26T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:32:12 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-10-26T13%3A11%3A24Z&end_date_max=2026-10-29T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:32:54 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-10-29T13%3A11%3A24Z&end_date_max=2026-11-01T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:33:20 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-11-01T13%3A11%3A24Z&end_date_max=2026-11-04T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:33:56 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-11-04T13%3A11%3A24Z&end_date_max=2026-11-07T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:34:58 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-11-07T13%3A11%3A24Z&end_date_max=2026-11-10T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:35:06 HTTP 500 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=100&end_date_min=2026-11-10T13%3A11%3A24Z&end_date_max=2026-11-13T13%3A11%3A24Z: {"type":"internal error","error":"internal server error"}
+
+2026-12-19 13:36:07 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-11-13T13%3A11%3A24Z&end_date_max=2026-11-16T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:36:46 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-11-16T13%3A11%3A24Z&end_date_max=2026-11-19T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:37:29 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-11-19T13%3A11%3A24Z&end_date_max=2026-11-22T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:38:02 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-11-22T13%3A11%3A24Z&end_date_max=2026-11-25T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:38:04 HTTP 500 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=0&end_date_min=2026-11-25T13%3A11%3A24Z&end_date_max=2026-11-28T13%3A11%3A24Z: {"type":"internal error","error":"internal server error"}
+
+2026-12-19 13:38:37 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-11-28T13%3A11%3A24Z&end_date_max=2026-12-01T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:39:08 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-12-01T13%3A11%3A24Z&end_date_max=2026-12-04T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:39:16 HTTP 500 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=100&end_date_min=2026-12-04T13%3A11%3A24Z&end_date_max=2026-12-07T13%3A11%3A24Z: {"type":"internal error","error":"internal server error"}
+
+2026-12-19 13:39:24 HTTP 500 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=100&end_date_min=2026-12-07T13%3A11%3A24Z&end_date_max=2026-12-10T13%3A11%3A24Z: {"type":"internal error","error":"internal server error"}
+
+2026-12-19 13:39:57 HTTP 422 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=2050&end_date_min=2026-12-10T13%3A11%3A24Z&end_date_max=2026-12-13T13%3A11%3A24Z: {"type":"validation error","error":"offset too large, use /events/keyset for deeper pagination"}
+
+2026-12-19 13:40:02 HTTP 500 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=50&end_date_min=2026-12-13T13%3A11%3A24Z&end_date_max=2026-12-16T13%3A11%3A24Z: {"type":"internal error","error":"internal server error"}
+
+2026-12-19 13:40:04 HTTP 500 for https://gamma-api.polymarket.com/events?closed=true&limit=50&offset=0&end_date_min=2026-12-16T13%3A11%3A24Z&end_date_max=2026-12-19T13%3A11%3A24Z: {"type":"internal error","error":"internal server error"}
+
