@@ -372,3 +372,8 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-18T19:03:46Z,7905994,1582829,crypto,Will the price of XRP be above $0.80 on December 25?,2026-12-25T17:00:00Z,0,,0.32,0.68,0.7121,0.0021,28.0876,open,,,,v2
 2026-12-18T21:08:15Z,7908113,1583314,other,"Will ""Last Christmas - Wham!"" be the #1 song this week?",2026-12-25T23:59:00Z,0,,0.5,0.5,0.3238,0.0022,61.7755,open,,,,v2
 2026-12-19T00:30:30Z,7913090,1584206,economy,Will MicroStrategy (MSTR) hit (HIGH) $65 Week of December 21 2026?,2026-12-25T21:00:00Z,0,,0.455,0.545,0.5926,0.0122,33.7496,open,,,,v2
+2026-12-19T01:02:52Z,7912777,1584181,other,"Will Meta Platforms, Inc. (META) hit (HIGH) $740 Week of December 21 2026?",2026-12-25T21:00:00Z,0,,0.35,0.65,0.6909,0.0109,28.9486,open,,,,v2
+2026-12-19T01:02:53Z,7912828,1584185,other,"Will Tesla, Inc. (TSLA) hit (LOW) $382.50 Week of December 21 2026?",2026-12-25T21:00:00Z,0,,0.485,0.515,0.5535,0.0124,36.1345,open,,,,v2
+2026-12-19T01:02:53Z,7912863,1584188,other,Will NVIDIA (NVDA) hit (HIGH) $148 Week of December 21 2026?,2026-12-25T21:00:00Z,35,,0.455,0.545,0.5823,0.0123,34.3492,open,,,,v2
+2026-12-19T01:02:57Z,7913062,1584204,other,"Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $77.50 Week of December 21 2026?",2026-12-25T21:00:00Z,0,,0.46,0.54,0.5142,0.0125,38.8937,open,,,,v2
+2026-12-19T01:02:58Z,7913107,1584207,other,Will SK hynix (SKHY) hit (LOW) $126 Week of December 21 2026?,2026-12-25T21:00:00Z,0,,0.535,0.465,0.5125,0.0125,39.0244,open,,,,v2
