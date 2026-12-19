@@ -1,0 +1,29 @@
+#47 ALREADY-DECIDED PROBE   2026-12-19 14:21 UTC   (games of the last 45 days; 'over' = tip-off + 3 h)
+  NBA: 120 finished games
+  EuroLeague: 90 finished games
+  Turkey BSL: 42 finished games
+    50/252 read
+    100/252 read
+    150/252 read
+    200/252 read
+    250/252 read
+=== RESULTS ===
+  games read: 252   could not read: 0
+  hours from 'surely over' to settlement: median 0.9   quarter of games over 1.2   max 102.9
+  money traded on the WINNER after the game was over (by winner price):
+    price         seller dumped (we could catch)    someone grabbed (bots)
+    below 95c                                $12                        $0
+    95-97c                                    $0                        $5
+    97-98c                                    $0                        $0
+    98-99c                                    $0                        $0
+    99-99.5c                              $1,512                        $0
+    99.6c+                              $157,495                      $296
+  per game, $ dumped at 90-98c: median $0   games with $20+: 0 of 252   total $0
+    NBA          median $0   games with $20+: 0 of 120
+    EuroLeague   median $0   games with $20+: 0 of 90
+    Turkey BSL   median $0   games with $20+: 0 of 42
+  LATE SURPRISES (winner traded below 90c after tip-off + 3 h = danger): 1
+    NBA: Raptors vs. Spurs (lowest winner price 0.50)
+  How to read it: if the dumped money is mostly at 99c+, bots already pay almost $1 -> no edge.
+  Dumps at 95-98c with real money = maybe an edge (a resting buy order there would fill).
+  (took 2.3 min)
