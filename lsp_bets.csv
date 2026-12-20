@@ -397,3 +397,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-19T20:03:15Z,7926662,1587519,crypto,Will the price of XRP be above $0.80 on December 26?,2026-12-26T17:00:00Z,0,,0.43,0.57,0.6024,0.0024,33.2005,open,,,,v2
 2026-12-19T20:03:15Z,7926555,1587488,crypto,"Will the price of Ethereum be above $1,600 on December 26?",2026-12-26T17:00:00Z,0,,0.33,0.67,0.7021,0.0021,28.486,open,,,,v3
 2026-12-19T20:03:15Z,7926575,1587489,crypto,"Will the price of Ethereum be between $1,500 and $1,600 on December 26?",2026-12-26T17:00:00Z,0,,0.3,0.7,0.7419,0.0019,26.9569,open,,,,v3
+2026-12-20T00:02:53Z,7660108,1523636,other,"Will ""Jumanji: Open World"" Opening Weekend Box Office be at least 65m?",2026-12-27T12:00:00Z,2921,0.31,0.325,0.675,0.7149,0.002,27.9752,open,,,,v3
+2026-12-20T00:02:53Z,7678724,1528793,other,"Will ""Werwulf"" Opening Weekend Box Office be between 16m and 20m?",2026-12-27T12:00:00Z,781,0.35,0.36,0.64,0.6523,0.0023,30.6619,open,,,,v3
