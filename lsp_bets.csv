@@ -383,7 +383,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-19T03:03:36Z,7913018,1584201,other,Will SpaceX (SPCX) finish week of December 21 above $155?,2026-12-25T21:00:00Z,0,,0.48,0.52,0.5425,0.0125,36.8694,open,,,,v2
 2026-12-19T04:03:20Z,7912593,1584144,other,Will Apple (AAPL) hit (LOW) $336 Week of December 21 2026?,2026-12-25T21:00:00Z,0,,0.59,0.41,0.455,0.0123,43.953,open,,,,v2
 2026-12-19T04:03:25Z,7912981,1584198,other,Will Micron (MU) finish week of December 21 above $780?,2026-12-25T21:00:00Z,0,,0.515,0.485,0.5325,0.0125,37.5601,open,,,,v2
-2026-12-19T05:02:51Z,7912629,1584149,other,Will Microsoft Corporation (MSFT) hit (HIGH) $465 Week of December 21 2026?,2026-12-25T21:00:00Z,35,,0.535,0.465,0.4825,0.0125,41.4546,open,,,,v2
+2026-12-19T05:02:51Z,7912629,1584149,other,Will Microsoft Corporation (MSFT) hit (HIGH) $465 Week of December 21 2026?,2026-12-25T21:00:00Z,35,,0.535,0.465,0.4825,0.0125,41.4546,lost,0.0,-20.0,2026-12-21T16:03:22Z,v2
 2026-12-19T06:02:48Z,7912805,1584183,other,Will Tesla (TSLA) finish week of December 21 above $400?,2026-12-25T21:00:00Z,0,,0.375,0.625,0.6701,0.0112,29.848,open,,,,v2
 2026-12-19T06:02:49Z,7912843,1584186,other,Will NVIDIA (NVDA) finish week of December 21 above $145?,2026-12-25T21:00:00Z,0,,0.31,0.69,0.7338,0.01,27.2552,open,,,,v2
 2026-12-19T07:03:21Z,7913188,1584213,other,Will Silver (XAGUSD) hit (HIGH) $44 Week of December 21 2026?,2026-12-25T22:00:00Z,0,,0.505,0.495,0.5396,0.0125,37.0648,open,,,,v2
@@ -406,3 +406,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-21T08:02:48Z,7908751,1583710,other,Will there be 1 earthquake of 6.5 or above magnitude worldwide?,2026-12-27T23:59:00Z,516,0.32,0.33,0.67,0.6822,0.0022,29.3179,open,,,,v2
 2026-12-21T11:03:22Z,7908758,1583713,other,Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?,2026-12-27T23:59:00Z,1729,0.31,0.31,0.69,0.7085,0.0021,28.227,open,,,,v2
 2026-12-21T15:03:20Z,7928618,1587966,other,Will 24+ ships transit the Strait of Hormuz week of December 21?,2026-12-28T04:59:00Z,90,0.46,0.465,0.535,0.5625,0.0025,35.5578,open,,,,v2
+2026-12-21T16:03:32Z,7404160,1470161,other,"Will there be no next Claude Opus model (5.6+) release by December 27, 2026?",2026-12-28T04:59:00Z,6126,0.33,0.345,0.655,0.6909,0.0109,28.9486,open,,,,v2
