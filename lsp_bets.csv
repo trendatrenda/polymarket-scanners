@@ -291,7 +291,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-12T00:03:10Z,7756359,1546878,other,Will NVIDIA (NVDA) hit (HIGH) $140 Week of December 14 2026?,2026-12-18T21:00:00Z,0,,0.3,0.7,0.7496,0.0096,26.6802,lost,0.0,-20.0,2026-12-18T23:02:46Z,v2
 2026-12-12T05:02:38Z,7756563,1546889,other,Will Micron (MU) finish week of December 14 above $700?,2026-12-18T21:00:00Z,0,,0.505,0.495,0.3309,0.0109,60.4449,lost,0.0,-20.0,2026-12-19T00:02:55Z,v2
 2026-12-12T07:03:04Z,7756482,1546885,other,Will Palantir Technologies Inc. (PLTR) hit (HIGH) $195 Week of December 14 2026?,2026-12-18T21:00:00Z,0,,0.3,0.7,0.7496,0.0096,26.6802,lost,0.0,-20.0,2026-12-17T22:47:16Z,v2
-2026-12-12T16:02:49Z,7330433,1455775,other,Will the Fear & Greed Index be between 25 and 34 on December 18?,2026-12-19T04:59:00Z,60,,0.37,0.63,0.6722,0.0022,29.7526,open,,,,v2
+2026-12-12T16:02:49Z,7330433,1455775,other,Will the Fear & Greed Index be between 25 and 34 on December 18?,2026-12-19T04:59:00Z,60,,0.37,0.63,0.6722,0.0022,29.7526,won,29.7526,9.7526,2026-12-21T11:03:01Z,v2
 2026-12-12T19:03:33Z,7775466,1550313,crypto,"Will the price of Ethereum be above $1,500 on December 19?",2026-12-19T17:00:00Z,469,,0.365,0.635,0.6622,0.0022,30.2003,lost,0.0,-20.0,2026-12-19T18:03:13Z,v2
 2026-12-12T19:03:33Z,7775525,1550344,crypto,"Will the price of Ethereum be between $1,400 and $1,500 on December 19?",2026-12-19T17:00:00Z,647,0.33,0.3,0.7,0.732,0.002,27.3235,won,27.3235,7.3235,2026-12-19T18:03:14Z,v2
 2026-12-12T19:03:33Z,7775528,1550353,crypto,"Will the price of Bitcoin be above $48,000 on December 19?",2026-12-19T17:00:00Z,0,,0.46,0.54,0.5725,0.0025,34.9375,won,34.9375,14.9375,2026-12-19T18:03:14Z,v2
@@ -404,3 +404,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-20T17:02:54Z,7663633,1524615,politics,Will Shunji Kono win the 2026 Miyazaki gubernatorial election?,2026-12-28T04:59:00Z,2574,0.35,0.35,0.65,0.6722,0.0022,29.7526,open,,,,v3
 2026-12-20T17:02:55Z,7928618,1587966,other,Will 24+ ships transit the Strait of Hormuz week of December 21?,2026-12-28T04:59:00Z,90,0.46,0.475,0.525,0.5525,0.0025,36.2007,open,,,,v3
 2026-12-21T08:02:48Z,7908751,1583710,other,Will there be 1 earthquake of 6.5 or above magnitude worldwide?,2026-12-27T23:59:00Z,516,0.32,0.33,0.67,0.6822,0.0022,29.3179,open,,,,v2
+2026-12-21T11:03:22Z,7908758,1583713,other,Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?,2026-12-27T23:59:00Z,1729,0.31,0.31,0.69,0.7085,0.0021,28.227,open,,,,v2
