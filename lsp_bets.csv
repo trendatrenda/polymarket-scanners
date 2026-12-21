@@ -305,7 +305,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-13T17:03:26Z,7741654,1544029,other,Will 320+ ships transit the Suez Canal week of December 14?,2026-12-21T04:59:00Z,290,0.43,0.44,0.56,0.6024,0.0024,33.2005,open,,,,v3
 2026-12-13T18:03:15Z,6439046,1285837,other,"Will ""Dune: Part Three"" Opening Weekend Box Office be between 70m and 90m?",2026-12-20T12:00:00Z,6408,0.43,0.33,0.67,0.7081,0.0021,28.2454,open,,,,v2
 2026-12-13T21:03:22Z,7511045,1490818,other,"Will ""Dune: Part Three"" + ""Avengers: Doomsday"" Combined Opening Weekend Box Office be between 500m and 550m?",2026-12-20T12:00:00Z,5507,0.33,0.345,0.655,0.6722,0.0022,29.7526,open,,,,v2
-2026-12-14T00:51:45Z,7747103,1545418,other,Will there be 0 earthquakes of 6.5 or above magnitude worldwide?,2026-12-20T23:59:00Z,121,0.47,0.47,0.53,0.5425,0.0025,36.8674,open,,,,v2
+2026-12-14T00:51:45Z,7747103,1545418,other,Will there be 0 earthquakes of 6.5 or above magnitude worldwide?,2026-12-20T23:59:00Z,121,0.47,0.47,0.53,0.5425,0.0025,36.8674,won,36.8674,16.8674,2026-12-21T08:02:39Z,v2
 2026-12-14T06:03:43Z,7747132,1545420,other,Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?,2026-12-20T23:59:00Z,2555,0.33,0.32,0.68,0.6921,0.0021,28.8959,open,,,,v2
 2026-12-14T06:03:44Z,7726401,1540175,other,Will MrBeast's next video get at least 110 million views on week 1?,2026-12-21T04:59:00Z,1378,0.32,0.305,0.695,0.7021,0.0021,28.486,open,,,,v2
 2026-12-14T16:03:22Z,7741648,1544028,other,Will 18+ ships transit the Strait of Hormuz week of December 14?,2026-12-21T04:59:00Z,58,0.54,0.575,0.425,0.4625,0.0025,43.2447,open,,,,v2
@@ -403,3 +403,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-20T17:02:54Z,7404160,1470161,other,"Will there be no next Claude Opus model (5.6+) release by December 27, 2026?",2026-12-28T04:59:00Z,4548,0.32,0.375,0.625,0.6712,0.0112,29.7965,open,,,,v3
 2026-12-20T17:02:54Z,7663633,1524615,politics,Will Shunji Kono win the 2026 Miyazaki gubernatorial election?,2026-12-28T04:59:00Z,2574,0.35,0.35,0.65,0.6722,0.0022,29.7526,open,,,,v3
 2026-12-20T17:02:55Z,7928618,1587966,other,Will 24+ ships transit the Strait of Hormuz week of December 21?,2026-12-28T04:59:00Z,90,0.46,0.475,0.525,0.5525,0.0025,36.2007,open,,,,v3
+2026-12-21T08:02:48Z,7908751,1583710,other,Will there be 1 earthquake of 6.5 or above magnitude worldwide?,2026-12-27T23:59:00Z,516,0.32,0.33,0.67,0.6822,0.0022,29.3179,open,,,,v2
