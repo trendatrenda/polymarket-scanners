@@ -306,7 +306,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-13T18:03:15Z,6439046,1285837,other,"Will ""Dune: Part Three"" Opening Weekend Box Office be between 70m and 90m?",2026-12-20T12:00:00Z,6408,0.43,0.33,0.67,0.7081,0.0021,28.2454,lost,0.0,-20.0,2026-12-22T01:02:40Z,v2
 2026-12-13T21:03:22Z,7511045,1490818,other,"Will ""Dune: Part Three"" + ""Avengers: Doomsday"" Combined Opening Weekend Box Office be between 500m and 550m?",2026-12-20T12:00:00Z,5507,0.33,0.345,0.655,0.6722,0.0022,29.7526,open,,,,v2
 2026-12-14T00:51:45Z,7747103,1545418,other,Will there be 0 earthquakes of 6.5 or above magnitude worldwide?,2026-12-20T23:59:00Z,121,0.47,0.47,0.53,0.5425,0.0025,36.8674,won,36.8674,16.8674,2026-12-21T08:02:39Z,v2
-2026-12-14T06:03:43Z,7747132,1545420,other,Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?,2026-12-20T23:59:00Z,2555,0.33,0.32,0.68,0.6921,0.0021,28.8959,open,,,,v2
+2026-12-14T06:03:43Z,7747132,1545420,other,Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?,2026-12-20T23:59:00Z,2555,0.33,0.32,0.68,0.6921,0.0021,28.8959,won,28.8959,8.8959,2026-12-22T03:03:11Z,v2
 2026-12-14T06:03:44Z,7726401,1540175,other,Will MrBeast's next video get at least 110 million views on week 1?,2026-12-21T04:59:00Z,1378,0.32,0.305,0.695,0.7021,0.0021,28.486,open,,,,v2
 2026-12-14T16:03:22Z,7741648,1544028,other,Will 18+ ships transit the Strait of Hormuz week of December 14?,2026-12-21T04:59:00Z,58,0.54,0.575,0.425,0.4625,0.0025,43.2447,open,,,,v2
 2026-12-14T18:02:59Z,7819097,1561070,crypto,"Will the price of Ethereum be above $1,500 on December 21?",2026-12-21T17:00:00Z,0,,0.31,0.69,0.7223,0.002,27.6897,won,27.6897,7.6897,2026-12-21T18:03:27Z,v2
