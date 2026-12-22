@@ -428,3 +428,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-22T18:03:46Z,7985677,1602828,crypto,Will the price of Solana be above $60 on December 29?,2026-12-29T17:00:00Z,0,,0.305,0.695,0.722,0.002,27.7002,open,,,,v2
 2026-12-22T18:03:46Z,7985703,1602829,crypto,Will the price of XRP be between $0.70 and $0.80 on December 29?,2026-12-29T17:00:00Z,0,,0.54,0.46,0.5025,0.0025,39.801,open,,,,v2
 2026-12-22T18:03:46Z,7985515,1602754,crypto,"Will the price of Ethereum be above $1,500 on December 29?",2026-12-29T17:00:00Z,163,0.4,0.385,0.615,0.6423,0.0023,31.1379,open,,,,v3
+2026-12-22T21:03:16Z,7985720,1602830,crypto,Will the price of XRP be above $0.80 on December 29?,2026-12-29T17:00:00Z,0,,0.3,0.7,0.732,0.002,27.3235,open,,,,v2
