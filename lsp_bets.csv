@@ -376,7 +376,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-19T01:02:53Z,7912828,1584185,other,"Will Tesla, Inc. (TSLA) hit (LOW) $382.50 Week of December 21 2026?",2026-12-25T21:00:00Z,0,,0.485,0.515,0.5535,0.0124,36.1345,open,,,,v2
 2026-12-19T01:02:53Z,7912863,1584188,other,Will NVIDIA (NVDA) hit (HIGH) $148 Week of December 21 2026?,2026-12-25T21:00:00Z,35,,0.455,0.545,0.5823,0.0123,34.3492,open,,,,v2
 2026-12-19T01:02:57Z,7913062,1584204,other,"Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $77.50 Week of December 21 2026?",2026-12-25T21:00:00Z,0,,0.46,0.54,0.5142,0.0125,38.8937,open,,,,v2
-2026-12-19T01:02:58Z,7913107,1584207,other,Will SK hynix (SKHY) hit (LOW) $126 Week of December 21 2026?,2026-12-25T21:00:00Z,0,,0.535,0.465,0.5125,0.0125,39.0244,open,,,,v2
+2026-12-19T01:02:58Z,7913107,1584207,other,Will SK hynix (SKHY) hit (LOW) $126 Week of December 21 2026?,2026-12-25T21:00:00Z,0,,0.535,0.465,0.5125,0.0125,39.0244,lost,0.0,-20.0,2026-12-22T15:02:53Z,v2
 2026-12-19T02:02:59Z,7912661,1584151,other,Will Amazon (AMZN) finish week of December 21 above $245?,2026-12-25T21:00:00Z,0,,0.5,0.5,0.4589,0.0124,43.5855,open,,,,v2
 2026-12-19T02:03:06Z,7913046,1584203,crypto,"Will Coinbase Global, Inc. (COIN) hit (HIGH) $102.50 Week of December 21 2026?",2026-12-25T21:00:00Z,0,,0.43,0.57,0.6159,0.012,32.4717,open,,,,v2
 2026-12-19T03:03:32Z,7912736,1584178,other,Will Alphabet Inc. (GOOGL) hit (HIGH) $290 Week of December 21 2026?,2026-12-25T21:00:00Z,0,,0.55,0.45,0.4945,0.0125,40.4424,lost,0.0,-20.0,2026-12-21T15:03:10Z,v2
@@ -419,3 +419,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-21T22:03:26Z,7179132,1426898,other,"Will ""Jumanji: Open World"" score at least 50 on the Rotten Tomatoes Tomatometer?",2026-12-28T15:00:00Z,2850,0.59,0.465,0.535,0.5725,0.0025,34.9375,open,,,,v2
 2026-12-22T00:03:23Z,7298998,1450556,other,"Will ""Mr. Irrelevant"" score at least 80 on the Rotten Tomatoes Tomatometer?",2026-12-28T15:00:00Z,1669,0.33,0.53,0.47,0.5125,0.0025,39.0245,open,,,,v2
 2026-12-22T01:02:52Z,7905787,1582795,other,Will MrBeast Gaming's next video get between 40 and 45 million views in week 1?,2026-12-29T04:59:00Z,3799,0.468,0.4435,0.5565,0.5894,0.0024,33.9314,open,,,,v2
+2026-12-22T15:03:04Z,7908114,1583313,other,"Will ""Jingle Bell Rock - Bobby Helms"" be the Billboard Hot 100 #2 song for the week of January 2?",2026-12-29T23:59:00Z,2056,0.54,0.56,0.44,0.4725,0.0025,42.3288,open,,,,v2
+2026-12-22T15:03:04Z,7908114,1583313,other,"Will ""Jingle Bell Rock - Bobby Helms"" be the Billboard Hot 100 #2 song for the week of January 2?",2026-12-29T23:59:00Z,2056,0.54,0.56,0.44,0.4725,0.0025,42.3288,open,,,,v3
