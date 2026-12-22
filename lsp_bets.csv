@@ -317,8 +317,8 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-14T18:03:00Z,5178445,1114178,other,"Will ""Dune: Part Three"" score at least 80 on the Rotten Tomatoes Tomatometer?",2026-12-21T23:59:00Z,1787,0.39,0.385,0.615,0.6372,0.0023,31.3854,won,31.3854,11.3854,2026-12-21T18:03:28Z,v2
 2026-12-14T19:03:22Z,7819164,1561076,crypto,Will the price of XRP be above $0.80 on December 21?,2026-12-21T17:00:00Z,0,,0.305,0.695,0.732,0.002,27.3235,won,27.3235,7.3235,2026-12-21T18:03:29Z,v2
 2026-12-14T21:03:34Z,7819141,1561074,crypto,Will the price of Solana be above $55 on December 21?,2026-12-21T17:00:00Z,0,,0.58,0.42,0.4625,0.0025,43.2447,lost,0.0,-20.0,2026-12-21T18:03:29Z,v2
-2026-12-15T13:03:10Z,7747163,1545422,other,"Will ""Jingle Bell Rock - Bobby Helms"" be the Billboard Hot 100 #2 song for the week of December 26?",2026-12-22T23:59:00Z,2237,0.56,0.58,0.42,0.4425,0.0025,45.2014,open,,,,v2
-2026-12-15T13:03:10Z,7747163,1545422,other,"Will ""Jingle Bell Rock - Bobby Helms"" be the Billboard Hot 100 #2 song for the week of December 26?",2026-12-22T23:59:00Z,2237,0.56,0.58,0.42,0.4425,0.0025,45.2014,open,,,,v3
+2026-12-15T13:03:10Z,7747163,1545422,other,"Will ""Jingle Bell Rock - Bobby Helms"" be the Billboard Hot 100 #2 song for the week of December 26?",2026-12-22T23:59:00Z,2237,0.56,0.58,0.42,0.4425,0.0025,45.2014,lost,0.0,-20.0,2026-12-22T00:03:03Z,v2
+2026-12-15T13:03:10Z,7747163,1545422,other,"Will ""Jingle Bell Rock - Bobby Helms"" be the Billboard Hot 100 #2 song for the week of December 26?",2026-12-22T23:59:00Z,2237,0.56,0.58,0.42,0.4425,0.0025,45.2014,lost,0.0,-20.0,2026-12-22T00:03:03Z,v3
 2026-12-15T17:03:57Z,7837732,1566734,crypto,"Will the price of Ethereum be above $1,400 on December 22?",2026-12-22T17:00:00Z,0,,0.44,0.56,0.6024,0.0024,33.2005,open,,,,v2
 2026-12-15T17:03:58Z,7837771,1566736,crypto,"Will the price of Ethereum be between $1,300 and $1,400 on December 22?",2026-12-22T17:00:00Z,0,,0.305,0.695,0.7419,0.0019,26.9569,open,,,,v2
 2026-12-15T17:03:58Z,7837776,1566737,crypto,"Will the price of Bitcoin be above $44,000 on December 22?",2026-12-22T17:00:00Z,0,,0.58,0.42,0.4625,0.0025,43.2447,open,,,,v2
@@ -417,3 +417,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-21T18:03:48Z,7966404,1597572,crypto,Will the price of XRP be between $0.70 and $0.80 on December 28?,2026-12-28T17:00:00Z,0,,0.525,0.475,0.5225,0.0025,38.2778,open,,,,v2
 2026-12-21T18:03:49Z,7905787,1582795,other,Will MrBeast Gaming's next video get between 40 and 45 million views in week 1?,2026-12-29T04:59:00Z,3229,0.395,0.3295,0.6705,0.7121,0.0021,28.0876,open,,,,v3
 2026-12-21T22:03:26Z,7179132,1426898,other,"Will ""Jumanji: Open World"" score at least 50 on the Rotten Tomatoes Tomatometer?",2026-12-28T15:00:00Z,2850,0.59,0.465,0.535,0.5725,0.0025,34.9375,open,,,,v2
+2026-12-22T00:03:23Z,7298998,1450556,other,"Will ""Mr. Irrelevant"" score at least 80 on the Rotten Tomatoes Tomatometer?",2026-12-28T15:00:00Z,1669,0.33,0.53,0.47,0.5125,0.0025,39.0245,open,,,,v2
