@@ -431,3 +431,9 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-22T21:03:16Z,7985720,1602830,crypto,Will the price of XRP be above $0.80 on December 29?,2026-12-29T17:00:00Z,0,,0.3,0.7,0.732,0.002,27.3235,open,,,,v2
 2026-12-23T12:03:45Z,3347380,798125,politics,Will Marco Rubio announce a presidential run before 2028?,2026-12-31T00:00:00Z,60515,0.5,0.505,0.495,0.5125,0.0025,39.0245,open,,,,v3
 2026-12-23T16:03:46Z,3347380,798125,politics,Will Marco Rubio announce a presidential run before 2028?,2026-12-31T00:00:00Z,60587,0.52,0.5,0.5,0.5272,0.0025,37.9329,open,,,,v2
+2026-12-23T17:14:54Z,8013532,1608051,crypto,"Will the price of Ethereum be above $1,500 on December 30?",2026-12-30T17:00:00Z,0,,0.53,0.47,0.5125,0.0025,39.0245,open,,,,v2
+2026-12-23T17:14:55Z,8013592,1608078,crypto,"Will the price of Ethereum be between $1,400 and $1,500 on December 30?",2026-12-30T17:00:00Z,0,,0.3,0.7,0.7419,0.0019,26.9569,open,,,,v2
+2026-12-23T17:14:55Z,8013607,1608083,crypto,"Will the price of Bitcoin be above $48,000 on December 30?",2026-12-30T17:00:00Z,0,,0.39,0.61,0.6523,0.0023,30.6619,open,,,,v2
+2026-12-23T17:14:55Z,8013532,1608051,crypto,"Will the price of Ethereum be above $1,500 on December 30?",2026-12-30T17:00:00Z,0,,0.53,0.47,0.5125,0.0025,39.0245,open,,,,v3
+2026-12-23T17:14:55Z,8013592,1608078,crypto,"Will the price of Ethereum be between $1,400 and $1,500 on December 30?",2026-12-30T17:00:00Z,0,,0.3,0.7,0.7419,0.0019,26.9569,open,,,,v3
+2026-12-23T17:14:55Z,8013607,1608083,crypto,"Will the price of Bitcoin be above $48,000 on December 30?",2026-12-30T17:00:00Z,0,,0.39,0.61,0.6523,0.0023,30.6619,open,,,,v3
