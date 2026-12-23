@@ -328,12 +328,12 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-15T17:03:59Z,7837771,1566736,crypto,"Will the price of Ethereum be between $1,300 and $1,400 on December 22?",2026-12-22T17:00:00Z,0,,0.305,0.695,0.7419,0.0019,26.9569,won,26.9569,6.9569,2026-12-22T18:03:31Z,v3
 2026-12-15T20:03:23Z,7503886,1486517,world,"US x Iran effective ceasefire continues through December 22, 2026?",2026-12-23T04:59:00Z,73006,0.6,0.59,0.41,0.42,0.0,47.619,open,,,,v2
 2026-12-15T20:03:23Z,7503886,1486517,world,"US x Iran effective ceasefire continues through December 22, 2026?",2026-12-23T04:59:00Z,73006,0.6,0.59,0.41,0.42,0.0,47.619,open,,,,v3
-2026-12-16T01:03:48Z,7735539,1541855,economy,Will Canada's GDP growth rate MoM in October 2026 be between 0.0% and 0.1%?,2026-12-23T12:30:00Z,1738,0.37,0.355,0.645,0.6656,0.0022,30.0459,open,,,,v2
-2026-12-16T01:03:48Z,7735539,1541855,economy,Will Canada's GDP growth rate MoM in October 2026 be between 0.0% and 0.1%?,2026-12-23T12:30:00Z,1738,0.37,0.355,0.645,0.6656,0.0022,30.0459,open,,,,v3
-2026-12-16T02:02:53Z,7359595,1460857,other,Will Core PCE MoM be 0.2% in November?,2026-12-23T13:30:00Z,11111,0.6,0.6,0.4,0.4233,0.0024,47.2491,open,,,,v2
-2026-12-16T02:02:53Z,7359669,1460858,other,Will Core PCE YoY be 3.3% in November?,2026-12-23T13:30:00Z,2998,0.51,0.505,0.495,0.5125,0.0025,39.0245,open,,,,v2
-2026-12-16T02:02:54Z,7359708,1460879,other,Will PCE MoM be 0.1% in November?,2026-12-23T13:30:00Z,27,0.46,0.38,0.62,0.6622,0.0022,30.2003,open,,,,v2
-2026-12-16T02:02:54Z,7359595,1460857,other,Will Core PCE MoM be 0.2% in November?,2026-12-23T13:30:00Z,11111,0.6,0.6,0.4,0.4233,0.0024,47.2491,open,,,,v3
+2026-12-16T01:03:48Z,7735539,1541855,economy,Will Canada's GDP growth rate MoM in October 2026 be between 0.0% and 0.1%?,2026-12-23T12:30:00Z,1738,0.37,0.355,0.645,0.6656,0.0022,30.0459,won,30.0459,10.0459,2026-12-23T16:03:17Z,v2
+2026-12-16T01:03:48Z,7735539,1541855,economy,Will Canada's GDP growth rate MoM in October 2026 be between 0.0% and 0.1%?,2026-12-23T12:30:00Z,1738,0.37,0.355,0.645,0.6656,0.0022,30.0459,won,30.0459,10.0459,2026-12-23T16:03:17Z,v3
+2026-12-16T02:02:53Z,7359595,1460857,other,Will Core PCE MoM be 0.2% in November?,2026-12-23T13:30:00Z,11111,0.6,0.6,0.4,0.4233,0.0024,47.2491,lost,0.0,-20.0,2026-12-23T16:03:17Z,v2
+2026-12-16T02:02:53Z,7359669,1460858,other,Will Core PCE YoY be 3.3% in November?,2026-12-23T13:30:00Z,2998,0.51,0.505,0.495,0.5125,0.0025,39.0245,won,39.0245,19.0245,2026-12-23T16:03:17Z,v2
+2026-12-16T02:02:54Z,7359708,1460879,other,Will PCE MoM be 0.1% in November?,2026-12-23T13:30:00Z,27,0.46,0.38,0.62,0.6622,0.0022,30.2003,lost,0.0,-20.0,2026-12-23T16:03:18Z,v2
+2026-12-16T02:02:54Z,7359595,1460857,other,Will Core PCE MoM be 0.2% in November?,2026-12-23T13:30:00Z,11111,0.6,0.6,0.4,0.4233,0.0024,47.2491,lost,0.0,-20.0,2026-12-23T16:03:18Z,v3
 2026-12-16T03:04:34Z,5730959,1194191,other,Will General Mills Q2 organic net sales growth be between -1.5% and 0%?,2026-12-23T14:30:00Z,19468,0.32,0.335,0.665,0.6909,0.0109,28.9486,won,28.9486,8.9486,2026-12-17T15:03:36Z,v2
 2026-12-16T12:02:57Z,7751769,1546268,economy,Will Mexico’s November unemployment rate be less than or equal to 2.8%?,2026-12-24T00:00:00Z,4957,0.44,0.43,0.57,0.5824,0.0024,34.3385,open,,,,v2
 2026-12-16T12:02:57Z,7751769,1546268,economy,Will Mexico’s November unemployment rate be less than or equal to 2.8%?,2026-12-24T00:00:00Z,4957,0.44,0.43,0.57,0.5824,0.0024,34.3385,open,,,,v3
@@ -430,3 +430,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-22T18:03:46Z,7985515,1602754,crypto,"Will the price of Ethereum be above $1,500 on December 29?",2026-12-29T17:00:00Z,163,0.4,0.385,0.615,0.6423,0.0023,31.1379,open,,,,v3
 2026-12-22T21:03:16Z,7985720,1602830,crypto,Will the price of XRP be above $0.80 on December 29?,2026-12-29T17:00:00Z,0,,0.3,0.7,0.732,0.002,27.3235,open,,,,v2
 2026-12-23T12:03:45Z,3347380,798125,politics,Will Marco Rubio announce a presidential run before 2028?,2026-12-31T00:00:00Z,60515,0.5,0.505,0.495,0.5125,0.0025,39.0245,open,,,,v3
+2026-12-23T16:03:46Z,3347380,798125,politics,Will Marco Rubio announce a presidential run before 2028?,2026-12-31T00:00:00Z,60587,0.52,0.5,0.5,0.5272,0.0025,37.9329,open,,,,v2
