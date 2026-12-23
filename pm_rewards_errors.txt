@@ -7536,3 +7536,5 @@
 2026-12-23 10:02:03 minutes guard: about 1230 minutes used, ahead of schedule (1229 by now) -- this run is skipped to slow down
 2026-12-23 10:02:27 HTTP 422 for https://gamma-api.polymarket.com/markets?active=true&closed=false&limit=100&offset=2100&order=startDate&ascending=false&end_date_min=2026-12-26T10%3A02%3A14%2B00%3A00&end_date_max=2027-01-22T10%3A02%3A14%2B00%3A00: {"type":"validation error","error":"offset too large, use /markets/keyset for deeper pagination"}
 
+2026-12-23 11:03:21 HTTP 422 for https://gamma-api.polymarket.com/markets?active=true&closed=false&limit=100&offset=2100&order=startDate&ascending=false&end_date_min=2026-12-26T11%3A03%3A04%2B00%3A00&end_date_max=2027-01-22T11%3A03%3A04%2B00%3A00: {"type":"validation error","error":"offset too large, use /markets/keyset for deeper pagination"}
+
