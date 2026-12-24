@@ -447,3 +447,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-24T05:03:09Z,6612130,1304255,other,Will OpenAI’s valuation be between $1.00T and $1.15T at the end of December 2026?,2026-12-31T17:00:00Z,8329,0.508,0.484,0.516,0.5524,0.0124,36.2043,open,,,,v2
 2026-12-24T05:03:09Z,6612126,1304254,other,Will Meta’s market capitalization be between $1.75T and $1.875T at the end of December 2026?,2026-12-31T17:00:00Z,738,0.44,0.465,0.535,0.5723,0.0123,34.9455,open,,,,v3
 2026-12-24T09:03:07Z,7405304,1470387,other,Will NVIDIA (NVDA) close above $140 end of December?,2026-12-31T21:00:00Z,2937,0.62,0.555,0.445,0.4813,0.0125,41.5559,open,,,,v2
+2026-12-24T10:03:34Z,7405256,1470384,other,Will Tesla (TSLA) close above $400 end of December?,2026-12-31T21:00:00Z,754,0.16,0.42,0.58,0.6219,0.0119,32.1598,open,,,,v2
