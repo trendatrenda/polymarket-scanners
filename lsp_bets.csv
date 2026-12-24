@@ -441,3 +441,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-23T18:03:05Z,8013647,1608125,crypto,Will the price of Solana be above $60 on December 30?,2026-12-30T17:00:00Z,161,,0.425,0.575,0.6024,0.0024,33.2005,open,,,,v2
 2026-12-23T18:03:05Z,8013666,1608126,crypto,Will the price of XRP be between $0.70 and $0.80 on December 30?,2026-12-30T17:00:00Z,0,,0.525,0.475,0.5125,0.0025,39.0245,open,,,,v2
 2026-12-23T18:03:05Z,8013671,1608127,crypto,Will the price of XRP be above $0.80 on December 30?,2026-12-30T17:00:00Z,0,,0.305,0.695,0.732,0.002,27.3235,open,,,,v2
+2026-12-24T01:03:23Z,7592460,1508729,other,Will it snow in Cleveland on New Year's Eve 2026?,2026-12-31T12:00:00Z,1546,0.43,0.4,0.6,0.6224,0.0024,32.1359,open,,,,v2
+2026-12-24T01:03:23Z,7592460,1508729,other,Will it snow in Cleveland on New Year's Eve 2026?,2026-12-31T12:00:00Z,1546,0.43,0.4,0.6,0.6224,0.0024,32.1359,open,,,,v3
