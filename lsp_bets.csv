@@ -351,13 +351,13 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-16T23:59:39Z,7872211,1574067,world,"Russia x Ukraine prisoner exchange by December 23, 2026?",2026-12-24T04:59:00Z,0,,0.31,0.69,0.7345,0.0,27.2297,won,27.2297,7.2297,2026-12-24T08:03:11Z,v3
 2026-12-17T12:03:16Z,7735653,1541883,economy,Will Japan’s November 2026 unemployment rate be 2.4%?,2026-12-25T00:00:00Z,1384,0.46,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v2
 2026-12-17T12:03:16Z,7735653,1541883,economy,Will Japan’s November 2026 unemployment rate be 2.4%?,2026-12-25T00:00:00Z,1384,0.46,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v3
-2026-12-17T18:03:50Z,7882143,1577841,crypto,"Will the price of Ethereum be above $1,500 on December 24?",2026-12-24T17:00:00Z,6,,0.51,0.49,0.5325,0.0025,37.5593,open,,,,v2
-2026-12-17T18:03:50Z,7882169,1577844,crypto,"Will the price of Ethereum be between $1,500 and $1,600 on December 24?",2026-12-24T17:00:00Z,7,,0.315,0.685,0.722,0.002,27.7002,open,,,,v2
-2026-12-17T18:03:50Z,7882170,1577845,crypto,"Will the price of Bitcoin be above $46,000 on December 24?",2026-12-24T17:00:00Z,31,,0.535,0.465,0.4725,0.0025,42.3288,open,,,,v2
-2026-12-17T18:03:50Z,7882188,1577846,crypto,Will the price of Solana be between $50 and $60 on December 24?,2026-12-24T17:00:00Z,0,,0.535,0.465,0.4925,0.0025,40.6092,open,,,,v2
-2026-12-17T18:03:50Z,7882194,1577847,crypto,Will the price of Solana be above $60 on December 24?,2026-12-24T17:00:00Z,156,,0.385,0.615,0.6423,0.0023,31.1379,open,,,,v2
-2026-12-17T18:03:51Z,7882243,1577862,crypto,Will the price of XRP be between $0.70 and $0.80 on December 24?,2026-12-24T17:00:00Z,0,,0.49,0.51,0.5425,0.0025,36.8674,open,,,,v2
-2026-12-17T18:03:51Z,7882266,1577879,crypto,Will the price of XRP be above $0.80 on December 24?,2026-12-24T17:00:00Z,0,,0.375,0.625,0.6622,0.0022,30.2003,open,,,,v2
+2026-12-17T18:03:50Z,7882143,1577841,crypto,"Will the price of Ethereum be above $1,500 on December 24?",2026-12-24T17:00:00Z,6,,0.51,0.49,0.5325,0.0025,37.5593,lost,0.0,-20.0,2026-12-24T18:02:50Z,v2
+2026-12-17T18:03:50Z,7882169,1577844,crypto,"Will the price of Ethereum be between $1,500 and $1,600 on December 24?",2026-12-24T17:00:00Z,7,,0.315,0.685,0.722,0.002,27.7002,lost,0.0,-20.0,2026-12-24T18:02:50Z,v2
+2026-12-17T18:03:50Z,7882170,1577845,crypto,"Will the price of Bitcoin be above $46,000 on December 24?",2026-12-24T17:00:00Z,31,,0.535,0.465,0.4725,0.0025,42.3288,lost,0.0,-20.0,2026-12-24T18:02:51Z,v2
+2026-12-17T18:03:50Z,7882188,1577846,crypto,Will the price of Solana be between $50 and $60 on December 24?,2026-12-24T17:00:00Z,0,,0.535,0.465,0.4925,0.0025,40.6092,won,40.6092,20.6092,2026-12-24T18:02:51Z,v2
+2026-12-17T18:03:50Z,7882194,1577847,crypto,Will the price of Solana be above $60 on December 24?,2026-12-24T17:00:00Z,156,,0.385,0.615,0.6423,0.0023,31.1379,lost,0.0,-20.0,2026-12-24T18:02:51Z,v2
+2026-12-17T18:03:51Z,7882243,1577862,crypto,Will the price of XRP be between $0.70 and $0.80 on December 24?,2026-12-24T17:00:00Z,0,,0.49,0.51,0.5425,0.0025,36.8674,won,36.8674,16.8674,2026-12-24T18:02:51Z,v2
+2026-12-17T18:03:51Z,7882266,1577879,crypto,Will the price of XRP be above $0.80 on December 24?,2026-12-24T17:00:00Z,0,,0.375,0.625,0.6622,0.0022,30.2003,lost,0.0,-20.0,2026-12-24T18:02:51Z,v2
 2026-12-18T01:02:29Z,7348613,1458944,other,Will it snow in Milwaukee on Christmas 2026?,2026-12-25T12:00:00Z,429,0.38,0.32,0.68,0.609,0.0024,32.838,open,,,,v2
 2026-12-18T01:02:29Z,7348613,1458944,other,Will it snow in Milwaukee on Christmas 2026?,2026-12-25T12:00:00Z,429,0.38,0.32,0.68,0.609,0.0024,32.838,open,,,,v3
 2026-12-18T17:02:51Z,7657955,1523151,other,Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'?,2026-12-26T04:59:00Z,25931,0.35,0.38,0.62,0.6423,0.0023,31.1379,open,,,,v2
@@ -458,3 +458,9 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-24T17:03:14Z,690683,73902,crypto,"Will Variational launch a token by December 31, 2026?",2027-01-01T04:59:00Z,2079870,0.415,0.3945,0.6055,0.6181,0.0024,32.3561,open,,,,v3
 2026-12-24T17:03:15Z,1087074,138745,other,Will any AI model reach a Chatbot Arena score of at least 1550 by December 31?,2027-01-01T04:59:00Z,62713,0.33,0.325,0.675,0.6909,0.0109,28.9486,open,,,,v3
 2026-12-24T17:03:16Z,1348501,200713,economy,Will South Korea’s 2026 Annual Inflation be between 2.7% and 2.9%?,2027-01-01T04:59:00Z,62164,0.621,0.5945,0.4055,0.446,0.0025,44.8386,open,,,,v3
+2026-12-24T18:03:13Z,3359140,800948,other,Will Apple’s market capitalization be between $5.00T and $5.50T at the end of 2026?,2026-12-31T23:59:00Z,18976,0.44,0.585,0.415,0.4221,0.0121,47.3827,open,,,,v2
+2026-12-24T18:03:13Z,690683,73902,crypto,"Will Variational launch a token by December 31, 2026?",2027-01-01T04:59:00Z,2088121,0.345,0.3195,0.6805,0.6842,0.0022,29.2326,open,,,,v2
+2026-12-24T18:03:14Z,1087074,138745,other,Will any AI model reach a Chatbot Arena score of at least 1550 by December 31?,2027-01-01T04:59:00Z,62713,0.33,0.325,0.675,0.6909,0.0109,28.9486,open,,,,v2
+2026-12-24T18:03:15Z,1426260,227701,other,Will AI-chip export licensing become law this year?,2027-01-01T04:59:00Z,85884,0.34,0.3125,0.6875,0.7244,0.002,27.6074,open,,,,v2
+2026-12-24T18:03:18Z,3392758,808669,other,Will Microsoft be the third-largest company in the world by market cap on December 31?,2027-01-01T04:59:00Z,51643,0.61,0.47,0.53,0.5524,0.0124,36.2043,open,,,,v2
+2026-12-24T18:03:19Z,3566247,844456,other,Livvy Dunne and Paul Skenes engaged in 2026?,2027-01-01T04:59:00Z,5744,0.47,0.435,0.565,0.6024,0.0024,33.2005,open,,,,v2
