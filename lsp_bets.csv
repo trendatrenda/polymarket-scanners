@@ -335,8 +335,8 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-16T02:02:54Z,7359708,1460879,other,Will PCE MoM be 0.1% in November?,2026-12-23T13:30:00Z,27,0.46,0.38,0.62,0.6622,0.0022,30.2003,lost,0.0,-20.0,2026-12-23T16:03:18Z,v2
 2026-12-16T02:02:54Z,7359595,1460857,other,Will Core PCE MoM be 0.2% in November?,2026-12-23T13:30:00Z,11111,0.6,0.6,0.4,0.4233,0.0024,47.2491,lost,0.0,-20.0,2026-12-23T16:03:18Z,v3
 2026-12-16T03:04:34Z,5730959,1194191,other,Will General Mills Q2 organic net sales growth be between -1.5% and 0%?,2026-12-23T14:30:00Z,19468,0.32,0.335,0.665,0.6909,0.0109,28.9486,won,28.9486,8.9486,2026-12-17T15:03:36Z,v2
-2026-12-16T12:02:57Z,7751769,1546268,economy,Will Mexico’s November unemployment rate be less than or equal to 2.8%?,2026-12-24T00:00:00Z,4957,0.44,0.43,0.57,0.5824,0.0024,34.3385,open,,,,v2
-2026-12-16T12:02:57Z,7751769,1546268,economy,Will Mexico’s November unemployment rate be less than or equal to 2.8%?,2026-12-24T00:00:00Z,4957,0.44,0.43,0.57,0.5824,0.0024,34.3385,open,,,,v3
+2026-12-16T12:02:57Z,7751769,1546268,economy,Will Mexico’s November unemployment rate be less than or equal to 2.8%?,2026-12-24T00:00:00Z,4957,0.44,0.43,0.57,0.5824,0.0024,34.3385,lost,0.0,-20.0,2026-12-24T15:02:52Z,v2
+2026-12-16T12:02:57Z,7751769,1546268,economy,Will Mexico’s November unemployment rate be less than or equal to 2.8%?,2026-12-24T00:00:00Z,4957,0.44,0.43,0.57,0.5824,0.0024,34.3385,lost,0.0,-20.0,2026-12-24T15:02:53Z,v3
 2026-12-16T17:58:13Z,7866366,1572326,crypto,"Will the price of Ethereum be above $1,300 on December 23?",2026-12-23T17:00:00Z,0,,0.525,0.475,0.5001,0.0025,39.995,lost,0.0,-20.0,2026-12-23T18:02:42Z,v2
 2026-12-16T17:58:14Z,7866386,1572328,crypto,"Will the price of Ethereum be between $1,300 and $1,400 on December 23?",2026-12-23T17:00:00Z,0,,0.3,0.7,0.7419,0.0019,26.9569,won,26.9569,6.9569,2026-12-23T18:02:42Z,v2
 2026-12-16T17:58:14Z,7866404,1572330,crypto,Will the price of Solana be between $40 and $50 on December 23?,2026-12-23T17:00:00Z,39,0.26,0.3,0.7,0.732,0.002,27.3235,won,27.3235,7.3235,2026-12-23T18:02:43Z,v2
@@ -372,10 +372,10 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-18T19:03:46Z,7905994,1582829,crypto,Will the price of XRP be above $0.80 on December 25?,2026-12-25T17:00:00Z,0,,0.32,0.68,0.7121,0.0021,28.0876,open,,,,v2
 2026-12-18T21:08:15Z,7908113,1583314,other,"Will ""Last Christmas - Wham!"" be the #1 song this week?",2026-12-25T23:59:00Z,0,,0.5,0.5,0.3238,0.0022,61.7755,open,,,,v2
 2026-12-19T00:30:30Z,7913090,1584206,economy,Will MicroStrategy (MSTR) hit (HIGH) $65 Week of December 21 2026?,2026-12-25T21:00:00Z,0,,0.455,0.545,0.5926,0.0122,33.7496,open,,,,v2
-2026-12-19T01:02:52Z,7912777,1584181,other,"Will Meta Platforms, Inc. (META) hit (HIGH) $740 Week of December 21 2026?",2026-12-25T21:00:00Z,0,,0.35,0.65,0.6909,0.0109,28.9486,open,,,,v2
+2026-12-19T01:02:52Z,7912777,1584181,other,"Will Meta Platforms, Inc. (META) hit (HIGH) $740 Week of December 21 2026?",2026-12-25T21:00:00Z,0,,0.35,0.65,0.6909,0.0109,28.9486,lost,0.0,-20.0,2026-12-24T15:02:56Z,v2
 2026-12-19T01:02:53Z,7912828,1584185,other,"Will Tesla, Inc. (TSLA) hit (LOW) $382.50 Week of December 21 2026?",2026-12-25T21:00:00Z,0,,0.485,0.515,0.5535,0.0124,36.1345,open,,,,v2
 2026-12-19T01:02:53Z,7912863,1584188,other,Will NVIDIA (NVDA) hit (HIGH) $148 Week of December 21 2026?,2026-12-25T21:00:00Z,35,,0.455,0.545,0.5823,0.0123,34.3492,open,,,,v2
-2026-12-19T01:02:57Z,7913062,1584204,other,"Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $77.50 Week of December 21 2026?",2026-12-25T21:00:00Z,0,,0.46,0.54,0.5142,0.0125,38.8937,open,,,,v2
+2026-12-19T01:02:57Z,7913062,1584204,other,"Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $77.50 Week of December 21 2026?",2026-12-25T21:00:00Z,0,,0.46,0.54,0.5142,0.0125,38.8937,lost,0.0,-20.0,2026-12-24T15:02:56Z,v2
 2026-12-19T01:02:58Z,7913107,1584207,other,Will SK hynix (SKHY) hit (LOW) $126 Week of December 21 2026?,2026-12-25T21:00:00Z,0,,0.535,0.465,0.5125,0.0125,39.0244,lost,0.0,-20.0,2026-12-22T15:02:53Z,v2
 2026-12-19T02:02:59Z,7912661,1584151,other,Will Amazon (AMZN) finish week of December 21 above $245?,2026-12-25T21:00:00Z,0,,0.5,0.5,0.4589,0.0124,43.5855,open,,,,v2
 2026-12-19T02:03:06Z,7913046,1584203,crypto,"Will Coinbase Global, Inc. (COIN) hit (HIGH) $102.50 Week of December 21 2026?",2026-12-25T21:00:00Z,0,,0.43,0.57,0.6159,0.012,32.4717,open,,,,v2
@@ -450,3 +450,6 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-24T10:03:34Z,7405256,1470384,other,Will Tesla (TSLA) close above $400 end of December?,2026-12-31T21:00:00Z,754,0.16,0.42,0.58,0.6219,0.0119,32.1598,open,,,,v2
 2026-12-24T11:03:31Z,2038086,400888,other,Will Lana Nusseibeh be the next Secretary-General of the United Nations?,2026-12-31T00:00:00Z,59275,0.31,0.3,0.7,0.7121,0.0021,28.0876,open,,,,v2
 2026-12-24T11:03:33Z,7405509,1470403,other,Will Micron (MU) close above $760 end of December?,2026-12-31T21:00:00Z,2638,0.75,0.585,0.415,0.4612,0.0124,43.3607,open,,,,v2
+2026-12-24T15:03:15Z,7405037,1470357,other,Will Microsoft (MSFT) close above $465 end of December?,2026-12-31T21:00:00Z,0,,0.45,0.55,0.5922,0.0122,33.7735,open,,,,v2
+2026-12-24T15:03:15Z,7405150,1470365,other,Will Google (GOOGL) close above $290 end of December?,2026-12-31T21:00:00Z,73,0.32,0.585,0.415,0.4512,0.0123,44.3247,open,,,,v2
+2026-12-24T15:03:15Z,7405226,1470379,other,Will Meta (META) close above $740 end of December?,2026-12-31T21:00:00Z,75,0.13,0.5,0.5,0.5425,0.0125,36.8694,open,,,,v2
