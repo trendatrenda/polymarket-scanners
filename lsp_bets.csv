@@ -448,3 +448,5 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-24T05:03:09Z,6612126,1304254,other,Will Meta’s market capitalization be between $1.75T and $1.875T at the end of December 2026?,2026-12-31T17:00:00Z,738,0.44,0.465,0.535,0.5723,0.0123,34.9455,open,,,,v3
 2026-12-24T09:03:07Z,7405304,1470387,other,Will NVIDIA (NVDA) close above $140 end of December?,2026-12-31T21:00:00Z,2937,0.62,0.555,0.445,0.4813,0.0125,41.5559,open,,,,v2
 2026-12-24T10:03:34Z,7405256,1470384,other,Will Tesla (TSLA) close above $400 end of December?,2026-12-31T21:00:00Z,754,0.16,0.42,0.58,0.6219,0.0119,32.1598,open,,,,v2
+2026-12-24T11:03:31Z,2038086,400888,other,Will Lana Nusseibeh be the next Secretary-General of the United Nations?,2026-12-31T00:00:00Z,59275,0.31,0.3,0.7,0.7121,0.0021,28.0876,open,,,,v2
+2026-12-24T11:03:33Z,7405509,1470403,other,Will Micron (MU) close above $760 end of December?,2026-12-31T21:00:00Z,2638,0.75,0.585,0.415,0.4612,0.0124,43.3607,open,,,,v2
