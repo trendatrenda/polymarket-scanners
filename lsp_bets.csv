@@ -31,7 +31,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-11-22T17:03:15Z,6027318,1231993,politics,Will PNV win fewer than 4 seats in the 2026 Spanish general election?,2026-11-30T04:59:00Z,3338,0.546,0.5215,0.4785,0.5225,0.0125,38.2779,lost,0.0,-20.0,2026-12-08T10:02:34Z,v2
 2026-11-22T17:03:16Z,6027325,1231994,politics,Will BNG win exactly 2 seats in the 2026 Spanish general election?,2026-11-30T04:59:00Z,3808,0.61,0.595,0.405,0.4322,0.0122,46.277,lost,0.0,-20.0,2026-12-18T10:02:49Z,v2
 2026-11-22T17:03:16Z,6027339,1231997,politics,Will PP receive between 30% and 32% of the vote in the 2026 Spanish general election?,2026-11-30T04:59:00Z,7287,0.45,0.415,0.585,0.6021,0.0121,33.2173,won,33.2173,13.2173,2026-12-12T13:02:14Z,v2
-2026-11-22T17:03:16Z,6027370,1231999,politics,Will Vox receive between 16% and 18% of the vote in the 2026 Spanish general election?,2026-11-30T04:59:00Z,8755,0.33,0.32,0.68,0.7105,0.0105,28.1492,open,,,,v2
+2026-11-22T17:03:16Z,6027370,1231999,politics,Will Vox receive between 16% and 18% of the vote in the 2026 Spanish general election?,2026-11-30T04:59:00Z,8755,0.33,0.32,0.68,0.7105,0.0105,28.1492,lost,0.0,-20.0,2026-12-25T02:04:14Z,v2
 2026-11-22T17:03:17Z,6027430,1232024,politics,Spain General Election: PSOE gains seats?,2026-11-30T04:59:00Z,15457,0.31,0.32,0.68,0.6909,0.0109,28.9486,won,28.9486,8.9486,2026-12-08T10:02:34Z,v2
 2026-11-22T17:03:17Z,6029137,1232330,politics,Will PSOE win the most seats in Biscay in the 2026 Spanish general election?,2026-11-30T04:59:00Z,8492,0.41,0.385,0.615,0.6417,0.0117,31.1694,lost,0.0,-20.0,2026-12-08T12:02:26Z,v2
 2026-11-22T17:03:17Z,6029248,1232335,politics,Will PSOE win the most seats in Badajoz in the 2026 Spanish general election?,2026-11-30T04:59:00Z,6719,0.33,0.345,0.655,0.6909,0.0109,28.9486,won,28.9486,8.9486,2026-11-30T07:02:17Z,v2
@@ -349,8 +349,8 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-16T23:59:39Z,7872211,1574067,world,"Russia x Ukraine prisoner exchange by December 23, 2026?",2026-12-24T04:59:00Z,0,,0.31,0.69,0.7345,0.0,27.2297,won,27.2297,7.2297,2026-12-24T08:03:11Z,v2
 2026-12-16T23:59:39Z,7872197,1574057,world,"Will Russia and Ukraine hold any diplomatic meeting by December 23, 2026?",2026-12-24T04:59:00Z,0,,0.3,0.7,0.7309,0.0,27.3649,won,27.3649,7.3649,2026-12-24T08:03:11Z,v3
 2026-12-16T23:59:39Z,7872211,1574067,world,"Russia x Ukraine prisoner exchange by December 23, 2026?",2026-12-24T04:59:00Z,0,,0.31,0.69,0.7345,0.0,27.2297,won,27.2297,7.2297,2026-12-24T08:03:11Z,v3
-2026-12-17T12:03:16Z,7735653,1541883,economy,Will Japan’s November 2026 unemployment rate be 2.4%?,2026-12-25T00:00:00Z,1384,0.46,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v2
-2026-12-17T12:03:16Z,7735653,1541883,economy,Will Japan’s November 2026 unemployment rate be 2.4%?,2026-12-25T00:00:00Z,1384,0.46,0.45,0.55,0.5625,0.0025,35.5578,open,,,,v3
+2026-12-17T12:03:16Z,7735653,1541883,economy,Will Japan’s November 2026 unemployment rate be 2.4%?,2026-12-25T00:00:00Z,1384,0.46,0.45,0.55,0.5625,0.0025,35.5578,won,35.5578,15.5578,2026-12-25T02:04:14Z,v2
+2026-12-17T12:03:16Z,7735653,1541883,economy,Will Japan’s November 2026 unemployment rate be 2.4%?,2026-12-25T00:00:00Z,1384,0.46,0.45,0.55,0.5625,0.0025,35.5578,won,35.5578,15.5578,2026-12-25T02:04:15Z,v3
 2026-12-17T18:03:50Z,7882143,1577841,crypto,"Will the price of Ethereum be above $1,500 on December 24?",2026-12-24T17:00:00Z,6,,0.51,0.49,0.5325,0.0025,37.5593,lost,0.0,-20.0,2026-12-24T18:02:50Z,v2
 2026-12-17T18:03:50Z,7882169,1577844,crypto,"Will the price of Ethereum be between $1,500 and $1,600 on December 24?",2026-12-24T17:00:00Z,7,,0.315,0.685,0.722,0.002,27.7002,lost,0.0,-20.0,2026-12-24T18:02:50Z,v2
 2026-12-17T18:03:50Z,7882170,1577845,crypto,"Will the price of Bitcoin be above $46,000 on December 24?",2026-12-24T17:00:00Z,31,,0.535,0.465,0.4725,0.0025,42.3288,lost,0.0,-20.0,2026-12-24T18:02:51Z,v2
