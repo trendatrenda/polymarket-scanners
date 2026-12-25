@@ -477,3 +477,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-25T00:04:02Z,3392722,808659,other,Will Alphabet be the second-largest company in the world by market cap on December 31?,2027-01-01T04:59:00Z,29463,0.6,0.59,0.41,0.4423,0.0123,45.2228,open,,,,v2
 2026-12-25T18:03:05Z,8039305,1616885,crypto,"Will the price of Bitcoin be above $50,000 on January 1?",2027-01-01T17:00:00Z,130,,0.43,0.57,0.6094,0.0024,32.8218,open,,,,v2
 2026-12-25T21:03:12Z,8039336,1616913,crypto,Will the price of Solana be above $60 on January 1?,2027-01-01T17:00:00Z,0,,0.56,0.44,0.4825,0.0025,41.4511,open,,,,v2
+2026-12-25T22:03:03Z,8039254,1616871,crypto,"Will the price of Ethereum be above $1,600 on January 1?",2027-01-01T17:00:00Z,0,,0.455,0.545,0.5824,0.0024,34.3385,open,,,,v2
