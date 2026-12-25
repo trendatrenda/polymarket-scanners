@@ -326,8 +326,8 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-15T17:03:58Z,7837863,1566740,crypto,Will the price of XRP be between $0.70 and $0.80 on December 22?,2026-12-22T17:00:00Z,0,,0.545,0.455,0.5025,0.0025,39.801,lost,0.0,-20.0,2026-12-22T18:03:31Z,v2
 2026-12-15T17:03:59Z,7837732,1566734,crypto,"Will the price of Ethereum be above $1,400 on December 22?",2026-12-22T17:00:00Z,0,,0.44,0.56,0.6024,0.0024,33.2005,lost,0.0,-20.0,2026-12-22T18:03:31Z,v3
 2026-12-15T17:03:59Z,7837771,1566736,crypto,"Will the price of Ethereum be between $1,300 and $1,400 on December 22?",2026-12-22T17:00:00Z,0,,0.305,0.695,0.7419,0.0019,26.9569,won,26.9569,6.9569,2026-12-22T18:03:31Z,v3
-2026-12-15T20:03:23Z,7503886,1486517,world,"US x Iran effective ceasefire continues through December 22, 2026?",2026-12-23T04:59:00Z,73006,0.6,0.59,0.41,0.42,0.0,47.619,open,,,,v2
-2026-12-15T20:03:23Z,7503886,1486517,world,"US x Iran effective ceasefire continues through December 22, 2026?",2026-12-23T04:59:00Z,73006,0.6,0.59,0.41,0.42,0.0,47.619,open,,,,v3
+2026-12-15T20:03:23Z,7503886,1486517,world,"US x Iran effective ceasefire continues through December 22, 2026?",2026-12-23T04:59:00Z,73006,0.6,0.59,0.41,0.42,0.0,47.619,lost,0.0,-20.0,2026-12-25T23:55:53Z,v2
+2026-12-15T20:03:23Z,7503886,1486517,world,"US x Iran effective ceasefire continues through December 22, 2026?",2026-12-23T04:59:00Z,73006,0.6,0.59,0.41,0.42,0.0,47.619,lost,0.0,-20.0,2026-12-25T23:55:53Z,v3
 2026-12-16T01:03:48Z,7735539,1541855,economy,Will Canada's GDP growth rate MoM in October 2026 be between 0.0% and 0.1%?,2026-12-23T12:30:00Z,1738,0.37,0.355,0.645,0.6656,0.0022,30.0459,won,30.0459,10.0459,2026-12-23T16:03:17Z,v2
 2026-12-16T01:03:48Z,7735539,1541855,economy,Will Canada's GDP growth rate MoM in October 2026 be between 0.0% and 0.1%?,2026-12-23T12:30:00Z,1738,0.37,0.355,0.645,0.6656,0.0022,30.0459,won,30.0459,10.0459,2026-12-23T16:03:17Z,v3
 2026-12-16T02:02:53Z,7359595,1460857,other,Will Core PCE MoM be 0.2% in November?,2026-12-23T13:30:00Z,11111,0.6,0.6,0.4,0.4233,0.0024,47.2491,lost,0.0,-20.0,2026-12-23T16:03:17Z,v2
