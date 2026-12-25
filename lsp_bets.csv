@@ -474,3 +474,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-24T19:02:31Z,1348501,200713,economy,Will South Korea’s 2026 Annual Inflation be between 2.7% and 2.9%?,2027-01-01T04:59:00Z,62389,0.621,0.538,0.462,0.4835,0.0025,41.363,open,,,,v2
 2026-12-24T19:02:34Z,2870602,688063,other,"Will the Ornn H200 Index be between $4.50 and $5.00 on December 31, 2026?",2027-01-01T04:59:00Z,6441,0.263,0.312,0.688,0.7361,0.0,27.1684,open,,,,v2
 2026-12-24T21:03:17Z,2870572,688041,other,"Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?",2027-01-01T04:59:00Z,32585,0.537,0.57,0.43,0.4605,0.0,43.4347,open,,,,v2
+2026-12-25T00:04:02Z,3392722,808659,other,Will Alphabet be the second-largest company in the world by market cap on December 31?,2027-01-01T04:59:00Z,29463,0.6,0.59,0.41,0.4423,0.0123,45.2228,open,,,,v2
