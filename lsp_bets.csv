@@ -415,10 +415,10 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-21T18:03:48Z,7966384,1597570,crypto,Will the price of Solana be between $50 and $60 on December 28?,2026-12-28T17:00:00Z,0,,0.565,0.435,0.4725,0.0025,42.3288,open,,,,v2
 2026-12-21T18:03:48Z,7966389,1597571,crypto,Will the price of Solana be above $60 on December 28?,2026-12-28T17:00:00Z,0,,0.315,0.685,0.7121,0.0021,28.0876,open,,,,v2
 2026-12-21T18:03:48Z,7966404,1597572,crypto,Will the price of XRP be between $0.70 and $0.80 on December 28?,2026-12-28T17:00:00Z,0,,0.525,0.475,0.5225,0.0025,38.2778,open,,,,v2
-2026-12-21T18:03:49Z,7905787,1582795,other,Will MrBeast Gaming's next video get between 40 and 45 million views in week 1?,2026-12-29T04:59:00Z,3229,0.395,0.3295,0.6705,0.7121,0.0021,28.0876,open,,,,v3
+2026-12-21T18:03:49Z,7905787,1582795,other,Will MrBeast Gaming's next video get between 40 and 45 million views in week 1?,2026-12-29T04:59:00Z,3229,0.395,0.3295,0.6705,0.7121,0.0021,28.0876,lost,0.0,-20.0,2026-12-26T20:02:49Z,v3
 2026-12-21T22:03:26Z,7179132,1426898,other,"Will ""Jumanji: Open World"" score at least 50 on the Rotten Tomatoes Tomatometer?",2026-12-28T15:00:00Z,2850,0.59,0.465,0.535,0.5725,0.0025,34.9375,open,,,,v2
 2026-12-22T00:03:23Z,7298998,1450556,other,"Will ""Mr. Irrelevant"" score at least 80 on the Rotten Tomatoes Tomatometer?",2026-12-28T15:00:00Z,1669,0.33,0.53,0.47,0.5125,0.0025,39.0245,open,,,,v2
-2026-12-22T01:02:52Z,7905787,1582795,other,Will MrBeast Gaming's next video get between 40 and 45 million views in week 1?,2026-12-29T04:59:00Z,3799,0.468,0.4435,0.5565,0.5894,0.0024,33.9314,open,,,,v2
+2026-12-22T01:02:52Z,7905787,1582795,other,Will MrBeast Gaming's next video get between 40 and 45 million views in week 1?,2026-12-29T04:59:00Z,3799,0.468,0.4435,0.5565,0.5894,0.0024,33.9314,lost,0.0,-20.0,2026-12-26T20:02:50Z,v2
 2026-12-22T15:03:04Z,7908114,1583313,other,"Will ""Jingle Bell Rock - Bobby Helms"" be the Billboard Hot 100 #2 song for the week of January 2?",2026-12-29T23:59:00Z,2056,0.54,0.56,0.44,0.4725,0.0025,42.3288,open,,,,v2
 2026-12-22T15:03:04Z,7908114,1583313,other,"Will ""Jingle Bell Rock - Bobby Helms"" be the Billboard Hot 100 #2 song for the week of January 2?",2026-12-29T23:59:00Z,2056,0.54,0.56,0.44,0.4725,0.0025,42.3288,open,,,,v3
 2026-12-22T18:03:45Z,7985515,1602754,crypto,"Will the price of Ethereum be above $1,500 on December 29?",2026-12-29T17:00:00Z,163,0.4,0.385,0.615,0.6423,0.0023,31.1379,open,,,,v2
@@ -500,3 +500,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-26T19:02:56Z,8057160,1621469,crypto,"Will the price of Ethereum be above $1,600 on January 2?",2027-01-02T17:00:00Z,0,,0.44,0.56,0.5924,0.0024,33.7599,open,,,,v3
 2026-12-26T19:02:56Z,8057181,1621471,crypto,"Will the price of Ethereum be between $1,500 and $1,600 on January 2?",2027-01-02T17:00:00Z,0,,0.34,0.66,0.6921,0.0021,28.8959,open,,,,v3
 2026-12-26T19:02:56Z,8057184,1621472,crypto,"Will the price of Bitcoin be above $50,000 on January 2?",2027-01-02T17:00:00Z,578,0.44,0.455,0.545,0.5625,0.0025,35.5578,open,,,,v3
+2026-12-26T20:03:20Z,8057264,1621513,crypto,Will the price of XRP be above $0.80 on January 2?,2027-01-02T17:00:00Z,0,,0.525,0.475,0.5225,0.0025,38.2778,open,,,,v2
