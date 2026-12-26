@@ -388,15 +388,15 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-19T06:02:49Z,7912843,1584186,other,Will NVIDIA (NVDA) finish week of December 21 above $145?,2026-12-25T21:00:00Z,0,,0.31,0.69,0.7338,0.01,27.2552,won,27.2552,7.2552,2026-12-24T18:42:03Z,v2
 2026-12-19T07:03:21Z,7913188,1584213,other,Will Silver (XAGUSD) hit (HIGH) $44 Week of December 21 2026?,2026-12-25T22:00:00Z,0,,0.505,0.495,0.5396,0.0125,37.0648,won,37.0648,17.0648,2026-12-24T20:02:49Z,v2
 2026-12-19T08:02:51Z,7912761,1584180,other,Will Meta (META) finish week of December 21 above $680?,2026-12-25T21:00:00Z,0,,0.58,0.42,0.1944,0.0076,102.8873,lost,0.0,-20.0,2026-12-24T18:42:04Z,v2
-2026-12-19T20:03:14Z,7926555,1587488,crypto,"Will the price of Ethereum be above $1,600 on December 26?",2026-12-26T17:00:00Z,0,,0.33,0.67,0.7021,0.0021,28.486,open,,,,v2
-2026-12-19T20:03:14Z,7926575,1587489,crypto,"Will the price of Ethereum be between $1,500 and $1,600 on December 26?",2026-12-26T17:00:00Z,0,,0.3,0.7,0.7419,0.0019,26.9569,open,,,,v2
-2026-12-19T20:03:14Z,7926578,1587490,crypto,"Will the price of Bitcoin be above $48,000 on December 26?",2026-12-26T17:00:00Z,0,,0.39,0.61,0.6323,0.0023,31.629,open,,,,v2
-2026-12-19T20:03:14Z,7926594,1587491,crypto,Will the price of Solana be between $50 and $60 on December 26?,2026-12-26T17:00:00Z,0,,0.475,0.525,0.5625,0.0025,35.5578,open,,,,v2
-2026-12-19T20:03:15Z,7926601,1587492,crypto,Will the price of Solana be above $60 on December 26?,2026-12-26T17:00:00Z,0,,0.475,0.525,0.5525,0.0025,36.2007,open,,,,v2
-2026-12-19T20:03:15Z,7926647,1587503,crypto,Will the price of XRP be between $0.70 and $0.80 on December 26?,2026-12-26T17:00:00Z,0,,0.48,0.52,0.5625,0.0025,35.5578,open,,,,v2
-2026-12-19T20:03:15Z,7926662,1587519,crypto,Will the price of XRP be above $0.80 on December 26?,2026-12-26T17:00:00Z,0,,0.43,0.57,0.6024,0.0024,33.2005,open,,,,v2
-2026-12-19T20:03:15Z,7926555,1587488,crypto,"Will the price of Ethereum be above $1,600 on December 26?",2026-12-26T17:00:00Z,0,,0.33,0.67,0.7021,0.0021,28.486,open,,,,v3
-2026-12-19T20:03:15Z,7926575,1587489,crypto,"Will the price of Ethereum be between $1,500 and $1,600 on December 26?",2026-12-26T17:00:00Z,0,,0.3,0.7,0.7419,0.0019,26.9569,open,,,,v3
+2026-12-19T20:03:14Z,7926555,1587488,crypto,"Will the price of Ethereum be above $1,600 on December 26?",2026-12-26T17:00:00Z,0,,0.33,0.67,0.7021,0.0021,28.486,won,28.486,8.486,2026-12-26T18:02:37Z,v2
+2026-12-19T20:03:14Z,7926575,1587489,crypto,"Will the price of Ethereum be between $1,500 and $1,600 on December 26?",2026-12-26T17:00:00Z,0,,0.3,0.7,0.7419,0.0019,26.9569,lost,0.0,-20.0,2026-12-26T18:02:37Z,v2
+2026-12-19T20:03:14Z,7926578,1587490,crypto,"Will the price of Bitcoin be above $48,000 on December 26?",2026-12-26T17:00:00Z,0,,0.39,0.61,0.6323,0.0023,31.629,lost,0.0,-20.0,2026-12-26T18:02:38Z,v2
+2026-12-19T20:03:14Z,7926594,1587491,crypto,Will the price of Solana be between $50 and $60 on December 26?,2026-12-26T17:00:00Z,0,,0.475,0.525,0.5625,0.0025,35.5578,won,35.5578,15.5578,2026-12-26T18:02:38Z,v2
+2026-12-19T20:03:15Z,7926601,1587492,crypto,Will the price of Solana be above $60 on December 26?,2026-12-26T17:00:00Z,0,,0.475,0.525,0.5525,0.0025,36.2007,lost,0.0,-20.0,2026-12-26T18:02:38Z,v2
+2026-12-19T20:03:15Z,7926647,1587503,crypto,Will the price of XRP be between $0.70 and $0.80 on December 26?,2026-12-26T17:00:00Z,0,,0.48,0.52,0.5625,0.0025,35.5578,won,35.5578,15.5578,2026-12-26T18:02:38Z,v2
+2026-12-19T20:03:15Z,7926662,1587519,crypto,Will the price of XRP be above $0.80 on December 26?,2026-12-26T17:00:00Z,0,,0.43,0.57,0.6024,0.0024,33.2005,lost,0.0,-20.0,2026-12-26T18:02:38Z,v2
+2026-12-19T20:03:15Z,7926555,1587488,crypto,"Will the price of Ethereum be above $1,600 on December 26?",2026-12-26T17:00:00Z,0,,0.33,0.67,0.7021,0.0021,28.486,won,28.486,8.486,2026-12-26T18:02:38Z,v3
+2026-12-19T20:03:15Z,7926575,1587489,crypto,"Will the price of Ethereum be between $1,500 and $1,600 on December 26?",2026-12-26T17:00:00Z,0,,0.3,0.7,0.7419,0.0019,26.9569,lost,0.0,-20.0,2026-12-26T18:02:38Z,v3
 2026-12-20T00:02:53Z,7660108,1523636,other,"Will ""Jumanji: Open World"" Opening Weekend Box Office be at least 65m?",2026-12-27T12:00:00Z,2921,0.31,0.325,0.675,0.7149,0.002,27.9752,open,,,,v3
 2026-12-20T00:02:53Z,7678724,1528793,other,"Will ""Werwulf"" Opening Weekend Box Office be between 16m and 20m?",2026-12-27T12:00:00Z,781,0.35,0.36,0.64,0.6523,0.0023,30.6619,open,,,,v3
 2026-12-20T12:03:15Z,7908749,1583710,other,Will there be 0 earthquakes of 6.5 or above magnitude worldwide?,2026-12-27T23:59:00Z,166,0.49,0.485,0.515,0.5385,0.0025,37.1425,open,,,,v3
@@ -490,3 +490,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-26T17:03:18Z,7745742,1545200,world,"Will ""Hot Dogs, Horseshoes & Hand Grenades"" win VR Game of the Year at the 2026 Steam Awards?",2027-01-03T04:59:00Z,7937,0.37,0.39,0.61,0.6547,0.0023,30.5478,open,,,,v3
 2026-12-26T17:03:18Z,7745748,1545201,world,"Will ""No Man's Sky"" win Labor of Love at the 2026 Steam Awards?",2027-01-03T04:59:00Z,4916,0.62,0.585,0.415,0.4425,0.0025,45.2014,open,,,,v3
 2026-12-26T17:03:18Z,7745801,1545205,world,"Will ""Probably Stolen - Cyberpunk Shopkeeper Sim"" win This Is My Job Now at the 2026 Steam Awards?",2027-01-03T04:59:00Z,3195,0.556,0.5505,0.4495,0.4815,0.0025,41.5372,open,,,,v3
+2026-12-26T18:02:58Z,7745864,1545210,world,"Will ""The Blood of Dawnwalker"" win Outstanding Story-Rich Game at the 2026 Steam Awards?",2027-01-03T04:59:00Z,3643,0.25,0.3115,0.6885,0.7061,0.0021,28.3252,open,,,,v2
