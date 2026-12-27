@@ -463,7 +463,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-24T18:03:14Z,1087074,138745,other,Will any AI model reach a Chatbot Arena score of at least 1550 by December 31?,2027-01-01T04:59:00Z,62713,0.33,0.325,0.675,0.6909,0.0109,28.9486,open,,,,v2
 2026-12-24T18:03:15Z,1426260,227701,other,Will AI-chip export licensing become law this year?,2027-01-01T04:59:00Z,85884,0.34,0.3125,0.6875,0.7244,0.002,27.6074,open,,,,v2
 2026-12-24T18:03:18Z,3392758,808669,other,Will Microsoft be the third-largest company in the world by market cap on December 31?,2027-01-01T04:59:00Z,51643,0.61,0.47,0.53,0.5524,0.0124,36.2043,open,,,,v2
-2026-12-24T18:03:19Z,3566247,844456,other,Livvy Dunne and Paul Skenes engaged in 2026?,2027-01-01T04:59:00Z,5744,0.47,0.435,0.565,0.6024,0.0024,33.2005,open,,,,v2
+2026-12-24T18:03:19Z,3566247,844456,other,Livvy Dunne and Paul Skenes engaged in 2026?,2027-01-01T04:59:00Z,5744,0.47,0.435,0.565,0.6024,0.0024,33.2005,lost,0.0,-20.0,2026-12-27T20:02:58Z,v2
 2026-12-24T18:42:26Z,8024361,1612446,crypto,"Will the price of Ethereum be above $1,600 on December 31?",2026-12-31T17:00:00Z,0,,0.325,0.675,0.7021,0.0021,28.486,open,,,,v2
 2026-12-24T18:42:26Z,8024401,1612458,crypto,"Will the price of Bitcoin be above $48,000 on December 31?",2026-12-31T17:00:00Z,8,,0.585,0.415,0.4325,0.0025,46.248,open,,,,v2
 2026-12-24T18:42:26Z,8024414,1612459,crypto,"Will the price of Ethereum be between $1,500 and $1,600 on December 31?",2026-12-31T17:00:00Z,0,,0.335,0.665,0.7021,0.0021,28.486,open,,,,v2
@@ -505,3 +505,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-27T17:03:43Z,7153006,1418976,world,Will Andrew Scott win Best Actor at the 32nd Critics Choice Awards?,2027-01-04T04:59:00Z,2707,0.3,0.3,0.7,0.7302,0.002,27.3913,open,,,,v3
 2026-12-27T17:03:43Z,7153059,1418994,world,Will Paul Giamatti win Best Supporting Actor at the 32nd Critics Choice Awards?,2027-01-04T04:59:00Z,3122,0.39,0.365,0.635,0.6623,0.0022,30.1959,open,,,,v3
 2026-12-27T17:03:43Z,7153229,1418995,world,Will Amanda Seyfried win Best Supporting Actress at the 32nd Critics Choice Awards?,2027-01-04T04:59:00Z,8460,0.53,0.53,0.47,0.4998,0.0025,40.0145,open,,,,v3
+2026-12-27T20:03:16Z,8056081,1621319,other,Will there be 0 earthquakes of 6.5 or above magnitude worldwide?,2027-01-03T23:59:00Z,3226,0.42,0.425,0.575,0.5903,0.0024,33.879,open,,,,v2
