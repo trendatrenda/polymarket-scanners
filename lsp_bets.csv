@@ -501,3 +501,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-26T19:02:56Z,8057181,1621471,crypto,"Will the price of Ethereum be between $1,500 and $1,600 on January 2?",2027-01-02T17:00:00Z,0,,0.34,0.66,0.6921,0.0021,28.8959,open,,,,v3
 2026-12-26T19:02:56Z,8057184,1621472,crypto,"Will the price of Bitcoin be above $50,000 on January 2?",2027-01-02T17:00:00Z,578,0.44,0.455,0.545,0.5625,0.0025,35.5578,open,,,,v3
 2026-12-26T20:03:20Z,8057264,1621513,crypto,Will the price of XRP be above $0.80 on January 2?,2027-01-02T17:00:00Z,0,,0.525,0.475,0.5225,0.0025,38.2778,open,,,,v2
+2026-12-27T08:03:33Z,7745777,1545203,world,"Will ""Palworld"" win Just Five More Minutes at the 2026 Steam Awards?",2027-01-03T04:59:00Z,560,0.437,0.3305,0.6695,0.6911,0.0021,28.9376,open,,,,v2
