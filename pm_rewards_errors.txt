@@ -7737,3 +7737,7 @@
 2026-12-28 18:03:01 HTTP 422 for https://gamma-api.polymarket.com/markets?active=true&closed=false&limit=100&offset=2100&order=startDate&ascending=false&end_date_min=2026-12-31T18%3A02%3A46%2B00%3A00&end_date_max=2027-01-27T18%3A02%3A46%2B00%3A00: {"type":"validation error","error":"offset too large, use /markets/keyset for deeper pagination"}
 
 2026-12-29 02:21:47 minutes guard: about 1541 minutes used, ahead of schedule (1541 by now) -- this run is skipped to slow down
+2026-12-29 04:02:20 HTTP 404 for https://clob.polymarket.com/book?token_id=558025989702813490291161119267600092252848292611747100239862624219469709312: {"error":"No orderbook exists for the requested token id"}
+
+2026-12-29 04:02:20 HTTP 404 for https://clob.polymarket.com/book?token_id=558025989702813490291161119267600092252848292611747100239862624219469709313: {"error":"No orderbook exists for the requested token id"}
+
