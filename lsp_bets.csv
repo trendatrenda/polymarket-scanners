@@ -525,3 +525,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-29T18:03:27Z,8115481,1637101,crypto,"Will the price of Ethereum be between $1,500 and $1,600 on January 5?",2027-01-05T17:00:00Z,0,,0.335,0.665,0.7121,0.0021,28.0876,open,,,,v3
 2026-12-29T18:03:27Z,8115484,1637103,crypto,"Will the price of Bitcoin be above $48,000 on January 5?",2027-01-05T17:00:00Z,0,,0.52,0.48,0.5125,0.0025,39.0245,open,,,,v3
 2026-12-29T19:03:27Z,8115404,1637078,crypto,"Will the price of Ethereum be above $1,600 on January 5?",2027-01-05T17:00:00Z,33,0.3,0.305,0.695,0.7121,0.0021,28.0876,open,,,,v2
+2026-12-30T16:01:52Z,8140650,1641868,other,"Will ""Emily in Paris: Season 6"" be the #2 US Netflix show this week?",2027-01-06T04:59:00Z,5,,0.33,0.67,0.7021,0.0021,28.486,open,,,,v2
+2026-12-30T16:01:52Z,8140673,1641870,other,"Will ""Spider-Man: Brand New Day (Original or Extended Cut)"" be the #2 global Netflix movie this week?",2027-01-06T04:59:00Z,0,,0.455,0.545,0.5924,0.0024,33.7599,open,,,,v2
+2026-12-30T16:01:53Z,8140650,1641868,other,"Will ""Emily in Paris: Season 6"" be the #2 US Netflix show this week?",2027-01-06T04:59:00Z,5,,0.33,0.67,0.7021,0.0021,28.486,open,,,,v3
+2026-12-30T16:01:53Z,8140673,1641870,other,"Will ""Spider-Man: Brand New Day (Original or Extended Cut)"" be the #2 global Netflix movie this week?",2027-01-06T04:59:00Z,0,,0.455,0.545,0.5924,0.0024,33.7599,open,,,,v3
