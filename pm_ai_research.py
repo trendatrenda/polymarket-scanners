@@ -66,6 +66,7 @@ F_FIELDS = ["time", "market_id", "event", "topic", "cid", "question", "end", "q"
             "reason", "rules_warning", "result", "team", "team_errors"]
 TEAM = "v3"      # 13 Nov fix: the small agents "think" before answering and ran out of room at 350 words-ish
                  # (stop: max_tokens). Now they get SMALL_TOKENS. Only v3 rows count in the verdict.
+RETIRED = True     # 30 Dec 2026: first check FAILED (judge Brier 0.181 vs market 0.141, 157 markets)
 SMALL_TOKENS = 2500                                    # room for thinking + a short answer (< $0.002 each)
 JUDGE_TOKENS = 3000      # 7 Dec fix: the judge also thinks first; 900 ran out once in 108 markets
 B_FIELDS = ["placed", "market_id", "event", "topic", "cid", "question", "end", "side", "token", "q", "avg_ask",
@@ -397,6 +398,11 @@ def run():
     fc, bets = settle(fc, bets)
     write(FC, F_FIELDS, fc)
     write(BETS, B_FIELDS, bets)
+    if RETIRED:
+        print("  #38b RETIRED (30 Dec 2026): failed its first check -- the judge was LESS accurate than the"
+              " market on 157 settled markets. No new AI research (no API cost); open bets still settle.")
+        summary(fc, bets)
+        return
     if not key:
         print("  ANTHROPIC_API_KEY is not set (GitHub Secret missing) -- no new forecasts this run")
         summary(fc, bets)
