@@ -464,13 +464,13 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-24T18:03:15Z,1426260,227701,other,Will AI-chip export licensing become law this year?,2027-01-01T04:59:00Z,85884,0.34,0.3125,0.6875,0.7244,0.002,27.6074,open,,,,v2
 2026-12-24T18:03:18Z,3392758,808669,other,Will Microsoft be the third-largest company in the world by market cap on December 31?,2027-01-01T04:59:00Z,51643,0.61,0.47,0.53,0.5524,0.0124,36.2043,open,,,,v2
 2026-12-24T18:03:19Z,3566247,844456,other,Livvy Dunne and Paul Skenes engaged in 2026?,2027-01-01T04:59:00Z,5744,0.47,0.435,0.565,0.6024,0.0024,33.2005,lost,0.0,-20.0,2026-12-27T20:02:58Z,v2
-2026-12-24T18:42:26Z,8024361,1612446,crypto,"Will the price of Ethereum be above $1,600 on December 31?",2026-12-31T17:00:00Z,0,,0.325,0.675,0.7021,0.0021,28.486,open,,,,v2
-2026-12-24T18:42:26Z,8024401,1612458,crypto,"Will the price of Bitcoin be above $48,000 on December 31?",2026-12-31T17:00:00Z,8,,0.585,0.415,0.4325,0.0025,46.248,open,,,,v2
-2026-12-24T18:42:26Z,8024414,1612459,crypto,"Will the price of Ethereum be between $1,500 and $1,600 on December 31?",2026-12-31T17:00:00Z,0,,0.335,0.665,0.7021,0.0021,28.486,open,,,,v2
-2026-12-24T18:42:27Z,8024440,1612488,crypto,Will the price of Solana be between $50 and $60 on December 31?,2026-12-31T17:00:00Z,0,,0.465,0.535,0.5725,0.0025,34.9375,open,,,,v2
-2026-12-24T18:42:27Z,8024445,1612489,crypto,Will the price of Solana be above $60 on December 31?,2026-12-31T17:00:00Z,0,,0.515,0.485,0.5225,0.0025,38.2778,open,,,,v2
-2026-12-24T18:42:27Z,8024461,1612490,crypto,Will the price of XRP be between $0.70 and $0.80 on December 31?,2026-12-31T17:00:00Z,0,,0.435,0.565,0.6124,0.0024,32.6595,open,,,,v2
-2026-12-24T18:42:27Z,8024468,1612491,crypto,Will the price of XRP be above $0.80 on December 31?,2026-12-31T17:00:00Z,0,,0.51,0.49,0.5325,0.0025,37.5593,open,,,,v2
+2026-12-24T18:42:26Z,8024361,1612446,crypto,"Will the price of Ethereum be above $1,600 on December 31?",2026-12-31T17:00:00Z,0,,0.325,0.675,0.7021,0.0021,28.486,won,28.486,8.486,2026-12-31T18:02:47Z,v2
+2026-12-24T18:42:26Z,8024401,1612458,crypto,"Will the price of Bitcoin be above $48,000 on December 31?",2026-12-31T17:00:00Z,8,,0.585,0.415,0.4325,0.0025,46.248,lost,0.0,-20.0,2026-12-31T18:02:47Z,v2
+2026-12-24T18:42:26Z,8024414,1612459,crypto,"Will the price of Ethereum be between $1,500 and $1,600 on December 31?",2026-12-31T17:00:00Z,0,,0.335,0.665,0.7021,0.0021,28.486,lost,0.0,-20.0,2026-12-31T18:02:47Z,v2
+2026-12-24T18:42:27Z,8024440,1612488,crypto,Will the price of Solana be between $50 and $60 on December 31?,2026-12-31T17:00:00Z,0,,0.465,0.535,0.5725,0.0025,34.9375,lost,0.0,-20.0,2026-12-31T18:02:48Z,v2
+2026-12-24T18:42:27Z,8024445,1612489,crypto,Will the price of Solana be above $60 on December 31?,2026-12-31T17:00:00Z,0,,0.515,0.485,0.5225,0.0025,38.2778,won,38.2778,18.2778,2026-12-31T18:02:48Z,v2
+2026-12-24T18:42:27Z,8024461,1612490,crypto,Will the price of XRP be between $0.70 and $0.80 on December 31?,2026-12-31T17:00:00Z,0,,0.435,0.565,0.6124,0.0024,32.6595,lost,0.0,-20.0,2026-12-31T18:02:48Z,v2
+2026-12-24T18:42:27Z,8024468,1612491,crypto,Will the price of XRP be above $0.80 on December 31?,2026-12-31T17:00:00Z,0,,0.51,0.49,0.5325,0.0025,37.5593,won,37.5593,17.5593,2026-12-31T18:02:48Z,v2
 2026-12-24T19:02:31Z,1348501,200713,economy,Will South Korea’s 2026 Annual Inflation be between 2.7% and 2.9%?,2027-01-01T04:59:00Z,62389,0.621,0.538,0.462,0.4835,0.0025,41.363,lost,0.0,-20.0,2026-12-31T02:35:53Z,v2
 2026-12-24T19:02:34Z,2870602,688063,other,"Will the Ornn H200 Index be between $4.50 and $5.00 on December 31, 2026?",2027-01-01T04:59:00Z,6441,0.263,0.312,0.688,0.7361,0.0,27.1684,open,,,,v2
 2026-12-24T21:03:17Z,2870572,688041,other,"Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?",2027-01-01T04:59:00Z,32585,0.537,0.57,0.43,0.4605,0.0,43.4347,open,,,,v2
@@ -547,3 +547,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-31T17:03:26Z,8161079,1647090,crypto,"Will the price of Ethereum be between $1,500 and $1,600 on January 7?",2027-01-07T17:00:00Z,0,,0.32,0.68,0.722,0.002,27.7002,open,,,,v3
 2026-12-31T17:03:26Z,8161082,1647091,crypto,"Will the price of Bitcoin be above $50,000 on January 7?",2027-01-07T17:00:00Z,0,,0.395,0.605,0.6507,0.0023,30.7381,open,,,,v3
 2026-12-31T17:03:26Z,8157438,1588364,other,"Next general-purpose Gemini model released by January 7, 2027?",2027-01-08T04:59:00Z,538,0.44,0.405,0.595,0.6122,0.012,32.6693,open,,,,v3
+2026-12-31T18:02:58Z,8161100,1647092,crypto,Will the price of Solana be between $50 and $60 on January 7?,2027-01-07T17:00:00Z,0,,0.53,0.47,0.4925,0.0025,40.6092,open,,,,v2
+2026-12-31T18:02:58Z,8161105,1647093,crypto,Will the price of Solana be above $60 on January 7?,2027-01-07T17:00:00Z,0,,0.44,0.56,0.5824,0.0024,34.3385,open,,,,v2
+2026-12-31T18:02:58Z,8161119,1647094,crypto,Will the price of XRP be between $0.70 and $0.80 on January 7?,2027-01-07T17:00:00Z,0,,0.56,0.44,0.4825,0.0025,41.4511,open,,,,v2
+2026-12-31T18:02:59Z,8157438,1588364,other,"Next general-purpose Gemini model released by January 7, 2027?",2027-01-08T04:59:00Z,787,0.37,0.325,0.675,0.7203,0.0103,27.7664,open,,,,v2
