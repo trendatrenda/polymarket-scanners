@@ -7766,3 +7766,7 @@
 2026-12-30 22:02:52 minutes guard: about 1642 minutes used, ahead of schedule (1641 by now) -- this run is skipped to slow down
 2026-12-30 23:02:20 minutes guard: about 1643 minutes used, ahead of schedule (1643 by now) -- this run is skipped to slow down
 2026-12-31 11:02:38 minutes guard: about 1671 minutes used, ahead of schedule (1670 by now) -- this run is skipped to slow down
+2026-12-31 20:02:40 HTTP 404 for https://clob.polymarket.com/book?token_id=44679743107929287878563635970228831019215491343386448978256247730374540758013: {"error":"No orderbook exists for the requested token id"}
+
+2026-12-31 20:02:40 HTTP 404 for https://clob.polymarket.com/book?token_id=41383423435655512653625973319373930771391608757248090469088986588523919971549: {"error":"No orderbook exists for the requested token id"}
+
