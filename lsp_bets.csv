@@ -540,3 +540,10 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-31T14:03:13Z,8030092,1614031,world,Will China's monthly inflation increase by 0.0% in December?,2027-01-08T01:30:00Z,8138,0.46,0.45,0.55,0.5725,0.0025,34.9375,open,,,,v2
 2026-12-31T14:03:13Z,8030075,1614020,world,Will China’s CPI increase by ≤0.4% over the 12 month period ending in December 2026?,2027-01-08T01:30:00Z,4245,0.47,0.435,0.565,0.5824,0.0024,34.3385,open,,,,v3
 2026-12-31T14:03:13Z,8030092,1614031,world,Will China's monthly inflation increase by 0.0% in December?,2027-01-08T01:30:00Z,8138,0.46,0.45,0.55,0.5725,0.0025,34.9375,open,,,,v3
+2026-12-31T17:03:25Z,8161059,1647088,crypto,"Will the price of Ethereum be above $1,600 on January 7?",2027-01-07T17:00:00Z,0,,0.455,0.545,0.5924,0.0024,33.7599,open,,,,v2
+2026-12-31T17:03:25Z,8161079,1647090,crypto,"Will the price of Ethereum be between $1,500 and $1,600 on January 7?",2027-01-07T17:00:00Z,0,,0.32,0.68,0.722,0.002,27.7002,open,,,,v2
+2026-12-31T17:03:26Z,8161082,1647091,crypto,"Will the price of Bitcoin be above $50,000 on January 7?",2027-01-07T17:00:00Z,0,,0.395,0.605,0.6507,0.0023,30.7381,open,,,,v2
+2026-12-31T17:03:26Z,8161059,1647088,crypto,"Will the price of Ethereum be above $1,600 on January 7?",2027-01-07T17:00:00Z,0,,0.455,0.545,0.5924,0.0024,33.7599,open,,,,v3
+2026-12-31T17:03:26Z,8161079,1647090,crypto,"Will the price of Ethereum be between $1,500 and $1,600 on January 7?",2027-01-07T17:00:00Z,0,,0.32,0.68,0.722,0.002,27.7002,open,,,,v3
+2026-12-31T17:03:26Z,8161082,1647091,crypto,"Will the price of Bitcoin be above $50,000 on January 7?",2027-01-07T17:00:00Z,0,,0.395,0.605,0.6507,0.0023,30.7381,open,,,,v3
+2026-12-31T17:03:26Z,8157438,1588364,other,"Next general-purpose Gemini model released by January 7, 2027?",2027-01-08T04:59:00Z,538,0.44,0.405,0.595,0.6122,0.012,32.6693,open,,,,v3
