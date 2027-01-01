@@ -7771,3 +7771,4 @@
 2026-12-31 20:02:40 HTTP 404 for https://clob.polymarket.com/book?token_id=41383423435655512653625973319373930771391608757248090469088986588523919971549: {"error":"No orderbook exists for the requested token id"}
 
 2027-01-01 02:02:24 minutes guard: about 6 minutes used, ahead of schedule (5 by now) -- this run is skipped to slow down
+2027-01-01 03:02:17 minutes guard: about 7 minutes used, ahead of schedule (7 by now) -- this run is skipped to slow down
