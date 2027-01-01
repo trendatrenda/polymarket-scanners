@@ -443,9 +443,9 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-23T18:03:05Z,8013671,1608127,crypto,Will the price of XRP be above $0.80 on December 30?,2026-12-30T17:00:00Z,0,,0.305,0.695,0.732,0.002,27.3235,won,27.3235,7.3235,2026-12-30T18:03:25Z,v2
 2026-12-24T01:03:23Z,7592460,1508729,other,Will it snow in Cleveland on New Year's Eve 2026?,2026-12-31T12:00:00Z,1546,0.43,0.4,0.6,0.6224,0.0024,32.1359,open,,,,v2
 2026-12-24T01:03:23Z,7592460,1508729,other,Will it snow in Cleveland on New Year's Eve 2026?,2026-12-31T12:00:00Z,1546,0.43,0.4,0.6,0.6224,0.0024,32.1359,open,,,,v3
-2026-12-24T05:03:08Z,6612126,1304254,other,Will Meta’s market capitalization be between $1.75T and $1.875T at the end of December 2026?,2026-12-31T17:00:00Z,738,0.44,0.465,0.535,0.5723,0.0123,34.9455,open,,,,v2
+2026-12-24T05:03:08Z,6612126,1304254,other,Will Meta’s market capitalization be between $1.75T and $1.875T at the end of December 2026?,2026-12-31T17:00:00Z,738,0.44,0.465,0.535,0.5723,0.0123,34.9455,lost,0.0,-20.0,2027-01-01T00:03:05Z,v2
 2026-12-24T05:03:09Z,6612130,1304255,other,Will OpenAI’s valuation be between $1.00T and $1.15T at the end of December 2026?,2026-12-31T17:00:00Z,8329,0.508,0.484,0.516,0.5524,0.0124,36.2043,open,,,,v2
-2026-12-24T05:03:09Z,6612126,1304254,other,Will Meta’s market capitalization be between $1.75T and $1.875T at the end of December 2026?,2026-12-31T17:00:00Z,738,0.44,0.465,0.535,0.5723,0.0123,34.9455,open,,,,v3
+2026-12-24T05:03:09Z,6612126,1304254,other,Will Meta’s market capitalization be between $1.75T and $1.875T at the end of December 2026?,2026-12-31T17:00:00Z,738,0.44,0.465,0.535,0.5723,0.0123,34.9455,lost,0.0,-20.0,2027-01-01T00:03:06Z,v3
 2026-12-24T09:03:07Z,7405304,1470387,other,Will NVIDIA (NVDA) close above $140 end of December?,2026-12-31T21:00:00Z,2937,0.62,0.555,0.445,0.4813,0.0125,41.5559,won,41.5559,21.5559,2026-12-31T22:03:11Z,v2
 2026-12-24T10:03:34Z,7405256,1470384,other,Will Tesla (TSLA) close above $400 end of December?,2026-12-31T21:00:00Z,754,0.16,0.42,0.58,0.6219,0.0119,32.1598,won,32.1598,12.1598,2026-12-31T22:03:12Z,v2
 2026-12-24T11:03:31Z,2038086,400888,other,Will Lana Nusseibeh be the next Secretary-General of the United Nations?,2026-12-31T00:00:00Z,59275,0.31,0.3,0.7,0.7121,0.0021,28.0876,open,,,,v2
@@ -453,16 +453,16 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-24T15:03:15Z,7405037,1470357,other,Will Microsoft (MSFT) close above $465 end of December?,2026-12-31T21:00:00Z,0,,0.45,0.55,0.5922,0.0122,33.7735,won,33.7735,13.7735,2026-12-31T22:03:12Z,v2
 2026-12-24T15:03:15Z,7405150,1470365,other,Will Google (GOOGL) close above $290 end of December?,2026-12-31T21:00:00Z,73,0.32,0.585,0.415,0.4512,0.0123,44.3247,won,44.3247,24.3247,2026-12-31T22:03:13Z,v2
 2026-12-24T15:03:15Z,7405226,1470379,other,Will Meta (META) close above $740 end of December?,2026-12-31T21:00:00Z,75,0.13,0.5,0.5,0.5425,0.0125,36.8694,won,36.8694,16.8694,2026-12-31T22:03:13Z,v2
-2026-12-24T16:03:03Z,3358961,800876,other,Will Amazon’s market capitalization be between $3.00T and $3.50T at the end of 2026?,2026-12-31T23:59:00Z,26124,0.36,0.348,0.652,0.684,0.011,29.2396,open,,,,v2
-2026-12-24T16:03:04Z,3359064,800930,other,Will Alphabet’s market capitalization be less than $3.50T at the end of 2026?,2026-12-31T23:59:00Z,19044,0.358,0.301,0.699,0.7301,0.0101,27.3943,open,,,,v2
+2026-12-24T16:03:03Z,3358961,800876,other,Will Amazon’s market capitalization be between $3.00T and $3.50T at the end of 2026?,2026-12-31T23:59:00Z,26124,0.36,0.348,0.652,0.684,0.011,29.2396,won,29.2396,9.2396,2027-01-01T00:03:06Z,v2
+2026-12-24T16:03:04Z,3359064,800930,other,Will Alphabet’s market capitalization be less than $3.50T at the end of 2026?,2026-12-31T23:59:00Z,19044,0.358,0.301,0.699,0.7301,0.0101,27.3943,lost,0.0,-20.0,2027-01-01T00:03:06Z,v2
 2026-12-24T17:03:14Z,690683,73902,crypto,"Will Variational launch a token by December 31, 2026?",2027-01-01T04:59:00Z,2079870,0.415,0.3945,0.6055,0.6181,0.0024,32.3561,open,,,,v3
 2026-12-24T17:03:15Z,1087074,138745,other,Will any AI model reach a Chatbot Arena score of at least 1550 by December 31?,2027-01-01T04:59:00Z,62713,0.33,0.325,0.675,0.6909,0.0109,28.9486,open,,,,v3
 2026-12-24T17:03:16Z,1348501,200713,economy,Will South Korea’s 2026 Annual Inflation be between 2.7% and 2.9%?,2027-01-01T04:59:00Z,62164,0.621,0.5945,0.4055,0.446,0.0025,44.8386,lost,0.0,-20.0,2026-12-31T02:35:52Z,v3
-2026-12-24T18:03:13Z,3359140,800948,other,Will Apple’s market capitalization be between $5.00T and $5.50T at the end of 2026?,2026-12-31T23:59:00Z,18976,0.44,0.585,0.415,0.4221,0.0121,47.3827,open,,,,v2
+2026-12-24T18:03:13Z,3359140,800948,other,Will Apple’s market capitalization be between $5.00T and $5.50T at the end of 2026?,2026-12-31T23:59:00Z,18976,0.44,0.585,0.415,0.4221,0.0121,47.3827,won,47.3827,27.3827,2027-01-01T00:03:06Z,v2
 2026-12-24T18:03:13Z,690683,73902,crypto,"Will Variational launch a token by December 31, 2026?",2027-01-01T04:59:00Z,2088121,0.345,0.3195,0.6805,0.6842,0.0022,29.2326,open,,,,v2
 2026-12-24T18:03:14Z,1087074,138745,other,Will any AI model reach a Chatbot Arena score of at least 1550 by December 31?,2027-01-01T04:59:00Z,62713,0.33,0.325,0.675,0.6909,0.0109,28.9486,open,,,,v2
 2026-12-24T18:03:15Z,1426260,227701,other,Will AI-chip export licensing become law this year?,2027-01-01T04:59:00Z,85884,0.34,0.3125,0.6875,0.7244,0.002,27.6074,open,,,,v2
-2026-12-24T18:03:18Z,3392758,808669,other,Will Microsoft be the third-largest company in the world by market cap on December 31?,2027-01-01T04:59:00Z,51643,0.61,0.47,0.53,0.5524,0.0124,36.2043,open,,,,v2
+2026-12-24T18:03:18Z,3392758,808669,other,Will Microsoft be the third-largest company in the world by market cap on December 31?,2027-01-01T04:59:00Z,51643,0.61,0.47,0.53,0.5524,0.0124,36.2043,lost,0.0,-20.0,2027-01-01T00:03:07Z,v2
 2026-12-24T18:03:19Z,3566247,844456,other,Livvy Dunne and Paul Skenes engaged in 2026?,2027-01-01T04:59:00Z,5744,0.47,0.435,0.565,0.6024,0.0024,33.2005,lost,0.0,-20.0,2026-12-27T20:02:58Z,v2
 2026-12-24T18:42:26Z,8024361,1612446,crypto,"Will the price of Ethereum be above $1,600 on December 31?",2026-12-31T17:00:00Z,0,,0.325,0.675,0.7021,0.0021,28.486,won,28.486,8.486,2026-12-31T18:02:47Z,v2
 2026-12-24T18:42:26Z,8024401,1612458,crypto,"Will the price of Bitcoin be above $48,000 on December 31?",2026-12-31T17:00:00Z,8,,0.585,0.415,0.4325,0.0025,46.248,lost,0.0,-20.0,2026-12-31T18:02:47Z,v2
@@ -474,7 +474,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-24T19:02:31Z,1348501,200713,economy,Will South Korea’s 2026 Annual Inflation be between 2.7% and 2.9%?,2027-01-01T04:59:00Z,62389,0.621,0.538,0.462,0.4835,0.0025,41.363,lost,0.0,-20.0,2026-12-31T02:35:53Z,v2
 2026-12-24T19:02:34Z,2870602,688063,other,"Will the Ornn H200 Index be between $4.50 and $5.00 on December 31, 2026?",2027-01-01T04:59:00Z,6441,0.263,0.312,0.688,0.7361,0.0,27.1684,open,,,,v2
 2026-12-24T21:03:17Z,2870572,688041,other,"Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?",2027-01-01T04:59:00Z,32585,0.537,0.57,0.43,0.4605,0.0,43.4347,open,,,,v2
-2026-12-25T00:04:02Z,3392722,808659,other,Will Alphabet be the second-largest company in the world by market cap on December 31?,2027-01-01T04:59:00Z,29463,0.6,0.59,0.41,0.4423,0.0123,45.2228,open,,,,v2
+2026-12-25T00:04:02Z,3392722,808659,other,Will Alphabet be the second-largest company in the world by market cap on December 31?,2027-01-01T04:59:00Z,29463,0.6,0.59,0.41,0.4423,0.0123,45.2228,lost,0.0,-20.0,2027-01-01T00:03:07Z,v2
 2026-12-25T18:03:05Z,8039305,1616885,crypto,"Will the price of Bitcoin be above $50,000 on January 1?",2027-01-01T17:00:00Z,130,,0.43,0.57,0.6094,0.0024,32.8218,open,,,,v2
 2026-12-25T21:03:12Z,8039336,1616913,crypto,Will the price of Solana be above $60 on January 1?,2027-01-01T17:00:00Z,0,,0.56,0.44,0.4825,0.0025,41.4511,open,,,,v2
 2026-12-25T22:03:03Z,8039254,1616871,crypto,"Will the price of Ethereum be above $1,600 on January 1?",2027-01-01T17:00:00Z,0,,0.455,0.545,0.5824,0.0024,34.3385,open,,,,v2
