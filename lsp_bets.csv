@@ -461,7 +461,7 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-24T18:03:13Z,3359140,800948,other,Will Apple’s market capitalization be between $5.00T and $5.50T at the end of 2026?,2026-12-31T23:59:00Z,18976,0.44,0.585,0.415,0.4221,0.0121,47.3827,won,47.3827,27.3827,2027-01-01T00:03:06Z,v2
 2026-12-24T18:03:13Z,690683,73902,crypto,"Will Variational launch a token by December 31, 2026?",2027-01-01T04:59:00Z,2088121,0.345,0.3195,0.6805,0.6842,0.0022,29.2326,won,29.2326,9.2326,2027-01-01T08:02:42Z,v2
 2026-12-24T18:03:14Z,1087074,138745,other,Will any AI model reach a Chatbot Arena score of at least 1550 by December 31?,2027-01-01T04:59:00Z,62713,0.33,0.325,0.675,0.6909,0.0109,28.9486,open,,,,v2
-2026-12-24T18:03:15Z,1426260,227701,other,Will AI-chip export licensing become law this year?,2027-01-01T04:59:00Z,85884,0.34,0.3125,0.6875,0.7244,0.002,27.6074,open,,,,v2
+2026-12-24T18:03:15Z,1426260,227701,other,Will AI-chip export licensing become law this year?,2027-01-01T04:59:00Z,85884,0.34,0.3125,0.6875,0.7244,0.002,27.6074,won,27.6074,7.6074,2027-01-01T10:02:17Z,v2
 2026-12-24T18:03:18Z,3392758,808669,other,Will Microsoft be the third-largest company in the world by market cap on December 31?,2027-01-01T04:59:00Z,51643,0.61,0.47,0.53,0.5524,0.0124,36.2043,lost,0.0,-20.0,2027-01-01T00:03:07Z,v2
 2026-12-24T18:03:19Z,3566247,844456,other,Livvy Dunne and Paul Skenes engaged in 2026?,2027-01-01T04:59:00Z,5744,0.47,0.435,0.565,0.6024,0.0024,33.2005,lost,0.0,-20.0,2026-12-27T20:02:58Z,v2
 2026-12-24T18:42:26Z,8024361,1612446,crypto,"Will the price of Ethereum be above $1,600 on December 31?",2026-12-31T17:00:00Z,0,,0.325,0.675,0.7021,0.0021,28.486,won,28.486,8.486,2026-12-31T18:02:47Z,v2
