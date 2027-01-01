@@ -1,0 +1,27 @@
+#48 EUROLEAGUE SPREADS + TOTALS BACKTEST   2027-01-01 23:05 UTC
+  EuroLeague games with results: 602   with a usable prediction: 372
+=== 1. POLYMARKET SPREAD / TOTAL MARKETS ===
+  market types seen in EuroLeague events: {'moneyline': 574, 'spreads': 150, 'totals': 150}
+    e.g. ('spread', 'Spread: BC Dubai (-1.5)', ['BC Dubai', 'Panathinaikos'], -1.5, 'spreads')
+    e.g. ('total', 'BC Dubai vs. Panathinaikos: O/U 168.5', ['Over', 'Under'], 168.5, 'totals')
+  spread: 150 finished markets   money traded: median $2,344   $1k+: 103
+  total: 150 finished markets   money traded: median $1,692   $1k+: 98
+  matched to a game: 300   result check agrees: 100.0% (0 disagree)   skipped: {}
+=== 2. PRE-GAME PRICES (real trades) ===
+  lines with a usable prediction: 180   price: {'trade': 159, 'no trade': 18, 'unsure/out of time': 3}
+=== 3. RESULTS ===
+  SPREADS
+    accuracy on 81 priced lines: ours 0.2566   market 0.2410  (lower = better) -> the MARKET is better
+    all bets                       bets  40  won  19 (48%)  avg price 0.47  profit +2c $  -70.14  +4c $  -97.50
+    first half (older)             bets  20  won  12 (60%)  avg price 0.50  profit +2c $   56.98  +4c $   39.94
+    second half (newer)            bets  20  won   7 (35%)  avg price 0.44  profit +2c $ -127.12  +4c $ -137.44
+    luck test (by game day, 90% range at +2c): $-280 to $133  (crosses 0 = could be luck)
+    VERDICT spreads: FAIL   (30+ bets: yes, +2c profit: NO, +4c profit: NO, accuracy: NO)
+  TOTALS
+    accuracy on 78 priced lines: ours 0.2349   market 0.2331  (lower = better) -> the MARKET is better
+    all bets                       bets  20  won   9 (45%)  avg price 0.41  profit +2c $   -8.53  +4c $  -25.08
+    first half (older)             bets  10  won   6 (60%)  avg price 0.42  profit +2c $   66.78  +4c $   55.28
+    second half (newer)            bets  10  won   3 (30%)  avg price 0.41  profit +2c $  -75.31  +4c $  -80.36
+    luck test (by game day, 90% range at +2c): $-143 to $132  (crosses 0 = could be luck)
+    VERDICT totals: FAIL   (30+ bets: NO, +2c profit: NO, +4c profit: NO, accuracy: NO)
+  (took 0.3 min)
