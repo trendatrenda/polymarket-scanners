@@ -579,3 +579,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2027-01-02T03:03:31Z,8182851,1652809,other,Will NVIDIA (NVDA) hit (HIGH) $140 Week of January 4 2027?,2027-01-08T21:00:00Z,0,,0.5,0.5,0.5425,0.0125,36.8694,open,,,,v2
 2027-01-02T03:03:36Z,8183055,1652825,other,"Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $72.50 Week of January 4 2027?",2027-01-08T21:00:00Z,0,,0.425,0.575,0.6219,0.0119,32.1598,open,,,,v2
 2027-01-02T04:03:28Z,8182761,1652802,other,Will Meta (META) finish week of January 4 above $710?,2027-01-08T21:00:00Z,0,,0.325,0.675,0.7203,0.0103,27.7664,open,,,,v2
+2027-01-02T05:58:48Z,8183146,1652832,other,Will South Korea ETF (EWY) hit (LOW) $119 Week of January 4 2027?,2027-01-08T21:00:00Z,0,,0.585,0.415,0.3356,0.011,59.5937,open,,,,v2
