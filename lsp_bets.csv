@@ -441,8 +441,8 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-23T18:03:05Z,8013647,1608125,crypto,Will the price of Solana be above $60 on December 30?,2026-12-30T17:00:00Z,161,,0.425,0.575,0.6024,0.0024,33.2005,won,33.2005,13.2005,2026-12-30T18:03:24Z,v2
 2026-12-23T18:03:05Z,8013666,1608126,crypto,Will the price of XRP be between $0.70 and $0.80 on December 30?,2026-12-30T17:00:00Z,0,,0.525,0.475,0.5125,0.0025,39.0245,lost,0.0,-20.0,2026-12-30T18:03:24Z,v2
 2026-12-23T18:03:05Z,8013671,1608127,crypto,Will the price of XRP be above $0.80 on December 30?,2026-12-30T17:00:00Z,0,,0.305,0.695,0.732,0.002,27.3235,won,27.3235,7.3235,2026-12-30T18:03:25Z,v2
-2026-12-24T01:03:23Z,7592460,1508729,other,Will it snow in Cleveland on New Year's Eve 2026?,2026-12-31T12:00:00Z,1546,0.43,0.4,0.6,0.6224,0.0024,32.1359,open,,,,v2
-2026-12-24T01:03:23Z,7592460,1508729,other,Will it snow in Cleveland on New Year's Eve 2026?,2026-12-31T12:00:00Z,1546,0.43,0.4,0.6,0.6224,0.0024,32.1359,open,,,,v3
+2026-12-24T01:03:23Z,7592460,1508729,other,Will it snow in Cleveland on New Year's Eve 2026?,2026-12-31T12:00:00Z,1546,0.43,0.4,0.6,0.6224,0.0024,32.1359,won,32.1359,12.1359,2027-01-02T08:03:02Z,v2
+2026-12-24T01:03:23Z,7592460,1508729,other,Will it snow in Cleveland on New Year's Eve 2026?,2026-12-31T12:00:00Z,1546,0.43,0.4,0.6,0.6224,0.0024,32.1359,won,32.1359,12.1359,2027-01-02T08:03:02Z,v3
 2026-12-24T05:03:08Z,6612126,1304254,other,Will Meta’s market capitalization be between $1.75T and $1.875T at the end of December 2026?,2026-12-31T17:00:00Z,738,0.44,0.465,0.535,0.5723,0.0123,34.9455,lost,0.0,-20.0,2027-01-01T00:03:05Z,v2
 2026-12-24T05:03:09Z,6612130,1304255,other,Will OpenAI’s valuation be between $1.00T and $1.15T at the end of December 2026?,2026-12-31T17:00:00Z,8329,0.508,0.484,0.516,0.5524,0.0124,36.2043,open,,,,v2
 2026-12-24T05:03:09Z,6612126,1304254,other,Will Meta’s market capitalization be between $1.75T and $1.875T at the end of December 2026?,2026-12-31T17:00:00Z,738,0.44,0.465,0.535,0.5723,0.0123,34.9455,lost,0.0,-20.0,2027-01-01T00:03:06Z,v3
@@ -472,8 +472,8 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2026-12-24T18:42:27Z,8024461,1612490,crypto,Will the price of XRP be between $0.70 and $0.80 on December 31?,2026-12-31T17:00:00Z,0,,0.435,0.565,0.6124,0.0024,32.6595,lost,0.0,-20.0,2026-12-31T18:02:48Z,v2
 2026-12-24T18:42:27Z,8024468,1612491,crypto,Will the price of XRP be above $0.80 on December 31?,2026-12-31T17:00:00Z,0,,0.51,0.49,0.5325,0.0025,37.5593,won,37.5593,17.5593,2026-12-31T18:02:48Z,v2
 2026-12-24T19:02:31Z,1348501,200713,economy,Will South Korea’s 2026 Annual Inflation be between 2.7% and 2.9%?,2027-01-01T04:59:00Z,62389,0.621,0.538,0.462,0.4835,0.0025,41.363,lost,0.0,-20.0,2026-12-31T02:35:53Z,v2
-2026-12-24T19:02:34Z,2870602,688063,other,"Will the Ornn H200 Index be between $4.50 and $5.00 on December 31, 2026?",2027-01-01T04:59:00Z,6441,0.263,0.312,0.688,0.7361,0.0,27.1684,open,,,,v2
-2026-12-24T21:03:17Z,2870572,688041,other,"Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?",2027-01-01T04:59:00Z,32585,0.537,0.57,0.43,0.4605,0.0,43.4347,open,,,,v2
+2026-12-24T19:02:34Z,2870602,688063,other,"Will the Ornn H200 Index be between $4.50 and $5.00 on December 31, 2026?",2027-01-01T04:59:00Z,6441,0.263,0.312,0.688,0.7361,0.0,27.1684,lost,0.0,-20.0,2027-01-02T08:03:03Z,v2
+2026-12-24T21:03:17Z,2870572,688041,other,"Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?",2027-01-01T04:59:00Z,32585,0.537,0.57,0.43,0.4605,0.0,43.4347,lost,0.0,-20.0,2027-01-02T08:03:03Z,v2
 2026-12-25T00:04:02Z,3392722,808659,other,Will Alphabet be the second-largest company in the world by market cap on December 31?,2027-01-01T04:59:00Z,29463,0.6,0.59,0.41,0.4423,0.0123,45.2228,lost,0.0,-20.0,2027-01-01T00:03:07Z,v2
 2026-12-25T18:03:05Z,8039305,1616885,crypto,"Will the price of Bitcoin be above $50,000 on January 1?",2027-01-01T17:00:00Z,130,,0.43,0.57,0.6094,0.0024,32.8218,won,32.8218,12.8218,2027-01-01T17:19:47Z,v2
 2026-12-25T21:03:12Z,8039336,1616913,crypto,Will the price of Solana be above $60 on January 1?,2027-01-01T17:00:00Z,0,,0.56,0.44,0.4825,0.0025,41.4511,lost,0.0,-20.0,2027-01-01T17:19:47Z,v2
@@ -581,3 +581,4 @@ placed,market_id,event,cat,question,end,vol,yes_last,yes_mid,no_backtest,no_paid
 2027-01-02T04:03:28Z,8182761,1652802,other,Will Meta (META) finish week of January 4 above $710?,2027-01-08T21:00:00Z,0,,0.325,0.675,0.7203,0.0103,27.7664,open,,,,v2
 2027-01-02T05:58:48Z,8183146,1652832,other,Will South Korea ETF (EWY) hit (LOW) $119 Week of January 4 2027?,2027-01-08T21:00:00Z,0,,0.585,0.415,0.3356,0.011,59.5937,open,,,,v2
 2027-01-02T06:03:00Z,8183042,1652824,crypto,"Will Coinbase Global, Inc. (COIN) hit (HIGH) $95 Week of January 4 2027?",2027-01-08T21:00:00Z,0,,0.48,0.52,0.4945,0.0125,40.4424,open,,,,v2
+2027-01-02T08:04:05Z,8174002,1455440,other,"Next Z.ai GLM (5.5+) released by January 8, 2027?",2027-01-09T04:59:00Z,1379,0.7,0.575,0.425,0.4423,0.0123,45.2228,open,,,,v2
